@@ -311,3 +311,30 @@ test("filters, prints JSON and fails only when asked", (t) => {
     assert.match(result.stderr, message);
   }
 });
+
+test("same-text does not treat inherited English as a supplied translation", () => {
+  const catalog = {
+    name: "panel",
+    source: { "panel.approve": "Approve request", "panel.cancel": "Cancel request" },
+    locales: {
+      "es-ES": { "panel.approve": "Cancel request" },
+      "fr-FR": { "panel.approve": "Approuver", "panel.cancel": "Annuler" },
+    },
+  };
+  assert.deepEqual(lint([catalog], { rules: ["same-text", "shared-text"] }), []);
+});
+
+test("inherited labels do not suppress a real duplicate in a complete locale", () => {
+  const catalog = {
+    name: "panel",
+    source: { "panel.approve": "Approve request", "panel.cancel": "Cancel request" },
+    locales: {
+      "es-ES": { "panel.approve": "Cancelar", "panel.cancel": "Cancelar" },
+      ...Object.fromEntries(["de-DE", "fr-FR", "it-IT", "pt-BR"].map((locale) =>
+        [locale, { "panel.approve": "Cancel request" }])),
+    },
+  };
+  const hits = lint([catalog], { rules: ["same-text", "shared-text"] });
+  assert.deepEqual(hits.map(({ rule, locale, id, other }) => [rule, locale, id, other]),
+    [["same-text", "es-ES", "panel.approve", "panel.cancel"]]);
+});
