@@ -295,7 +295,7 @@ function unusualLength({ messages, locales, texts, translated, plainTexts }, add
 
 // Languages merge words in their own ways. A merge that no other locale makes
 // is more likely to be a slip than a coincidence of vocabulary.
-function sameText({ messages, locales, simplified }, missing, add) {
+function sameText({ messages, locales, simplified, translated }, missing, add) {
   // A Drop is a post, so a locale may use one word for both.
   const english = messages.map(({ en }) => simplify(en).replace(/\bpost(s?)\b/gu, "drop$1"));
   const pairName = (left, right) => [english[left], english[right]].sort().join("|");
@@ -304,8 +304,9 @@ function sameText({ messages, locales, simplified }, missing, add) {
   const screens = [...group(messages.keys(), (at) => messages[at].screen).values()];
   for (const locale of locales) {
     const local = simplified(locale);
+    const own = translated.get(locale);
     for (const screen of screens) {
-      for (const list of group(screen, (at) => local[at]).values()) {
+      for (const list of group(screen.filter((at) => own[at]), (at) => local[at]).values()) {
         list.forEach((left, at) => {
           for (const right of list.slice(at + 1)) {
             if (english[left] === english[right]) continue;
@@ -316,10 +317,13 @@ function sameText({ messages, locales, simplified }, missing, add) {
       }
     }
   }
-  // Count the locales that use one translation for both texts on any screen.
+  // Count locales that explicitly translate both texts the same way on any screen.
+  // An inherited source value is not evidence of how a locale merges meanings.
   for (const locale of locales) {
+    const own = translated.get(locale);
+    const local = simplified(locale);
     const uses = new Map([...group(messages.keys(), (at) => english[at])]
-      .map(([text, list]) => [text, new Set(list.map((at) => simplified(locale)[at]))]));
+      .map(([text, list]) => [text, new Set(list.filter((at) => own[at]).map((at) => local[at]))]));
     for (const [name, count] of merges) {
       const [left, right] = name.split("|").map((text) => uses.get(text));
       if ([...left].some((text) => right.has(text))) merges.set(name, count + 1);
