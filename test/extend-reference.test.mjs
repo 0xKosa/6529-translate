@@ -93,6 +93,15 @@ test("a dry run predicts a cross-part append and a second batch fills the last p
   assert.equal(json(ref + "manifest.json").count, 252);
 });
 
+test("a protocol concept can also have an NFT topic without a product label", (t) => {
+  const { json, run } = fixture(t);
+  const products = json("site/product-terms.json");
+  run([{ ...entry("Protocol term"), protocol: "other", nft: "nft-assets" }], { write: true });
+  assert.deepEqual(json("site/product-terms.json"), products);
+  assert.deepEqual(json("site/protocol-links.json").other, ["g00001", "g00002"]);
+  assert.equal(json("site/nft-topics.json")["nft-assets"].ids.at(-1), "g00002");
+});
+
 test("product synonyms reuse one concept and one protocol link", (t) => {
   const { root, json, run } = fixture(t);
   const file = "site/product-terms.json";
@@ -117,6 +126,10 @@ test("reject a bad final entry without changing the first entry or any links", (
     [(x) => { x.locales["en-US"].term = "old G00001"; }, /duplicate English/],
     [(x) => { x.id = "g00001"; }, /unexpected id/],
     [(x) => { x.topic = "constructor"; }, /unknown topic/],
+    [(x) => { x.protocol = "unknown"; }, /unknown protocol/],
+    [(x) => { x.protocol = "__proto__"; }, /unknown protocol/],
+    [(x) => { x.protocol = ["other"]; }, /unknown protocol/],
+    [(x) => { x.protocol = "other"; x.product = "New"; }, /product already links/],
     [(x) => { x.product = "new"; }, /unknown product/],
     [(x) => { x.product = "New"; }, /already linked/],
     [(x) => { x.product = "Old"; }, /already linked/],

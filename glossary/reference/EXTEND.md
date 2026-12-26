@@ -19,6 +19,7 @@ Each object in `entries` has the following fields.
 | `topic` | One primary code from [topics.json](topics.json). |
 | `locales` | One object for every manifest locale, including `en-US` and `en-GB`. Each object contains exactly `term`, `definition`, `example` and `distinction`. |
 | `source` | Evidence that supports the English definition. Supply all five fields described below. |
+| `protocol` (optional) | An existing key in [protocol links](../../site/protocol-links.json). Use it for a concept with no product label. You can also supply `nft`. Omit `protocol` when you supply `product`, which already links the entry to 6529. |
 | `product` (optional) | The exact `term` of an unlinked [6529 product entry](../../site/product-terms.json). This also adds the ID to the [6529 protocol links](../../site/protocol-links.json). |
 | `productAliases` (optional) | Other existing product labels that refer to this same concept. Supply a list of exact names along with `product`. |
 | `nft` (optional) | One existing key from the [NFT index](../../site/nft-topics.json). This adds another way to find the same concept. |
