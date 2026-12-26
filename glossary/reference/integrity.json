@@ -447,6 +447,11 @@
       "definition": "d98573accba5324ec8a585030226633acbbe712912593cf94bea4ae7ca88b7de",
       "example": "8dc25c7417da7a51a2fa11563900e348bf5446698dae5201fb576c7870917bf1",
       "distinction": "65601ffe5ff6eb36b470d03d59c26eca5970f5cd0c7b3b9b662f49f01a0ad76c"
+    },
+    "g04396": {
+      "definition": "9886f55efd3f5a6b1f4de7d5d167b9683bef425bf5da6c6c356a63cd133d11e0",
+      "example": "2f92a1f01134adab3445ed67c1c4c7dc02d1d8a0bb7051a9077776aa962a2a7a",
+      "distinction": "24609bf59ba88d9dd1a05a33822e51acc509c7b8ef9b94d6a6654938e080ef9b"
     }
   },
   "checks": [
