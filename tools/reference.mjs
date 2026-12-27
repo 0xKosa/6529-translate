@@ -5,7 +5,20 @@ import { fileURLToPath } from "node:url";
 
 const base = new URL("../glossary/reference/", import.meta.url);
 const read = (path) => readFileSync(new URL(path, base), "utf8");
-const json = (path) => JSON.parse(read(path));
+const json = (path) => path === "manifest.json" || path === "topics.json"
+  ? metadata(path)
+  : JSON.parse(read(path));
+
+function metadata(path) {
+  const text = read(path);
+  const value = JSON.parse(text);
+  // Accept compact canonical JSON too: local test fixtures use it.
+  const compact = JSON.stringify(value);
+  assert(text === compact || text === compact + "\n" ||
+    text === JSON.stringify(value, null, 2) + "\n",
+    path + " must use canonical JSON without duplicate keys");
+  return value;
+}
 const fields = ["term", "definition", "example", "distinction"];
 const sortedFields = [...fields].sort();
 const unsafe = /[\u0000-\u001F\u007F\u202A-\u202E\uFFFD<>]/u;
