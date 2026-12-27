@@ -25161,7 +25161,7 @@
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Prüfe für diese Karte aus Epoch 1 die Zuteilung an das Network Museum, bevor du die Team-Airdrops hochlädst oder die Verteilung veröffentlichst.",
   "emma.review.publishNeedsNetworkMuseum": "Vor der Veröffentlichung muss die Zuteilung für das Network Museum genau ein Exemplar umfassen.",
-  "desktop.update.checkFailedRetry": "Wählen Sie „{action}“, um es erneut zu versuchen.",
+  "desktop.update.checkFailedRetry": "Wähle „{action}“, um es erneut zu versuchen.",
   "desktop.update.checking": "Wird geprüft",
   "desktop.update.lastAttempt": "Letzter Versuch: {time}.",
   "desktop.update.updating": "Wird aktualisiert"

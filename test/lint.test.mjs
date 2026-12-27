@@ -230,6 +230,22 @@ test("finds an open bracket or quotation mark but not a legal reference", () => 
   assert.deepEqual(find({ "es-ES": { [kettle]: swap("es-ES", source[kettle]) + " c)" } }), []);
 });
 
+test("paired delimiters must close after opening, but list markers are allowed", () => {
+  const only = { rules: ["brackets"] };
+  const id = "shed.pick";
+  for (const [open, close] of [["(", ")"], ["[", "]"], ["「", "」"], ["『", "』"], ["（", "）"]]) {
+    const broken = `Pick a kettle ${close}or a ladder${open} from the shed`;
+    const correct = `Pick a kettle ${open}or a ladder${close} from the shed`;
+    assert.deepEqual(find({ "es-ES": { [id]: correct } }, only), []);
+    assert.deepEqual(find({ "es-ES": { [id]: broken } }, only), [["brackets", "es-ES", id]]);
+  }
+  assert.deepEqual(find({ "es-ES": { [id]: "a) " + swap("es-ES", source[id]) } }, only), []);
+  assert.deepEqual(find({ "es-ES": { [id]: "2) " + swap("es-ES", source[id]) } }, only), []);
+  const fragment = { name: "demo", source: { fragment: "part )continued(" },
+    locales: { "es-ES": { fragment: "parte )continuación(" } } };
+  assert.deepEqual(lint([fragment], only), []);
+});
+
 test("finds a doubled word unless a language doubles it on purpose", () => {
   const twice = (id) => swap("hu-HU", source[id]).replace(/^(\S+)/u, "$1 $1");
   const only = { rules: ["repeated-word"] };
@@ -272,14 +288,14 @@ test("filters, prints JSON and fails only when asked", (t) => {
     "de-DE": { [lantern]: swap("de-DE", source["garden.repair.lantern.wooden"]) },
   });
   const gate = { "gate.open": "Open the gate (or the door)" };
-  const catalogs = [garden, { name: "gate", source: gate, locales: Object.fromEntries(locales.map((locale) =>
+  const catalogs = [garden, { name: "gate", source: gate, locales: Object.fromEntries(locales.filter((locale) => locale !== "pl-PL").map((locale) =>
     [locale, { "gate.open": swap(locale, gate["gate.open"]).replace(locale === "es-ES" ? ")" : "", "") }])) }];
   for (const { name, source: english, locales: translations } of catalogs) {
     mkdirSync(join(root, name));
     const write = (file, value) => writeFileSync(join(root, name, file + ".json"), JSON.stringify(value));
-    write("manifest", { source: "en-US", locales: Object.fromEntries(["en-US", "en-GB", ...locales].map((locale) => [locale, {}])) });
+    write("manifest", { source: "en-US", locales: Object.fromEntries(["en-US", "en-GB", ...Object.keys(translations)].map((locale) => [locale, {}])) });
     write("en-US", english);
-    for (const locale of locales) write(locale, translations[locale]);
+    for (const [locale, translation] of Object.entries(translations)) write(locale, translation);
   }
   const run = (...args) => spawnSync(process.execPath,
     [fileURLToPath(new URL("../tools/lint.mjs", import.meta.url)), "--root", root, ...args], { encoding: "utf8" });
@@ -300,14 +316,56 @@ test("filters, prints JSON and fails only when asked", (t) => {
   assert.match(text.stdout, /brackets {2}es-ES {2}gate {2}gate\.open[\s\S]*1 to check/u);
   assert.equal(run("--strict").status, 1);
   assert.equal(run("--strict", "--locale", "pl-PL").status, 0);
+  assert.deepEqual(ids("--catalog", "gate", "--locale", "de-DE", "--prefix", "gate."), []);
+  assert.deepEqual(ids("--catalog", "gate,garden", "--locale", "es-ES", "--prefix", "gate."), ["gate.open"]);
   for (const [args, message] of [
     [["--locale", "xx-XX"], /Unknown or English locale xx-XX/u],
     [["--catalog", "attic"], /Unknown catalog attic/u],
     [["--prefix", "attic."], /No ID starts with attic\./u],
+    [["--catalog", "gate", "--prefix", "shed.", "--json"], /No ID starts with shed\./u],
+    [["--catalog", "gate", "--locale", "pl-PL"], /Locale pl-PL is absent from selected catalogs/u],
+    [["--locale", "pl-PL", "--prefix", "gate.", "--strict"], /No ID starts with gate\./u],
     [["--locale="], /Empty --locale/u],
   ]) {
     const result = run(...args);
     assert.notEqual(result.status, 0);
     assert.match(result.stderr, message);
   }
+});
+
+test("same-text does not treat inherited English as a supplied translation", () => {
+  const catalog = {
+    name: "panel",
+    source: { "panel.approve": "Approve request", "panel.cancel": "Cancel request" },
+    locales: {
+      "es-ES": { "panel.approve": "Cancel request" },
+      "fr-FR": { "panel.approve": "Approuver", "panel.cancel": "Annuler" },
+    },
+  };
+  assert.deepEqual(lint([catalog], { rules: ["same-text", "shared-text"] }), []);
+});
+
+test("inherited labels do not suppress a real duplicate in a complete locale", () => {
+  const catalog = {
+    name: "panel",
+    source: { "panel.approve": "Approve request", "panel.cancel": "Cancel request" },
+    locales: {
+      "es-ES": { "panel.approve": "Cancelar", "panel.cancel": "Cancelar" },
+      ...Object.fromEntries(["de-DE", "fr-FR", "it-IT", "pt-BR"].map((locale) =>
+        [locale, { "panel.approve": "Cancel request" }])),
+    },
+  };
+  const hits = lint([catalog], { rules: ["same-text", "shared-text"] });
+  assert.deepEqual(hits.map(({ rule, locale, id, other }) => [rule, locale, id, other]),
+    [["same-text", "es-ES", "panel.approve", "panel.cancel"]]);
+});
+
+test("wrong-label does not treat an inherited peer as its locale's usual text", () => {
+  const shed = { "shed.basket": "Baskets", "attic.lantern": "Lanterns" };
+  const catalogs = fixture();
+  catalogs.push({ name: "labels", source: shed, locales: Object.fromEntries(locales.map((locale) =>
+    [locale, Object.fromEntries(Object.entries(shed).map(([id, en]) => [id, swap(locale, en)]))])) });
+  catalogs[1].locales["es-ES"]["shed.basket"] = "Lanterns";
+  delete catalogs[1].locales["es-ES"]["attic.lantern"];
+  assert.deepEqual(lint(catalogs, { rules: ["wrong-label"] }), []);
 });
