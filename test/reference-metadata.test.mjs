@@ -30,9 +30,15 @@ async function fixture(t) {
 }
 
 test("canonical reference metadata is accepted", async (t) => {
-  const { api, config } = await fixture(t);
+  const { api, config, topics, write } = await fixture(t);
   assert.deepEqual(api.manifest(), config);
   assert.deepEqual(api.validate(), { concepts: 1, locales: 2, entries: 2 });
+  for (const suffix of ["", "\n"]) {
+    write("manifest.json", JSON.stringify(config) + suffix);
+    write("topics.json", JSON.stringify(topics) + suffix);
+    assert.deepEqual(api.manifest(), config);
+    assert.deepEqual(api.validate(), { concepts: 1, locales: 2, entries: 2 });
+  }
 });
 
 test("reference manifest rejects shadowed keys before validation", async (t) => {
@@ -45,6 +51,8 @@ test("reference manifest rejects shadowed keys before validation", async (t) => 
     write("manifest.json", pretty(config).replace('"version": 1,', '"version": 1,\n  ' + duplicate));
     assert.throws(() => api.manifest(), /manifest\.json.*canonical JSON/);
   }
+  write("manifest.json", JSON.stringify(config).replace('"version":1,', '"version":1,"count":19,'));
+  assert.throws(() => api.manifest(), /manifest\.json.*canonical JSON/);
   write("manifest.json", pretty(config));
   assert.deepEqual(api.manifest(), config);
 });
@@ -59,6 +67,8 @@ test("reference topics reject duplicate topic IDs and nested properties", async 
     write("topics.json", duplicate);
     assert.throws(() => api.validate(), /topics\.json.*canonical JSON/);
   }
+  write("topics.json", JSON.stringify(topics).replace('"domain":"control"', '"domain":"old","domain":"control"'));
+  assert.throws(() => api.validate(), /topics\.json.*canonical JSON/);
   write("topics.json", valid);
   assert.deepEqual(api.validate(), { concepts: 1, locales: 2, entries: 2 });
 });
