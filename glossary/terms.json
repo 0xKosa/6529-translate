@@ -3,6 +3,10 @@
     "meaning": "A named conversation or community space on 6529.",
     "guidance": "Keep Wave and Waves as product terms. Preserve the spelling of a community's chosen name. In Slovenian (sl-SI), decline Wave without its silent e: Wave, Wava, Wavu, z Wavom, and in the plural Wavi, Wavov, v Wavih."
   },
+  "Brain": {
+    "meaning": "The part of 6529 where people follow activity across Waves. The Brain tab on a profile shows public Drops and replies.",
+    "guidance": "Keep the name Brain in Latin letters with a capital B in every language. Use Brain alone for tab and menu labels. In sentences, translate the surrounding words and preserve the spelling Brain when adding grammatical endings."
+  },
   "Drop": {
     "meaning": "A post shared in a Wave.",
     "guidance": "Keep Drop as the product noun. Translate the action of posting in context. In Brazilian Portuguese (pt-BR), a post in a Wave is a postagem and to drop is postar; keep Drop for the release of a Meme Card or another NFT collection, and in the name Drop Forge."
