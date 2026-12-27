@@ -1333,7 +1333,7 @@
   "b43940269e59f5e1": "Raporti liston termat origjinalë të secilit grup, etiketat angleze, ID-të dhe temat. Filtri opsional i temës mban një grup nëse ndonjë anëtar i përket asaj teme; ai ruan anëtarët e tjerë, kështu që paqartësia ndërmjet temave mbetet e dukshme. Një raport bosh është i vlefshëm. Gjuhët ose temat e panjohura janë gabime.",
   "2d3e61fd683ebadc": "Këta janë kandidatë për rishikim, jo gabime përkthimi. Kuptime të ndryshme mund të ndajnë ligjërisht një etiketë. Lexo përkufizimet dhe dallimet përpara se të sugjerosh një ndryshim. Raporti nuk ndryshon skedarë dhe nuk zëvendëson vërtetuesin e plotë të referencës. Mbaj private gjetjet e ndjeshme.",
   "16f73cef3a5bf93c": "Regjistrimet që përputhen në katalogët e trashëguar me kopje të plotë shënohen si të trashëguara; mbivendosjet e rralla mbeten të shprehura qartë edhe kur përputhen me anglishten amerikane.",
-  "ab559e6ceea35637": "Lidhja e {1}drejtorisë së gjuhëve{2} me të katër katalogët në 78 gjuhë dhe variante rajonale. Fjalori mbulon 76 prej tyre.",
+  "ab559e6ceea35637": "{1}Drejtoria e gjuhëve{2} përmban lidhje për të katër katalogët në 78 gjuhë dhe variante rajonale. Fjalori mbulon 76 prej tyre.",
   "0f4ba41658bf6240": "Vetëm katalogët e aplikacioneve",
   "cc5c5fc5541104b2": "Këto dy drafte mbulojnë të katër katalogët e aplikacioneve. Fjalori nuk i përfshin ende këto gjuhë.",
   "4253656746a5cd9a": "{1}Në të gjithë sajtin{2}",

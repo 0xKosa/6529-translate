@@ -42,7 +42,7 @@
   "f0f0ce2e56112542": "Utarbeid en rettelse",
   "ae12b6655291bed1": "Hver oppføring lenker til filen sin på GitHub. Kontroller først om det allerede finnes arbeid. De kan foreslå en endring eller åpne en sak direkte fra oppføringen.",
   "82995b8ffb4c44e5": "Les dokumentasjonen",
-  "5771c9004106d3c8": "{1}Om{2} viser prosjektets README. {3}Dokumentasjon{4} inneholder veiledningene på alle 76 språk. Nettstedet bruker de engelske Markdown-filene og oversettelsene i {5}manual{6}. Hvis et avsnitt endres, viser nettstedet den engelske originalen til oversettelsen er oppdatert. {7}Lisenssiden{8} bevarer de originale engelske lisens tekstene.",
+  "5771c9004106d3c8": "{1}Om{2} viser prosjektets README. {3}Dokumentasjon{4} inneholder veiledningene på alle 76 språk. Nettstedet bruker de engelske Markdown-filene og oversettelsene i {5}manual{6}. Hvis et avsnitt endres, viser nettstedet den engelske originalen til oversettelsen er oppdatert. {7}Lisenssiden{8} bevarer de originale engelske lisenstekstene.",
   "3f6b8bcd463a47f4": "Agenter kan bruke {1}dataindeksen{2} og {3}bidragsveiledningen{4}.",
   "b29ee4d5c7f04308": "Bygg nettstedet",
   "86eaa0045a32bf84": "Bruk Node.js 22 og Git. Kjør disse kommandoene fra depotets rot.",
