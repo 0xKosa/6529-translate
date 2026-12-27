@@ -32,7 +32,7 @@ test("Documentation preserves source links, license texts and formatting tokens 
     const files = book.html.languages.split('<div class="fileList">')[1];
     assert(files, tag);
     const rows = files.split("</div></details>").slice(0, -1);
-    assert.equal(rows.length, 75, tag);
+    assert.equal(rows.length, 76, tag);
     for (const row of rows) {
       assert(row.includes("<summary>"), tag);
       assert.equal((row.match(/<a href=/g) ?? []).length, 5, tag);

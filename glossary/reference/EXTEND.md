@@ -28,7 +28,7 @@ Combine these fields when appropriate. A product can use its familiar
 short name while the English glossary term includes a qualifier.
 Keep every digit group in its original field, including repetitions.
 Use the decimal digits customary in each language. Supply complete
-translations for all 75 locales.
+translations for all 76 locales.
 
 ### Source evidence
 

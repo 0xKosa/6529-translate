@@ -33,7 +33,7 @@ You can propose an edit or open an issue directly from the entry.
 
 [About](https://translate.6529.io/about) shows the project README.
 [Documentation](https://translate.6529.io/docs) includes the guides in
-all 75 languages. The site uses the English Markdown files and the
+all 76 languages. The site uses the English Markdown files and the
 translations in [manual](manual/). If a paragraph changes, the site
 shows the English original until the translation is updated.
 The [license page](https://translate.6529.io/license) preserves the

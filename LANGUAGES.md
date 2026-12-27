@@ -5,7 +5,7 @@ The codes distinguish regional variants such as US and UK English.
 
 ## How many people speak these languages?
 
-**About 5.1 billion people speak one of these languages as a first language. That is roughly 63% of the world population.** Our 75 language options correspond to 72 groups in the data. We count US and UK English once, for example.
+**About 5.1 billion people speak one of these languages as a first language. That is roughly 63% of the world population.** Our 76 language options correspond to 73 groups in the data. We count US and UK English once, for example.
 
 [All 2,652 languages and groups in the data](coverage/all-languages.csv) · [Languages we could add, largest first](coverage/languages-to-add.csv)
 
@@ -21,7 +21,7 @@ The last column starts with our current languages and adds each row in order. Th
 | Wu Chinese | 80,000,000 | 65.1% |
 | Jin Chinese | 63,000,000 | 65.9% |
 | Igbo | 60,000,000 | 66.6% |
-| Min Nan Chinese | 59,000,000 | 67.3% |
+| Min Nan Chinese | 59,000,000 | 67.4% |
 | Bhojpuri | 51,000,000 | 68.0% |
 | Hausa | 51,000,000 | 68.6% |
 | Yoruba | 50,000,000 | 69.2% |
@@ -66,6 +66,7 @@ translation replaces it.
 | Armenian | Հայերեն | `hy-AM` | [Sample](glossary/reference/entries/g00001/hy-AM.json) | [Sitewide](catalogs/sitewide/hy-AM.json) | [Search](catalogs/header-search/hy-AM.json) | [Artwork](catalogs/artwork-share/hy-AM.json) | [Page](catalogs/page-share/hy-AM.json) |
 | Assamese | অসমীয়া | `as-IN` | [Sample](glossary/reference/entries/g00001/as-IN.json) | [Sitewide](catalogs/sitewide/as-IN.json) | [Search](catalogs/header-search/as-IN.json) | [Artwork](catalogs/artwork-share/as-IN.json) | [Page](catalogs/page-share/as-IN.json) |
 | Azerbaijani | Azərbaycanca | `az-Latn-AZ` | [Sample](glossary/reference/entries/g00001/az-Latn-AZ.json) | [Sitewide](catalogs/sitewide/az-Latn-AZ.json) | [Search](catalogs/header-search/az-Latn-AZ.json) | [Artwork](catalogs/artwork-share/az-Latn-AZ.json) | [Page](catalogs/page-share/az-Latn-AZ.json) |
+| Basque | Euskara | `eu-ES` | [Sample](glossary/reference/entries/g00001/eu-ES.json) | [Sitewide](catalogs/sitewide/eu-ES.json) | [Search](catalogs/header-search/eu-ES.json) | [Artwork](catalogs/artwork-share/eu-ES.json) | [Page](catalogs/page-share/eu-ES.json) |
 | Bengali | বাংলা | `bn-BD` | [Sample](glossary/reference/entries/g00001/bn-BD.json) | [Sitewide](catalogs/sitewide/bn-BD.json) | [Search](catalogs/header-search/bn-BD.json) | [Artwork](catalogs/artwork-share/bn-BD.json) | [Page](catalogs/page-share/bn-BD.json) |
 | Bosnian | Bosanski | `bs-Latn-BA` | [Sample](glossary/reference/entries/g00001/bs-Latn-BA.json) | [Sitewide](catalogs/sitewide/bs-Latn-BA.json) | [Search](catalogs/header-search/bs-Latn-BA.json) | [Artwork](catalogs/artwork-share/bs-Latn-BA.json) | [Page](catalogs/page-share/bs-Latn-BA.json) |
 | Bulgarian | Български | `bg-BG` | [Sample](glossary/reference/entries/g00001/bg-BG.json) | [Sitewide](catalogs/sitewide/bg-BG.json) | [Search](catalogs/header-search/bg-BG.json) | [Artwork](catalogs/artwork-share/bg-BG.json) | [Page](catalogs/page-share/bg-BG.json) |
@@ -138,10 +139,9 @@ translation replaces it.
 
 ## Application catalogs only
 
-These three drafts cover all four application catalogs. The dictionary does not yet include these languages.
+These two drafts cover all four application catalogs. The dictionary does not yet include these languages.
 
 | Language | Native name | Locale | Sitewide | Header search | Artwork sharing | Page sharing |
 | --- | --- | --- | --- | --- | --- | --- |
-| Basque | Euskara | `eu-ES` | [Sitewide](catalogs/sitewide/eu-ES.json) | [Search](catalogs/header-search/eu-ES.json) | [Artwork](catalogs/artwork-share/eu-ES.json) | [Page](catalogs/page-share/eu-ES.json) |
 | Portuguese (Portugal) | Português (Portugal) | `pt-PT` | [Sitewide](catalogs/sitewide/pt-PT.json) | [Search](catalogs/header-search/pt-PT.json) | [Artwork](catalogs/artwork-share/pt-PT.json) | [Page](catalogs/page-share/pt-PT.json) |
 | Spanish (Latin America) | Español (Latinoamérica) | `es-419` | [Sitewide](catalogs/sitewide/es-419.json) | [Search](catalogs/header-search/es-419.json) | [Artwork](catalogs/artwork-share/es-419.json) | [Page](catalogs/page-share/es-419.json) |
