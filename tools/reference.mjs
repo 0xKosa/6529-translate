@@ -6,6 +6,14 @@ import { fileURLToPath } from "node:url";
 const base = new URL("../glossary/reference/", import.meta.url);
 const read = (path) => readFileSync(new URL(path, base), "utf8");
 const json = (path) => JSON.parse(read(path));
+
+function metadata(path) {
+  const text = read(path);
+  const value = JSON.parse(text);
+  assert(text === JSON.stringify(value, null, 2) + "\n",
+    path + " must use canonical JSON without duplicate keys");
+  return value;
+}
 const fields = ["term", "definition", "example", "distinction"];
 const unsafe = /[\u0000-\u001F\u007F\u202A-\u202E\uFFFD<>]/u;
 const number = /\p{Decimal_Number}/u;
@@ -37,7 +45,7 @@ export function validateEntry(value, source, at) {
 }
 
 export function manifest() {
-  const m = json("manifest.json");
+  const m = metadata("manifest.json");
   assert.equal(m.version, 1);
   assert.equal(m.source, "en-US");
   assert(m.locales.includes(m.source));
@@ -82,7 +90,7 @@ function byName(a, b) {
 
 export function validate() {
   const m = manifest();
-  const topics = json("topics.json");
+  const topics = metadata("topics.json");
   const names = new Set();
   const directories = readdirSync(new URL("entries/", base));
   assert.deepEqual(directories.sort(byName), Array.from(parts(m), (p) => p.name).sort(byName));
