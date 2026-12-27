@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, symlinkSync, unlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -162,4 +162,30 @@ test("batch parsing rejects duplicate fields while preserving punctuation", () =
   const batch = { base: 15000, entries: [entry('He said: "look: here"')] };
   assert.deepEqual(parseBatch(JSON.stringify(batch)), batch);
   assert.throws(() => parseBatch('{"entries":[],"\\u0065ntries":[]}'), /Duplicate JSON key/);
+});
+
+test("a rejected cross-part append leaves no new shard and can be retried", (t) => {
+  const { root, read, json, run, folder } = fixture(t, 249);
+  const file = folder + "es-ES.json";
+  const path = join(root, file);
+  const original = read(file);
+  const backup = join(root, "original-es-ES.json");
+  renameSync(path, backup);
+  try {
+    symlinkSync(backup, path, "file");
+  } catch (error) {
+    if (error.code === "EPERM" || error.code === "ENOSYS") {
+      t.skip("File symlinks unavailable");
+      return;
+    }
+    throw error;
+  }
+  const entries = [entry("New first"), entry("New second")];
+  assert.throws(() => run(entries, { write: true }), /Destination changed during import/);
+  assert.deepEqual(readdirSync(join(root, ref + "entries")), ["g00001"]);
+  assert.equal(json(ref + "manifest.json").count, 249);
+  assert.equal(read(file), original);
+  unlinkSync(path);
+  renameSync(backup, path);
+  assert.equal(run(entries, { write: true }).count, 251);
 });
