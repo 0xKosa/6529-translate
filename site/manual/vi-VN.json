@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Mỗi khái niệm có cùng một ID trong mọi ngôn ngữ. Bạn có thể sử dụng ID đó để so sánh các bản dịch hoặc để hiển thị một định nghĩa bằng ngôn ngữ mà người đọc chọn. {1}Hướng dẫn tham khảo{2} giải thích cách tìm kiếm trong bảng thuật ngữ và đọc các tệp trong ứng dụng của bạn.",
   "c24ddf00c20fff64": "Bản dịch ứng dụng",
   "00723618a9cec6fd": "{1}Các danh mục bản dịch{2} chứa văn bản mà mọi người nhìn thấy và nghe thấy trên 6529.io. Chúng bao gồm các mục menu, nhãn nút, hướng dẫn, cảnh báo và thông báo cho trình đọc màn hình.",
-  "90b1b899852c8577": "{1}Thư mục ngôn ngữ{2} liên kết đến cả bốn danh mục trong 75 ngôn ngữ và biến thể vùng miền.",
   "7346d52d41c796f2": "{1}Xem có bao nhiêu người nói mỗi ngôn ngữ và những ngôn ngữ nào chúng tôi có thể thêm tiếp theo.{2}",
   "840a69bcd3026aee": "Để tái sử dụng một thông điệp trong ứng dụng của bạn, hãy xem {1}ghi chú màn hình{2} để biết cách 6529.io sử dụng nó. Sau đó tra cứu cùng ID thông điệp trong các tệp cho những ngôn ngữ bạn hỗ trợ.",
   "df71b5a60c2dfb02": "Đóng góp",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Thử nghiệm và đánh giá",
   "0eadc751f2eebf6b": "Bạn sẽ thử những mục nào trước? Ai sẽ kiểm tra kết quả? Bạn sẽ giải quyết bất đồng như thế nào?",
   "706b10a4206af243": "Tiến độ",
-  "6c690652fc998c70": "[ ] Phạm vi, người đóng góp, người đánh giá, các mục đã kiểm tra và thay đổi, câu hỏi còn bỏ ngỏ và liên kết đến kết quả hoặc pull request"
+  "6c690652fc998c70": "[ ] Phạm vi, người đóng góp, người đánh giá, các mục đã kiểm tra và thay đổi, câu hỏi còn bỏ ngỏ và liên kết đến kết quả hoặc pull request",
+  "27cf8098c8edfebb": "{1}Thư mục ngôn ngữ{2} liên kết đến tất cả bốn danh mục bằng 78 ngôn ngữ và biến thể khu vực. Từ điển bao gồm 75 trong số đó.",
+  "0f4ba41658bf6240": "Chỉ danh mục ứng dụng",
+  "1c4ab93d4e9fc2a7": "Ba bản nháp này bao gồm tất cả bốn danh mục ứng dụng. Từ điển hiện chưa bao gồm các ngôn ngữ này."
 }

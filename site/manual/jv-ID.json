@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Saben konsep duwe ID sing padha ing saben basa. Sampeyan bisa nggunakake ID kasebut kanggo mbandhingake terjemahan utawa nampilake definisi ing basa sing dipilih pembaca. {1}Pandhuan referensi{2} njlentrehake carane nggoleki glosarium lan maca file ing aplikasi sampeyan.",
   "c24ddf00c20fff64": "Terjemahan aplikasi",
   "00723618a9cec6fd": "{1}Katalog terjemahan{2} ngemot teks sing dideleng lan dirungokake wong ing 6529.io. Iki kalebu item menu, label tombol, instruksi, bebaya lan pengumuman pembaca layar.",
-  "90b1b899852c8577": "{1}Direktori basa{2} nyambungake menyang kabeh papat katalog ing 75 basa lan varian regional.",
   "7346d52d41c796f2": "{1}Delengen pira wong sing nganggo saben basa lan basa apa sing bisa ditambahake sabanjure.{2}",
   "840a69bcd3026aee": "Kanggo nggunakake maneh pesen ing aplikasi sampeyan, priksa {1}cathetan layar{2} kanggo ndeleng carane 6529.io nggunakake. Banjur goleki ID pesen sing padha ing file kanggo basa sing sampeyan dukung.",
   "df71b5a60c2dfb02": "Nyumbang",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot lan review",
   "0eadc751f2eebf6b": "Entri endi sing bakal sampeyan coba dhisik? Sapa sing bakal mriksa asile? Kepiye sampeyan bakal ngrampungake beda pendapat?",
   "706b10a4206af243": "Kemajuan",
-  "6c690652fc998c70": "[ ] Cakupan, kontributor, reviewer, entri sing dipriksa lan diowahi, pitakonan sing isih mbukak lan pranala menyang asil utawa pull request"
+  "6c690652fc998c70": "[ ] Cakupan, kontributor, reviewer, entri sing dipriksa lan diowahi, pitakonan sing isih mbukak lan pranala menyang asil utawa pull request",
+  "27cf8098c8edfebb": "Direktori {1}basa{2} nggayut karo kabeh patang katalog ing 78 basa lan varian regional. Kamus iki nyakup 75 saka kabeh mau.",
+  "0f4ba41658bf6240": "Mung katalog aplikasi",
+  "1c4ab93d4e9fc2a7": "Telung draf iki nyakup kabeh patang katalog aplikasi. Kamus iki durung kalebu basa-basa kasebut."
 }

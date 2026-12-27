@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Har bir tushuncha har bir tilda bir xil IDga ega. Siz bu IDdan tarjimalarni solishtirish yoki ta’rifni o‘quvchi tanlagan tilda ko‘rsatish uchun foydalanishingiz mumkin. {1}Ma’lumotnoma qo‘llanmasi{2} lug‘atdan qanday qidirish va ilovangizdagi fayllarni qanday o‘qishni tushuntiradi.",
   "c24ddf00c20fff64": "Ilova tarjimalari",
   "00723618a9cec6fd": "{1}Tarjima kataloglari{2} 6529.io’da odamlar ko‘radigan va eshitadigan matnni o‘z ichiga oladi. Ularga menyu bandlari, tugma yorliqlari, ko‘rsatmalar, ogohlantirishlar va ekran o‘quvchi e’lonlari kiradi.",
-  "90b1b899852c8577": "{1}Tillar katalogi{2} 75 tilda va hududiy variantlarda to‘rtta katalogning barchasiga havola qiladi.",
   "7346d52d41c796f2": "{1}Har bir tilda qancha odam gaplashishini va keyingi qaysi tillarni qo‘shishimiz mumkinligini ko‘ring.{2}",
   "840a69bcd3026aee": "Xabarni ilovangizda qayta ishlatish uchun {1}ekran izohlarini{2} tekshirib, 6529.io undan qanday foydalanishini ko‘ring. So‘ngra qo‘llab-quvvatlaydigan tillaringiz fayllaridan xuddi shu xabar IDni qidiring.",
   "df71b5a60c2dfb02": "Hissa qo‘shish",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Sinov va ko‘rib chiqish",
   "0eadc751f2eebf6b": "Qaysi yozuvlarni birinchi bo‘lib sinab ko‘rasiz? Natijalarni kim tekshiradi? Kelishmovchiliklarni qanday hal qilasiz?",
   "706b10a4206af243": "Jarayon",
-  "6c690652fc998c70": "[ ] Qamrov, hissa qo‘shuvchi, tekshiruvchi, tekshirilgan va o‘zgartirilgan yozuvlar, ochiq savollar hamda natijalar yoki pull requestga havola"
+  "6c690652fc998c70": "[ ] Qamrov, hissa qo‘shuvchi, tekshiruvchi, tekshirilgan va o‘zgartirilgan yozuvlar, ochiq savollar hamda natijalar yoki pull requestga havola",
+  "27cf8098c8edfebb": "{1}Til katalogi{2} 78 ta til va mintaqaviy variantlardagi barcha to‘rtta kataloglarga havola beradi. Lug‘at ularning 75 tasini qamrab oladi.",
+  "0f4ba41658bf6240": "Faqat dastur kataloglari",
+  "1c4ab93d4e9fc2a7": "Ushbu uchta loyiha barcha to‘rtta dastur kataloglarini qamrab oladi. Lug‘at hali bu tillarni o‘z ichiga olmaydi."
 }

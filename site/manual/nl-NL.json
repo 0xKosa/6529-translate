@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Elk concept heeft dezelfde ID in elke taal. Je kunt die ID gebruiken om vertalingen te vergelijken of om een definitie weer te geven in de taal die een lezer kiest. De {1}referentiegids{2} legt uit hoe je de woordenlijst doorzoekt en de bestanden in je applicatie leest.",
   "c24ddf00c20fff64": "Applicatievertalingen",
   "00723618a9cec6fd": "De {1}vertaalcatalogi{2} bevatten de tekst die mensen zien en horen op 6529.io. Ze omvatten menu-items, knoplabels, instructies, waarschuwingen en schermlezeraankondigingen.",
-  "90b1b899852c8577": "De {1}taaldirectory{2} linkt naar alle vier catalogi in 75 talen en regionale varianten.",
   "7346d52d41c796f2": "{1}Bekijk hoeveel mensen elke taal spreken en welke talen we hierna zouden kunnen toevoegen.{2}",
   "840a69bcd3026aee": "Om een bericht in je applicatie te hergebruiken, bekijk je de {1}schermnotities{2} om te zien hoe 6529.io het gebruikt. Zoek daarna dezelfde bericht-ID op in de bestanden voor de talen die je ondersteunt.",
   "df71b5a60c2dfb02": "Bijdragen",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot en beoordeling",
   "0eadc751f2eebf6b": "Welke vermeldingen probeer je eerst? Wie controleert de resultaten? Hoe los je meningsverschillen op?",
   "706b10a4206af243": "Voortgang",
-  "6c690652fc998c70": "[ ] Bereik, bijdrager, beoordelaar, gecontroleerde en gewijzigde vermeldingen, open vragen en link naar resultaten of pull request"
+  "6c690652fc998c70": "[ ] Bereik, bijdrager, beoordelaar, gecontroleerde en gewijzigde vermeldingen, open vragen en link naar resultaten of pull request",
+  "27cf8098c8edfebb": "De {1}taaldirectory{2} linkt naar alle vier de catalogi in 78 talen en regionale varianten. Het woordenboek dekt 75 ervan.",
+  "0f4ba41658bf6240": "Alleen toepassingscatalogi",
+  "1c4ab93d4e9fc2a7": "Deze drie concepten dekken alle vier de toepassingscatalogi. Het woordenboek bevat deze talen nog niet."
 }

@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Każde pojęcie ma ten sam identyfikator w każdym języku. Możesz użyć tego identyfikatora, aby porównać tłumaczenia lub wyświetlić definicję w języku wybranym przez czytelnika. {1}Przewodnik referencyjny{2} wyjaśnia, jak przeszukiwać słownik i odczytywać pliki w swojej aplikacji.",
   "c24ddf00c20fff64": "Tłumaczenia aplikacji",
   "00723618a9cec6fd": "{1}Katalogi tłumaczeń{2} zawierają tekst, który ludzie widzą i słyszą na 6529.io. Obejmują one elementy menu, etykiety przycisków, instrukcje, ostrzeżenia i komunikaty czytnika ekranu.",
-  "90b1b899852c8577": "{1}Katalog języków{2} zawiera linki do wszystkich czterech katalogów w 75 językach i wariantach regionalnych.",
   "7346d52d41c796f2": "{1}Zobacz, ile osób mówi każdym językiem i jakie języki moglibyśmy dodać w następnej kolejności.{2}",
   "840a69bcd3026aee": "Aby ponownie wykorzystać wiadomość w swojej aplikacji, sprawdź {1}notatki ekranowe{2}, aby zobaczyć, jak 6529.io jej używa. Następnie odszukaj ten sam identyfikator wiadomości w plikach dla obsługiwanych języków.",
   "df71b5a60c2dfb02": "Współtworzenie",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilotaż i przegląd",
   "0eadc751f2eebf6b": "Które wpisy wypróbujesz najpierw? Kto sprawdzi wyniki? Jak rozstrzygniesz rozbieżności?",
   "706b10a4206af243": "Postęp",
-  "6c690652fc998c70": "[ ] Zakres, współtwórca, recenzent, sprawdzone i zmienione wpisy, otwarte pytania oraz link do wyników lub pull requesta"
+  "6c690652fc998c70": "[ ] Zakres, współtwórca, recenzent, sprawdzone i zmienione wpisy, otwarte pytania oraz link do wyników lub pull requesta",
+  "27cf8098c8edfebb": "{1}Katalog językowy{2} zawiera łącza do wszystkich czterech katalogów w 78 językach i wariantach regionalnych. Słownik obejmuje 75 z nich.",
+  "0f4ba41658bf6240": "Tylko katalogi aplikacji",
+  "1c4ab93d4e9fc2a7": "Te trzy wersje robocze obejmują wszystkie cztery katalogi aplikacji. Słownik nie zawiera jeszcze tych języków."
 }

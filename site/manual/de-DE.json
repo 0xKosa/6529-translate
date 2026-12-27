@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Jedes Konzept hat in jeder Sprache dieselbe ID. Du kannst diese ID verwenden, um Übersetzungen zu vergleichen oder eine Definition in der Sprache anzuzeigen, die ein Leser wählt. Der {1}Referenzleitfaden{2} erklärt, wie du das Glossar durchsuchst und die Dateien in deiner Anwendung liest.",
   "c24ddf00c20fff64": "Anwendungsübersetzungen",
   "00723618a9cec6fd": "Die {1}Übersetzungskataloge{2} enthalten den Text, den Menschen auf 6529.io sehen und hören. Sie umfassen Menüpunkte, Schaltflächenbeschriftungen, Anleitungen, Warnungen und Screenreader-Ansagen.",
-  "90b1b899852c8577": "Das {1}Sprachverzeichnis{2} verlinkt auf alle vier Kataloge in 75 Sprachen und regionalen Varianten.",
   "7346d52d41c796f2": "{1}Sieh dir an, wie viele Menschen jede Sprache sprechen und welche Sprachen wir als Nächstes hinzufügen könnten.{2}",
   "840a69bcd3026aee": "Um eine Nachricht in deiner Anwendung wiederzuverwenden, prüfe die {1}Bildschirmhinweise{2}, um zu sehen, wie 6529.io sie verwendet. Suche dann dieselbe Nachrichten-ID in den Dateien für die Sprachen, die du unterstützt.",
   "df71b5a60c2dfb02": "Mitwirken",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot und Prüfung",
   "0eadc751f2eebf6b": "Welche Einträge wirst du zuerst ausprobieren? Wer prüft die Ergebnisse? Wie wirst du Meinungsverschiedenheiten lösen?",
   "706b10a4206af243": "Fortschritt",
-  "6c690652fc998c70": "[ ] Umfang, Mitwirkende, Prüfende, geprüfte und geänderte Einträge, offene Fragen und Link zu Ergebnissen oder Pull Request"
+  "6c690652fc998c70": "[ ] Umfang, Mitwirkende, Prüfende, geprüfte und geänderte Einträge, offene Fragen und Link zu Ergebnissen oder Pull Request",
+  "27cf8098c8edfebb": "Das {1}Sprachenverzeichnis{2} verlinkt auf alle vier Kataloge in 78 Sprachen und regionalen Varianten. Das Wörterbuch deckt 75 davon ab.",
+  "0f4ba41658bf6240": "Nur Anwendungskataloge",
+  "1c4ab93d4e9fc2a7": "Diese drei Entwürfe decken alle vier Anwendungskataloge ab. Das Wörterbuch enthält diese Sprachen noch nicht."
 }

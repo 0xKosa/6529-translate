@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Setiap konsep memiliki ID yang sama dalam setiap bahasa. Anda dapat menggunakan ID tersebut untuk membandingkan terjemahan atau menampilkan definisi dalam bahasa yang dipilih pembaca. {1}Panduan referensi{2} menjelaskan cara mencari di glosarium dan membaca file di aplikasi Anda.",
   "c24ddf00c20fff64": "Terjemahan aplikasi",
   "00723618a9cec6fd": "{1}Katalog terjemahan{2} berisi teks yang dilihat dan didengar orang di 6529.io. Katalog ini mencakup item menu, label tombol, petunjuk, peringatan, dan pengumuman pembaca layar.",
-  "90b1b899852c8577": "{1}Direktori bahasa{2} menautkan ke keempat katalog dalam 75 bahasa dan varian regional.",
   "7346d52d41c796f2": "{1}Lihat berapa banyak orang yang berbicara setiap bahasa dan bahasa apa yang bisa kami tambahkan berikutnya.{2}",
   "840a69bcd3026aee": "Untuk menggunakan kembali pesan di aplikasi Anda, periksa {1}catatan layar{2} untuk melihat bagaimana 6529.io menggunakannya. Lalu cari ID pesan yang sama di file untuk bahasa yang Anda dukung.",
   "df71b5a60c2dfb02": "Berkontribusi",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot dan tinjauan",
   "0eadc751f2eebf6b": "Entri mana yang akan Anda coba terlebih dahulu? Siapa yang akan memeriksa hasilnya? Bagaimana Anda akan menyelesaikan perbedaan pendapat?",
   "706b10a4206af243": "Kemajuan",
-  "6c690652fc998c70": "[ ] Cakupan, kontributor, peninjau, entri yang diperiksa dan diubah, pertanyaan terbuka, dan tautan ke hasil atau pull request"
+  "6c690652fc998c70": "[ ] Cakupan, kontributor, peninjau, entri yang diperiksa dan diubah, pertanyaan terbuka, dan tautan ke hasil atau pull request",
+  "27cf8098c8edfebb": "{1}Direktori bahasa{2} menautkan ke keempat katalog dalam 78 bahasa dan varian regional. Kamus ini mencakup 75 di antaranya.",
+  "0f4ba41658bf6240": "Hanya katalog aplikasi",
+  "1c4ab93d4e9fc2a7": "Ketiga draf ini mencakup keempat katalog aplikasi. Kamus ini belum mencakup bahasa-bahasa tersebut."
 }

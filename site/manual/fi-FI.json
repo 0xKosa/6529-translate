@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Jokaisella käsitteellä on sama ID kaikilla kielillä. Voit käyttää tätä ID:tä käännösten vertailuun tai näyttää määritelmän lukijan valitsemalla kielellä. {1}Viiteopas{2} selittää, miten sanastosta haetaan ja miten tiedostoja luetaan sovelluksessasi.",
   "c24ddf00c20fff64": "Sovelluksen käännökset",
   "00723618a9cec6fd": "{1}Käännösluettelot{2} sisältävät tekstin, jonka ihmiset näkevät ja kuulevat 6529.io:ssa. Niihin kuuluvat valikkokohdat, painikkeiden tekstit, ohjeet, varoitukset ja ruudunlukijan ilmoitukset.",
-  "90b1b899852c8577": "{1}Kielihakemisto{2} linkittää kaikkiin neljään luetteloon 75 kielellä ja alueellisella variantilla.",
   "7346d52d41c796f2": "{1}Katso, kuinka moni puhuu kutakin kieltä ja mitä kieliä voisimme lisätä seuraavaksi.{2}",
   "840a69bcd3026aee": "Voit käyttää viestiä uudelleen sovelluksessasi tarkistamalla {1}näyttöhuomautukset{2}, joista näet, miten 6529.io käyttää sitä. Etsi sitten sama viesti-ID tukemiesi kielten tiedostoista.",
   "df71b5a60c2dfb02": "Osallistuminen",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilotti ja tarkistus",
   "0eadc751f2eebf6b": "Mitkä merkinnät kokeilet ensin? Kuka tarkistaa tulokset? Miten ratkaiset erimielisyydet?",
   "706b10a4206af243": "Edistyminen",
-  "6c690652fc998c70": "[ ] Laajuus, avustaja, tarkistaja, tarkistetut ja muutetut merkinnät, avoimet kysymykset ja linkki tuloksiin tai pull requestiin"
+  "6c690652fc998c70": "[ ] Laajuus, avustaja, tarkistaja, tarkistetut ja muutetut merkinnät, avoimet kysymykset ja linkki tuloksiin tai pull requestiin",
+  "27cf8098c8edfebb": "{1}Kielihakemisto{2} linkittää kaikkiin neljään luetteloon 78 kielellä ja niiden alueellisilla muunnelmilla. Sanakirja kattaa niistä 75.",
+  "0f4ba41658bf6240": "Vain sovellusluettelot",
+  "1c4ab93d4e9fc2a7": "Nämä kolme luonnosta kattavat kaikki neljä sovellusluetteloa. Sanakirja ei vielä sisällä näitä kieliä."
 }

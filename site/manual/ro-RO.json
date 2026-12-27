@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Fiecare concept are același ID în fiecare limbă. Poți folosi acel ID pentru a compara traduceri sau pentru a afișa o definiție în limba aleasă de cititor. {1}Ghidul de referință{2} explică cum să cauți în glosar și cum să citești fișierele în aplicația ta.",
   "c24ddf00c20fff64": "Traduceri ale aplicațiilor",
   "00723618a9cec6fd": "{1}Cataloagele de traduceri{2} conțin textul pe care oamenii îl văd și îl aud pe 6529.io. Acestea includ elemente de meniu, etichete de butoane, instrucțiuni, avertismente și anunțuri pentru cititoarele de ecran.",
-  "90b1b899852c8577": "{1}Directorul de limbi{2} oferă linkuri către toate cele patru cataloage în 75 de limbi și variante regionale.",
   "7346d52d41c796f2": "{1}Vedeți câte persoane vorbesc fiecare limbă și ce limbi am putea adăuga în continuare.{2}",
   "840a69bcd3026aee": "Pentru a reutiliza un mesaj în aplicația ta, verifică {1}notele de ecran{2} pentru a vedea cum îl folosește 6529.io. Apoi caută același ID de mesaj în fișierele pentru limbile pe care le susții.",
   "df71b5a60c2dfb02": "Contribuții",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot și revizuire",
   "0eadc751f2eebf6b": "Ce intrări veți încerca mai întâi? Cine va verifica rezultatele? Cum veți rezolva dezacordurile?",
   "706b10a4206af243": "Progres",
-  "6c690652fc998c70": "[ ] Domeniu, contributor, revizor, intrări verificate și modificate, întrebări deschise și link către rezultate sau pull request"
+  "6c690652fc998c70": "[ ] Domeniu, contributor, revizor, intrări verificate și modificate, întrebări deschise și link către rezultate sau pull request",
+  "27cf8098c8edfebb": "Directorul {1}de limbi{2} trimite către toate cele patru cataloage în 78 de limbi și variante regionale. Dicționarul acoperă 75 dintre acestea.",
+  "0f4ba41658bf6240": "Doar cataloagele de aplicații",
+  "1c4ab93d4e9fc2a7": "Aceste trei ciorne acoperă toate cele patru cataloage de aplicații. Dicționarul nu include încă aceste limbi."
 }

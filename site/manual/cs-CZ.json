@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Každý koncept má stejné ID ve všech jazycích. Toto ID můžete použít k porovnání překladů nebo k zobrazení definice v jazyce, který si čtenář zvolí. {1}Referenční příručka{2} vysvětluje, jak prohledávat slovník a číst soubory ve vaší aplikaci.",
   "c24ddf00c20fff64": "Překlady aplikací",
   "00723618a9cec6fd": "{1}Katalogy překladů{2} obsahují text, který lidé na 6529.io vidí a slyší. Zahrnují položky nabídek, popisky tlačítek, pokyny, varování a oznámení pro čtečky obrazovky.",
-  "90b1b899852c8577": "{1}Adresář jazyků{2} odkazuje na všechny čtyři katalogy v 75 jazycích a regionálních variantách.",
   "7346d52d41c796f2": "{1}Podívejte se, kolik lidí mluví jednotlivými jazyky a které jazyky bychom mohli přidat dál.{2}",
   "840a69bcd3026aee": "Chcete-li zprávu znovu použít ve své aplikaci, zkontrolujte {1}poznámky k obrazovce{2}, abyste viděli, jak ji 6529.io používá. Poté vyhledejte stejné ID zprávy v souborech pro jazyky, které podporujete.",
   "df71b5a60c2dfb02": "Přispívání",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot a revize",
   "0eadc751f2eebf6b": "Které položky vyzkoušíte nejdříve? Kdo zkontroluje výsledky? Jak vyřešíte neshody?",
   "706b10a4206af243": "Pokrok",
-  "6c690652fc998c70": "[ ] Rozsah, přispěvatel, recenzent, zkontrolované a změněné položky, otevřené otázky a odkaz na výsledky nebo pull request"
+  "6c690652fc998c70": "[ ] Rozsah, přispěvatel, recenzent, zkontrolované a změněné položky, otevřené otázky a odkaz na výsledky nebo pull request",
+  "27cf8098c8edfebb": "{1}Jazykový adresář{2} odkazuje na všechny čtyři katalogy v 78 jazycích a regionálních variantách. Slovník pokrývá 75 z nich.",
+  "0f4ba41658bf6240": "Pouze katalogy aplikací",
+  "1c4ab93d4e9fc2a7": "Tyto tři návrhy pokrývají všechny čtyři katalogy aplikací. Slovník zatím tyto jazyky neobsahuje."
 }

@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Hvert hugtak hefur sama auðkenni á öllum tungumálum. Þú getur notað það auðkenni til að bera saman þýðingar eða til að sýna skilgreiningu á því tungumáli sem lesandinn velur. {1}Viðmiðunarleiðarvísirinn{2} útskýrir hvernig á að leita í orðabókinni og lesa skrárnar í forritinu þínu.",
   "c24ddf00c20fff64": "Þýðingar forrita",
   "00723618a9cec6fd": "{1}Þýðingaskrárnar{2} innihalda textann sem fólk sér og heyrir á 6529.io. Þær innihalda valmyndaratriði, hnappatexta, leiðbeiningar, viðvaranir og tilkynningar skjálesara.",
-  "90b1b899852c8577": "{1}Tungumálaskráin{2} tengir á allar fjórar skrárnar á 75 tungumálum og svæðisafbrigðum.",
   "7346d52d41c796f2": "{1}Sjáðu hversu margir tala hvert tungumál og hvaða tungumál við gætum bætt við næst.{2}",
   "840a69bcd3026aee": "Til að endurnýta skilaboð í forritinu þínu skaltu skoða {1}skjáathugasemdirnar{2} til að sjá hvernig 6529.io notar þau. Leitaðu síðan að sama skilaboðaauðkenni í skránum fyrir þau tungumál sem þú styður.",
   "df71b5a60c2dfb02": "Framlög",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Tilraun og yfirferð",
   "0eadc751f2eebf6b": "Hvaða færslur muntu prófa fyrst? Hver mun athuga niðurstöðurnar? Hvernig muntu leysa ágreining?",
   "706b10a4206af243": "Framvinda",
-  "6c690652fc998c70": "[ ] Umfang, þátttakandi, yfirlesari, færslur athugaðar og breyttar, opnar spurningar og tengill á niðurstöður eða pull request"
+  "6c690652fc998c70": "[ ] Umfang, þátttakandi, yfirlesari, færslur athugaðar og breyttar, opnar spurningar og tengill á niðurstöður eða pull request",
+  "27cf8098c8edfebb": "{1}Tungumálaskráin{2} tengir í öll fjögur vörulistana á 78 tungumálum og svæðisafbrigðum. Orðabókin nær yfir 75 þeirra.",
+  "0f4ba41658bf6240": "Einungis forritaskrár",
+  "1c4ab93d4e9fc2a7": "Þessar þrjár drög ná yfir allar fjórar forritaskrárnar. Orðabókin inniheldur ekki þessi tungumál ennþá."
 }

@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Cada concepte té el mateix ID en tots els idiomes. Pots utilitzar aquest ID per comparar traduccions o per mostrar una definició en l'idioma que triï el lector. La {1}guia de referència{2} explica com cercar al glossari i llegir els fitxers a la teva aplicació.",
   "c24ddf00c20fff64": "Traduccions d'aplicacions",
   "00723618a9cec6fd": "Els {1}catàlegs de traducció{2} contenen el text que la gent veu i sent a 6529.io. Inclouen elements de menú, etiquetes de botons, instruccions, avisos i anuncis per a lectors de pantalla.",
-  "90b1b899852c8577": "El {1}directori d'idiomes{2} enllaça amb els quatre catàlegs en 75 idiomes i variants regionals.",
   "7346d52d41c796f2": "{1}Mira quantes persones parlen cada llengua i quines llengües podríem afegir a continuació.{2}",
   "840a69bcd3026aee": "Per reutilitzar un missatge a la teva aplicació, consulta les {1}notes de pantalla{2} per veure com l'utilitza 6529.io. Després busca el mateix ID de missatge als fitxers dels idiomes que admetes.",
   "df71b5a60c2dfb02": "Contribuir",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot i revisió",
   "0eadc751f2eebf6b": "Quines entrades provaràs primer? Qui comprovarà els resultats? Com resoldràs els desacords?",
   "706b10a4206af243": "Progrés",
-  "6c690652fc998c70": "[ ] Abast, col·laborador, revisor, entrades comprovades i canviades, preguntes obertes i enllaç als resultats o a la pull request"
+  "6c690652fc998c70": "[ ] Abast, col·laborador, revisor, entrades comprovades i canviades, preguntes obertes i enllaç als resultats o a la pull request",
+  "27cf8098c8edfebb": "L'{1}directori d'idiomes{2} enllaça als quatre catàlegs en 78 idiomes i variants regionals. El diccionari en cobreix 75.",
+  "0f4ba41658bf6240": "Només catàlegs d'aplicacions",
+  "1c4ab93d4e9fc2a7": "Aquests tres esborranys cobreixen els quatre catàlegs d'aplicacions. El diccionari encara no inclou aquests idiomes."
 }

@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Svaki pojam ima isti ID na svakom jeziku. Taj ID možete koristiti za upoređivanje prijevoda ili za prikaz definicije na jeziku koji čitalac odabere. {1}Referentni vodič{2} objašnjava kako pretraživati glosar i čitati datoteke u vašoj aplikaciji.",
   "c24ddf00c20fff64": "Prijevodi aplikacije",
   "00723618a9cec6fd": "{1}Katalozi prijevoda{2} sadrže tekst koji ljudi vide i čuju na 6529.io. Uključuju stavke menija, oznake dugmadi, uputstva, upozorenja i najave čitača ekrana.",
-  "90b1b899852c8577": "{1}Direktorij jezika{2} vodi do sva četiri kataloga na 75 jezika i regionalnih varijanti.",
   "7346d52d41c796f2": "{1}Pogledajte koliko ljudi govori svaki jezik i koje bismo jezike mogli dodati sljedeće.{2}",
   "840a69bcd3026aee": "Da biste ponovo koristili poruku u svojoj aplikaciji, provjerite {1}bilješke o ekranu{2} da vidite kako je 6529.io koristi. Zatim potražite isti ID poruke u datotekama za jezike koje podržavate.",
   "df71b5a60c2dfb02": "Doprinošenje",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot i pregled",
   "0eadc751f2eebf6b": "Koje ćete unose prvo isprobati? Ko će provjeriti rezultate? Kako ćete riješiti nesuglasice?",
   "706b10a4206af243": "Napredak",
-  "6c690652fc998c70": "[ ] Obim, saradnik, recenzent, provjereni i izmijenjeni unosi, otvorena pitanja i link na rezultate ili pull request"
+  "6c690652fc998c70": "[ ] Obim, saradnik, recenzent, provjereni i izmijenjeni unosi, otvorena pitanja i link na rezultate ili pull request",
+  "27cf8098c8edfebb": "{1}Jezički direktorij{2} povezuje sva četiri kataloga na 78 jezika i regionalnih varijanti. Rječnik pokriva 75 od njih.",
+  "0f4ba41658bf6240": "Samo katalozi aplikacija",
+  "1c4ab93d4e9fc2a7": "Ova tri nacrta pokrivaju sva četiri kataloga aplikacija. Rječnik još ne uključuje ove jezike."
 }

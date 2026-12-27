@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Kiekviena sąvoka turi tą patį ID visomis kalbomis. Šį ID galite naudoti vertimams palyginti arba apibrėžimui rodyti skaitytojo pasirinkta kalba. {1}Nuorodų vadovas{2} paaiškina, kaip ieškoti žodyne ir skaityti failus savo programoje.",
   "c24ddf00c20fff64": "Programos vertimai",
   "00723618a9cec6fd": "{1}Vertimų kataloguose{2} yra tekstas, kurį žmonės mato ir girdi 6529.io. Juose yra meniu punktai, mygtukų užrašai, instrukcijos, įspėjimai ir ekrano skaitytuvo pranešimai.",
-  "90b1b899852c8577": "{1}Kalbų katalogas{2} pateikia nuorodas į visus keturis katalogus 75 kalbomis ir regioniniais variantais.",
   "7346d52d41c796f2": "{1}Sužinokite, kiek žmonių kalba kiekviena kalba ir kokias kalbas galėtume pridėti toliau.{2}",
   "840a69bcd3026aee": "Norėdami naudoti pranešimą savo programoje, patikrinkite {1}ekrano pastabas{2}, kad pamatytumėte, kaip 6529.io jį naudoja. Tada suraskite tą patį pranešimo ID jums palaikomų kalbų failuose.",
   "df71b5a60c2dfb02": "Prisidėjimas",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Bandomasis etapas ir peržiūra",
   "0eadc751f2eebf6b": "Kuriuos įrašus išbandysite pirmiausia? Kas patikrins rezultatus? Kaip spręsite nesutarimus?",
   "706b10a4206af243": "Pažanga",
-  "6c690652fc998c70": "[ ] Apimtis, bendraautoris, recenzentas, patikrinti ir pakeisti įrašai, atviri klausimai ir nuoroda į rezultatus arba pull request"
+  "6c690652fc998c70": "[ ] Apimtis, bendraautoris, recenzentas, patikrinti ir pakeisti įrašai, atviri klausimai ir nuoroda į rezultatus arba pull request",
+  "27cf8098c8edfebb": "{1}Kalbų katalogas{2} pateikia nuorodas į visus keturis katalogus 78 kalbomis ir regioniniais variantais. Žodynas apima 75 iš jų.",
+  "0f4ba41658bf6240": "Tik programų katalogai",
+  "1c4ab93d4e9fc2a7": "Šie trys juodraščiai apima visus keturis programų katalogus. Žodynas dar neapima šių kalbų."
 }

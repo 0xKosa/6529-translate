@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Ang bawat konsepto ay may parehong ID sa bawat wika. Maaari mong gamitin ang ID na iyon para ihambing ang mga pagsasalin o para ipakita ang isang depinisyon sa wikang pinipili ng mambabasa. Ipinapaliwanag ng {1}reference guide{2} kung paano hanapin sa glossary at basahin ang mga file sa iyong application.",
   "c24ddf00c20fff64": "Mga pagsasalin ng application",
   "00723618a9cec6fd": "Naglalaman ang {1}mga translation catalog{2} ng tekstong nakikita at naririnig ng mga tao sa 6529.io. Kasama rito ang mga menu item, button label, tagubilin, babala at screen reader announcements.",
-  "90b1b899852c8577": "Naglilink ang {1}language directory{2} sa lahat ng apat na catalog sa 75 wika at rehiyonal na variant.",
   "7346d52d41c796f2": "{1}Tingnan kung ilang tao ang nagsasalita ng bawat wika at kung aling mga wika ang maaari naming idagdag sa susunod.{2}",
   "840a69bcd3026aee": "Para magamit muli ang isang mensahe sa iyong application, tingnan ang {1}screen notes{2} para makita kung paano ito ginagamit ng 6529.io. Pagkatapos, hanapin ang parehong message ID sa mga file para sa mga wikang sinusuportahan mo.",
   "df71b5a60c2dfb02": "Pag-aambag",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot at pagsusuri",
   "0eadc751f2eebf6b": "Aling mga entry ang susubukan mo muna? Sino ang magsusuri ng mga resulta? Paano mo aayusin ang mga hindi pagkakasundo?",
   "706b10a4206af243": "Progreso",
-  "6c690652fc998c70": "[ ] Saklaw, contributor, reviewer, mga entry na sinuri at binago, mga bukas na tanong at link sa mga resulta o pull request"
+  "6c690652fc998c70": "[ ] Saklaw, contributor, reviewer, mga entry na sinuri at binago, mga bukas na tanong at link sa mga resulta o pull request",
+  "27cf8098c8edfebb": "Ang {1}direktoryo ng wika{2} ay nag-uugnay sa lahat ng apat na katalogo sa 78 wika at rehiyonal na varyant. Sakop ng diksyunaryo ang 75 sa mga ito.",
+  "0f4ba41658bf6240": "Mga katalogo ng aplikasyon lamang",
+  "1c4ab93d4e9fc2a7": "Sakop ng tatlong draft na ito ang lahat ng apat na katalogo ng aplikasyon. Hindi pa kasama sa diksyunaryo ang mga wikang ito."
 }

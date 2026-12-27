@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Hər konseptin hər dildə eyni ID-si var. Siz bu ID-dən tərcümələri müqayisə etmək və ya tərifi oxucunun seçdiyi dildə göstərmək üçün istifadə edə bilərsiniz. {1}Arayış bələdçisi{2} lüğətdə necə axtarış etməyi və faylları tətbiqinizdə necə oxumağı izah edir.",
   "c24ddf00c20fff64": "Tətbiq tərcümələri",
   "00723618a9cec6fd": "{1}Tərcümə kataloqları{2} 6529.io-da insanların gördüyü və eşitdiyi mətnləri ehtiva edir. Onlara menyu elementləri, düymə etiketləri, təlimatlar, xəbərdarlıqlar və ekran oxuyucusu bildirişləri daxildir.",
-  "90b1b899852c8577": "{1}Dil kataloqu{2} 75 dildə və regional variantda bütün dörd kataloqa keçid verir.",
   "7346d52d41c796f2": "{1}Baxın görün neçə nəfər hər dildə danışır və növbəti hansı dilləri əlavə edə bilərik.{2}",
   "840a69bcd3026aee": "Mesajı tətbiqinizdə təkrar istifadə etmək üçün {1}ekran qeydlərinə{2} baxaraq 6529.io-nun ondan necə istifadə etdiyini görün. Sonra dəstəklədiyiniz dillərin fayllarında həmin mesaj ID-sini axtarın.",
   "df71b5a60c2dfb02": "Töhfə vermə",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot və baxış",
   "0eadc751f2eebf6b": "Hansı girişləri ilk sınayacaqsınız? Nəticələri kim yoxlayacaq? Fikir ayrılıqlarını necə həll edəcəksiniz?",
   "706b10a4206af243": "İrəliləyiş",
-  "6c690652fc998c70": "[ ] Əhatə dairəsi, töhfə verən, rəyçi, yoxlanılan və dəyişdirilən girişlər, açıq suallar və nəticələrə və ya pull request-ə keçid"
+  "6c690652fc998c70": "[ ] Əhatə dairəsi, töhfə verən, rəyçi, yoxlanılan və dəyişdirilən girişlər, açıq suallar və nəticələrə və ya pull request-ə keçid",
+  "27cf8098c8edfebb": "{1}Dil kataloqu{2} 78 dil və regional variantda bütün dörd kataloqa keçid verir. Lüğət onlardan 75-ni əhatə edir.",
+  "0f4ba41658bf6240": "Yalnız tətbiq kataloqları",
+  "1c4ab93d4e9fc2a7": "Bu üç qaralama bütün dörd tətbiq kataloqunu əhatə edir. Lüğət hələ bu dilləri daxil etmir."
 }

@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Elke konsep het dieselfde ID in elke taal. Jy kan daardie ID gebruik om vertalings te vergelyk of om 'n definisie in die taal te vertoon wat 'n leser kies. Die {1}verwysingsgids{2} verduidelik hoe om die woordelys te deursoek en die lêers in jou toepassing te lees.",
   "c24ddf00c20fff64": "Toepassingsvertalings",
   "00723618a9cec6fd": "Die {1}vertaalkatalogusse{2} bevat die teks wat mense op 6529.io sien en hoor. Dit sluit kieslysitems, knoppie-etikette, instruksies, waarskuwings en skermleser-aankondigings in.",
-  "90b1b899852c8577": "Die {1}taalgids{2} skakel na al vier katalogusse in 75 tale en streeksvariante.",
   "7346d52d41c796f2": "{1}Sien hoeveel mense elke taal praat en watter tale ons volgende kan byvoeg.{2}",
   "840a69bcd3026aee": "Om 'n boodskap in jou toepassing te hergebruik, kyk na die {1}skermnotas{2} om te sien hoe 6529.io dit gebruik. Soek dan dieselfde boodskap-ID op in die lêers vir die tale wat jy ondersteun.",
   "df71b5a60c2dfb02": "Bydra",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Loods en hersien",
   "0eadc751f2eebf6b": "Watter inskrywings sal jy eerste probeer? Wie sal die resultate nagaan? Hoe sal jy meningsverskille oplos?",
   "706b10a4206af243": "Vordering",
-  "6c690652fc998c70": "[ ] Omvang, bydraer, hersieners, inskrywings nagegaan en verander, oop vrae en skakel na resultate of trekversoek"
+  "6c690652fc998c70": "[ ] Omvang, bydraer, hersieners, inskrywings nagegaan en verander, oop vrae en skakel na resultate of trekversoek",
+  "27cf8098c8edfebb": "Die {1}taalgids{2} skakel na al vier katalogusse in 78 tale en streeksvariante. Die woordeboek dek 75 daarvan.",
+  "0f4ba41658bf6240": "Slegs toepassingskatalogusse",
+  "1c4ab93d4e9fc2a7": "Hierdie drie konsepte dek al vier toepassingskatalogusse. Die woordeboek sluit nog nie hierdie tale in nie."
 }

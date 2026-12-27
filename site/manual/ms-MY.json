@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Setiap konsep mempunyai ID yang sama dalam setiap bahasa. Anda boleh menggunakan ID itu untuk membandingkan terjemahan atau untuk memaparkan definisi dalam bahasa yang dipilih oleh pembaca. {1}Panduan rujukan{2} menerangkan cara mencari dalam glosari dan membaca fail dalam aplikasi anda.",
   "c24ddf00c20fff64": "Terjemahan aplikasi",
   "00723618a9cec6fd": "{1}Katalog terjemahan{2} mengandungi teks yang dilihat dan didengar orang di 6529.io. Ia termasuk item menu, label butang, arahan, amaran dan pengumuman pembaca skrin.",
-  "90b1b899852c8577": "{1}Direktori bahasa{2} memaut ke kesemua empat katalog dalam 75 bahasa dan varian serantau.",
   "7346d52d41c796f2": "{1}Lihat berapa ramai orang bertutur setiap bahasa dan bahasa mana yang boleh kami tambah seterusnya.{2}",
   "840a69bcd3026aee": "Untuk menggunakan semula mesej dalam aplikasi anda, semak {1}nota skrin{2} untuk melihat bagaimana 6529.io menggunakannya. Kemudian cari ID mesej yang sama dalam fail untuk bahasa yang anda sokong.",
   "df71b5a60c2dfb02": "Menyumbang",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Rintis dan semak",
   "0eadc751f2eebf6b": "Entri manakah yang akan anda cuba dahulu? Siapa yang akan menyemak keputusan? Bagaimana anda akan menyelesaikan perselisihan pendapat?",
   "706b10a4206af243": "Kemajuan",
-  "6c690652fc998c70": "[ ] Skop, penyumbang, penyemak, entri yang disemak dan diubah, soalan terbuka dan pautan kepada keputusan atau permintaan tarik"
+  "6c690652fc998c70": "[ ] Skop, penyumbang, penyemak, entri yang disemak dan diubah, soalan terbuka dan pautan kepada keputusan atau permintaan tarik",
+  "27cf8098c8edfebb": "{1}Direktori bahasa{2} menyediakan pautan ke keempat-empat katalog dalam 78 bahasa dan varian serantau. Kamus ini merangkumi 75 daripadanya.",
+  "0f4ba41658bf6240": "Katalog aplikasi sahaja",
+  "1c4ab93d4e9fc2a7": "Ketiga-tiga draf ini merangkumi keempat-empat katalog aplikasi. Kamus ini belum lagi merangkumi bahasa-bahasa ini."
 }

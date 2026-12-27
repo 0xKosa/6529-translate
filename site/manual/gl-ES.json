@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Cada concepto ten o mesmo ID en todos os idiomas. Podes usar ese ID para comparar traducións ou para mostrar unha definición no idioma que elixa quen le. A {1}guía de referencia{2} explica como buscar no glosario e ler os ficheiros na túa aplicación.",
   "c24ddf00c20fff64": "Traducións das aplicacións",
   "00723618a9cec6fd": "Os {1}catálogos de tradución{2} conteñen o texto que as persoas ven e escoitan en 6529.io. Inclúen elementos de menú, etiquetas de botóns, instrucións, avisos e anuncios para lectores de pantalla.",
-  "90b1b899852c8577": "O {1}directorio de idiomas{2} liga aos catro catálogos en 75 idiomas e variantes rexionais.",
   "7346d52d41c796f2": "{1}Vexa cantas persoas falan cada lingua e que linguas poderiamos engadir despois.{2}",
   "840a69bcd3026aee": "Para reutilizar unha mensaxe na túa aplicación, consulta as {1}notas de pantalla{2} para ver como a usa 6529.io. Despois busca o mesmo ID de mensaxe nos ficheiros dos idiomas que admitas.",
   "df71b5a60c2dfb02": "Contribuír",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Piloto e revisión",
   "0eadc751f2eebf6b": "Que entradas probarás primeiro? Quen comprobará os resultados? Como resolverás os desacordos?",
   "706b10a4206af243": "Progreso",
-  "6c690652fc998c70": "[ ] Alcance, colaborador, revisor, entradas comprobadas e cambiadas, preguntas abertas e ligazón a resultados ou pull request"
+  "6c690652fc998c70": "[ ] Alcance, colaborador, revisor, entradas comprobadas e cambiadas, preguntas abertas e ligazón a resultados ou pull request",
+  "27cf8098c8edfebb": "O {1}directorio de idiomas{2} liga cos catro catálogos en 78 idiomas e variantes rexionais. O dicionario abrangue 75 deles.",
+  "0f4ba41658bf6240": "Só catálogos de aplicacións",
+  "1c4ab93d4e9fc2a7": "Estes tres borradores abranguen os catro catálogos de aplicacións. O dicionario aínda non inclúe estes idiomas."
 }

@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Umqondo ngamunye unomazisi ofanayo kuzo zonke izilimi. Ungasebenzisa lowo mazisi ukuqhathanisa ukuhunyushwa noma ukubonisa incazelo ngolimi umfundi alukhethayo. {1}Umhlahlandlela wereferensi{2} uchaza indlela yokusesha i-glossary nokufunda amafayela kuhlelo lwakho.",
   "c24ddf00c20fff64": "Ukuhunyushwa kohlelo",
   "00723618a9cec6fd": "Ama-{1}khathalogi okuhumusha{2} aqukethe umbhalo abantu abawubonayo nabayezwayo ku-6529.io. Ahlanganisa izinto zemenyu, amalebula ezinkinobho, imiyalelo, izexwayiso kanye nezimemezelo zomfundi wesikrini.",
-  "90b1b899852c8577": "I-{1}directory yolimi{2} ixhumanisa kuwo wonke ama-khathalogi amane ezilimini ezingu-75 kanye nezinhlobonhlobo zesifunda.",
   "7346d52d41c796f2": "{1}Bona ukuthi bangaki abantu abakhuluma ulimi ngalunye nokuthi yiziphi izilimi esingazengeza ngokulandelayo.{2}",
   "840a69bcd3026aee": "Ukuze usebenzise umlayezo kuhlelo lwakho, hlola {1}amanothi esikrini{2} ukuze ubone ukuthi i-6529.io iwusebenzisa kanjani. Bese ubheka i-ID efanayo yomlayezo kumafayela ezilimi ozisekelayo.",
   "df71b5a60c2dfb02": "Ukunikela",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Ukuhlola nokubuyekeza",
   "0eadc751f2eebf6b": "Yikuphi okufakwayo ozokuzama kuqala? Ubani ozohlola imiphumela? Uzoxazulula kanjani ukungavumelani?",
   "706b10a4206af243": "Inqubekela phambili",
-  "6c690652fc998c70": "[ ] Ububanzi, umnikeli, umbuyekezi, okufakwayo okuhloliwe nokushintshiwe, imibuzo evulekile nesixhumanisi semiphumela noma isicelo sokudonsa"
+  "6c690652fc998c70": "[ ] Ububanzi, umnikeli, umbuyekezi, okufakwayo okuhloliwe nokushintshiwe, imibuzo evulekile nesixhumanisi semiphumela noma isicelo sokudonsa",
+  "27cf8098c8edfebb": "I-{1}directory yolimi{2} ixhumanisa wonke amakhathalogu amane ngezilimi ezingama-78 kanye nokuhlukahluka kwesifunda. Isichazamazwi sihlanganisa ezingama-75 zazo.",
+  "0f4ba41658bf6240": "Amakhathalogu ezicelo kuphela",
+  "1c4ab93d4e9fc2a7": "Lezi zinhlaka ezintathu zihlanganisa wonke amakhathalogu ezicelo amane. Isichazamazwi asikafaki lezi zilimi."
 }

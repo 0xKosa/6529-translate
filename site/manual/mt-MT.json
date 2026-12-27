@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Kull kunċett għandu l-istess ID f'kull lingwa. Tista' tuża dak l-ID biex tqabbel traduzzjonijiet jew biex turi definizzjoni bil-lingwa li jagħżel il-qarrej. Il-{1}gwida ta' referenza{2} tispjega kif tfittex il-glossarju u taqra l-fajls fl-applikazzjoni tiegħek.",
   "c24ddf00c20fff64": "Traduzzjonijiet tal-applikazzjoni",
   "00723618a9cec6fd": "Il-{1}katalgi tat-traduzzjoni{2} fihom it-test li n-nies jaraw u jisimgħu fuq 6529.io. Jinkludu oġġetti tal-menu, tikketti tal-buttuni, struzzjonijiet, twissijiet u avviżi għall-qarrej tal-iskrin.",
-  "90b1b899852c8577": "Id-{1}direttorju tal-lingwa{2} jorbot mal-erba' katalgi kollha f'75 lingwa u varjanti reġjonali.",
   "7346d52d41c796f2": "{1}Ara kemm nies jitkellmu kull lingwa u liema lingwi nistgħu nżidu wara.{2}",
   "840a69bcd3026aee": "Biex terġa' tuża messaġġ fl-applikazzjoni tiegħek, iċċekkja n-{1}noti tal-iskrin{2} biex tara kif 6529.io jużah. Imbagħad fittex l-istess ID tal-messaġġ fil-fajls għal-lingwi li tappoġġja.",
   "df71b5a60c2dfb02": "Kontribuzzjoni",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilota u reviżjoni",
   "0eadc751f2eebf6b": "Liema entrati se tipprova l-ewwel? Min se jiċċekkja r-riżultati? Kif se ssolvi nuqqas ta' qbil?",
   "706b10a4206af243": "Progress",
-  "6c690652fc998c70": "[ ] Ambitu, kontributur, reviżur, entrati ċċekkjati u mibdula, mistoqsijiet miftuħa u link għar-riżultati jew għall-pull request"
+  "6c690652fc998c70": "[ ] Ambitu, kontributur, reviżur, entrati ċċekkjati u mibdula, mistoqsijiet miftuħa u link għar-riżultati jew għall-pull request",
+  "27cf8098c8edfebb": "Id-{1}direttorju tal-lingwi{2} jgħaqqad mal-erba' katalgi kollha f'78 lingwa u varjanti reġjonali. Id-dizzjunarju jkopri 75 minnhom.",
+  "0f4ba41658bf6240": "Katalgi tal-applikazzjonijiet biss",
+  "1c4ab93d4e9fc2a7": "Dawn it-tliet abbozzi jkopru l-erba' katalgi tal-applikazzjonijiet kollha. Id-dizzjunarju għadu ma jinkludix dawn il-lingwi."
 }

@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Varje begrepp har samma ID på alla språk. Du kan använda det ID:t för att jämföra översättningar eller för att visa en definition på det språk en läsare väljer. {1}Referensguiden{2} förklarar hur du söker i glossaren och läser filerna i din applikation.",
   "c24ddf00c20fff64": "Applikationsöversättningar",
   "00723618a9cec6fd": "{1}Översättningskatalogerna{2} innehåller den text som människor ser och hör på 6529.io. De omfattar menyval, knappetiketter, instruktioner, varningar och skärmläsarannonseringar.",
-  "90b1b899852c8577": "{1}Språkförteckningen{2} länkar till alla fyra katalogerna på 75 språk och regionala varianter.",
   "7346d52d41c796f2": "{1}Se hur många som talar varje språk och vilka språk vi skulle kunna lägga till härnäst.{2}",
   "840a69bcd3026aee": "För att återanvända ett meddelande i din applikation kan du kontrollera {1}skärmanteckningarna{2} för att se hur 6529.io använder det. Leta sedan upp samma meddelande-ID i filerna för de språk du stöder.",
   "df71b5a60c2dfb02": "Bidra",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot och granskning",
   "0eadc751f2eebf6b": "Vilka poster kommer du att prova först? Vem kommer att kontrollera resultaten? Hur kommer du att lösa meningsskiljaktigheter?",
   "706b10a4206af243": "Framsteg",
-  "6c690652fc998c70": "[ ] Omfattning, bidragsgivare, granskare, kontrollerade och ändrade poster, öppna frågor och länk till resultat eller pull request"
+  "6c690652fc998c70": "[ ] Omfattning, bidragsgivare, granskare, kontrollerade och ändrade poster, öppna frågor och länk till resultat eller pull request",
+  "27cf8098c8edfebb": "Den {1}språkkatalogen{2} länkar till alla fyra kataloger på 78 språk och regionala varianter. Ordboken täcker 75 av dem.",
+  "0f4ba41658bf6240": "Endast applikationskataloger",
+  "1c4ab93d4e9fc2a7": "Dessa tre utkast täcker alla fyra applikationskataloger. Ordboken inkluderar ännu inte dessa språk."
 }

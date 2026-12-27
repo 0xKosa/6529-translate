@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Cada conceito tem o mesmo ID em todos os idiomas. Você pode usar esse ID para comparar traduções ou exibir uma definição no idioma escolhido pelo leitor. O {1}guia de referência{2} explica como pesquisar o glossário e ler os arquivos no seu aplicativo.",
   "c24ddf00c20fff64": "Traduções de aplicativos",
   "00723618a9cec6fd": "Os {1}catálogos de tradução{2} contêm o texto que as pessoas veem e ouvem no 6529.io. Eles incluem itens de menu, rótulos de botões, instruções, avisos e anúncios para leitores de tela.",
-  "90b1b899852c8577": "O {1}diretório de idiomas{2} leva a todos os quatro catálogos em 75 idiomas e variantes regionais.",
   "7346d52d41c796f2": "{1}Veja quantas pessoas falam cada idioma e quais idiomas poderíamos adicionar em seguida.{2}",
   "840a69bcd3026aee": "Para reutilizar uma mensagem no seu aplicativo, consulte as {1}notas de tela{2} para ver como o 6529.io a utiliza. Depois, procure o mesmo ID de mensagem nos arquivos dos idiomas que você oferece suporte.",
   "df71b5a60c2dfb02": "Contribuição",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Piloto e revisão",
   "0eadc751f2eebf6b": "Quais entradas você tentará primeiro? Quem verificará os resultados? Como vocês resolverão divergências?",
   "706b10a4206af243": "Progresso",
-  "6c690652fc998c70": "[ ] Escopo, contribuidor, revisor, entradas verificadas e alteradas, perguntas em aberto e link para resultados ou pull request"
+  "6c690652fc998c70": "[ ] Escopo, contribuidor, revisor, entradas verificadas e alteradas, perguntas em aberto e link para resultados ou pull request",
+  "27cf8098c8edfebb": "O {1}diretório de idiomas{2} contém links para todos os quatro catálogos em 78 idiomas e variantes regionais. O dicionário abrange 75 deles.",
+  "0f4ba41658bf6240": "Apenas catálogos de aplicativos",
+  "1c4ab93d4e9fc2a7": "Estes três rascunhos abrangem todos os quatro catálogos de aplicativos. O dicionário ainda não inclui estes idiomas."
 }

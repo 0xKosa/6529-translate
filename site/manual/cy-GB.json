@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Mae gan bob cysyniad yr un ID ym mhob iaith. Gallwch ddefnyddio’r ID hwnnw i gymharu cyfieithiadau neu i arddangos diffiniad yn yr iaith a ddewisir gan ddarllenydd. Mae’r {1}canllaw cyfeirio{2} yn esbonio sut i chwilio’r geirfa a darllen y ffeiliau yn eich cymhwysiad.",
   "c24ddf00c20fff64": "Cyfieithiadau cymhwysiad",
   "00723618a9cec6fd": "Mae’r {1}catalogau cyfieithu{2} yn cynnwys y testun y mae pobl yn ei weld a’i glywed ar 6529.io. Maent yn cynnwys eitemau dewislen, labeli botymau, cyfarwyddiadau, rhybuddion a chyhoeddiadau darllenydd sgrin.",
-  "90b1b899852c8577": "Mae’r {1}cyfeiriadur ieithoedd{2} yn cysylltu â’r pedwar catalog i gyd mewn 75 o ieithoedd ac amrywiolion rhanbarthol.",
   "7346d52d41c796f2": "{1}Gweler faint o bobl sy'n siarad pob iaith a pha ieithoedd y gallem eu hychwanegu nesaf.{2}",
   "840a69bcd3026aee": "I ailddefnyddio neges yn eich cymhwysiad, gwiriwch y {1}nodiadau sgrin{2} i weld sut mae 6529.io yn ei defnyddio. Yna chwiliwch am yr un ID neges yn y ffeiliau ar gyfer yr ieithoedd rydych chi’n eu cefnogi.",
   "df71b5a60c2dfb02": "Cyfrannu",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Peilot ac adolygu",
   "0eadc751f2eebf6b": "Pa gofnodion fyddwch chi'n eu rhoi ar brawf yn gyntaf? Pwy fydd yn gwirio'r canlyniadau? Sut fyddwch chi'n datrys anghytundebau?",
   "706b10a4206af243": "Cynnydd",
-  "6c690652fc998c70": "[ ] Cwmpas, cyfrannwr, adolygydd, cofnodion a wiriodd a newidiwyd, cwestiynau agored a dolen i ganlyniadau neu gais tynnu"
+  "6c690652fc998c70": "[ ] Cwmpas, cyfrannwr, adolygydd, cofnodion a wiriodd a newidiwyd, cwestiynau agored a dolen i ganlyniadau neu gais tynnu",
+  "27cf8098c8edfebb": "Mae'r {1}cyfeiriadur iaith{2} yn cysylltu â'r pedwar catalog i gyd mewn 78 o ieithoedd ac amrywiadau rhanbarthol. Mae'r geiriadur yn cwmpasu 75 ohonynt.",
+  "0f4ba41658bf6240": "Catalogau cymwysiadau yn unig",
+  "1c4ab93d4e9fc2a7": "Mae'r tri drafft hyn yn cwmpasu'r pedwar catalog cymwysiadau i gyd. Nid yw'r geiriadur yn cynnwys yr ieithoedd hyn eto."
 }

@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Çdo koncept ka të njëjtin ID në çdo gjuhë. Mund ta përdorni atë ID për të krahasuar përkthimet ose për të shfaqur një përkufizim në gjuhën që zgjedh lexuesi. {1}Udhëzuesi i referencës{2} shpjegon se si të kërkoni në fjalorth dhe të lexoni skedarët në aplikacionin tuaj.",
   "c24ddf00c20fff64": "Përkthimet e aplikacionit",
   "00723618a9cec6fd": "{1}Katalogët e përkthimit{2} përmbajnë tekstin që njerëzit shohin dhe dëgjojnë në 6529.io. Ata përfshijnë artikujt e menusë, etiketat e butonave, udhëzimet, paralajmërimet dhe njoftimet për lexuesit e ekranit.",
-  "90b1b899852c8577": "{1}Direktoria e gjuhëve{2} lidhet me të katër katalogët në 75 gjuhë dhe variante rajonale.",
   "7346d52d41c796f2": "{1}Shiko sa njerëz flasin secilën gjuhë dhe cilat gjuhë mund të shtojmë më pas.{2}",
   "840a69bcd3026aee": "Për të ripërdorur një mesazh në aplikacionin tuaj, kontrolloni {1}shënimet e ekranit{2} për të parë se si e përdor 6529.io. Më pas kërkoni të njëjtin ID mesazhi në skedarët për gjuhët që mbështesni.",
   "df71b5a60c2dfb02": "Kontribuimi",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilotimi dhe rishikimi",
   "0eadc751f2eebf6b": "Cilat hyrje do të provoni së pari? Kush do të kontrollojë rezultatet? Si do t'i zgjidhni mosmarrëveshjet?",
   "706b10a4206af243": "Përparimi",
-  "6c690652fc998c70": "[ ] Fusha e veprimit, kontribuesi, rishikuesi, hyrjet e kontrolluara dhe të ndryshuara, pyetjet e hapura dhe lidhja me rezultatet ose kërkesën e tërheqjes"
+  "6c690652fc998c70": "[ ] Fusha e veprimit, kontribuesi, rishikuesi, hyrjet e kontrolluara dhe të ndryshuara, pyetjet e hapura dhe lidhja me rezultatet ose kërkesën e tërheqjes",
+  "27cf8098c8edfebb": "Lidhja e {1}drejtorisë së gjuhëve{2} me të katër katalogët në 78 gjuhë dhe variante rajonale. Fjalori mbulon 75 prej tyre.",
+  "0f4ba41658bf6240": "Vetëm katalogët e aplikacioneve",
+  "1c4ab93d4e9fc2a7": "Këto tre drafte mbulojnë të katër katalogët e aplikacioneve. Fjalori nuk i përfshin ende këto gjuhë."
 }

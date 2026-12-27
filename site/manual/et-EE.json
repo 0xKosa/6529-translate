@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Igal mõistel on igas keeles sama ID. Saate seda ID-d kasutada tõlgete võrdlemiseks või määratluse kuvamiseks lugeja valitud keeles. {1}Viitejuhend{2} selgitab, kuidas sõnastikust otsida ja faile oma rakenduses lugeda.",
   "c24ddf00c20fff64": "Rakenduse tõlked",
   "00723618a9cec6fd": "{1}Tõlkekataloogid{2} sisaldavad teksti, mida inimesed 6529.io-s näevad ja kuulevad. Need hõlmavad menüüpunkte, nuppude silte, juhiseid, hoiatusi ja ekraanilugeja teateid.",
-  "90b1b899852c8577": "{1}Keelekataloog{2} viitab kõigile neljale kataloogile 75 keeles ja piirkondlikus variandis.",
   "7346d52d41c796f2": "{1}Vaata, kui palju inimesi iga keelt räägib ja milliseid keeli võiksime järgmisena lisada.{2}",
   "840a69bcd3026aee": "Sõnumi taaskasutamiseks oma rakenduses vaadake {1}ekraanimärkusi{2}, et näha, kuidas 6529.io seda kasutab. Seejärel otsige sama sõnumi ID-d teie toetatavate keelte failidest.",
   "df71b5a60c2dfb02": "Panustamine",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Piloot ja ülevaatus",
   "0eadc751f2eebf6b": "Milliseid kirjeid proovite esimesena? Kes kontrollib tulemusi? Kuidas lahendate eriarvamused?",
   "706b10a4206af243": "Edenemine",
-  "6c690652fc998c70": "[ ] Ulatus, kaastöötaja, ülevaataja, kontrollitud ja muudetud kirjed, lahtised küsimused ning link tulemustele või tõmbepäringule"
+  "6c690652fc998c70": "[ ] Ulatus, kaastöötaja, ülevaataja, kontrollitud ja muudetud kirjed, lahtised küsimused ning link tulemustele või tõmbepäringule",
+  "27cf8098c8edfebb": "{1}Keelte kataloog{2} sisaldab linke kõigile neljale kataloogile 78 keeles ja piirkondlikus variandis. Sõnastik hõlmab neist 75.",
+  "0f4ba41658bf6240": "Ainult rakenduste kataloogid",
+  "1c4ab93d4e9fc2a7": "Need kolm mustandit hõlmavad kõiki nelja rakenduste kataloogi. Sõnastik ei sisalda veel neid keeli."
 }

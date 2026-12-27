@@ -23,7 +23,6 @@
   "75fe29468593fcc4": "Vsak pojem ima v vseh jezikih isti ID. Ta ID lahko uporabite za primerjavo prevodov ali za prikaz definicije v jeziku, ki ga izbere bralec. {1}Referenčni vodnik{2} pojasnjuje, kako iskati po slovarju in brati datoteke v vaši aplikaciji.",
   "c24ddf00c20fff64": "Prevodi aplikacij",
   "00723618a9cec6fd": "{1}Katalogi prevodov{2} vsebujejo besedilo, ki ga ljudje vidijo in slišijo na 6529.io. Vključujejo elemente menijev, oznake gumbov, navodila, opozorila in napovedi za bralnike zaslona.",
-  "90b1b899852c8577": "{1}Imenik jezikov{2} vodi do vseh štirih katalogov v 75 jezikih in regionalnih različicah.",
   "7346d52d41c796f2": "{1}Poglejte, koliko ljudi govori posamezen jezik in katere jezike bi lahko dodali naslednje.{2}",
   "840a69bcd3026aee": "Če želite sporočilo ponovno uporabiti v svoji aplikaciji, preverite {1}opombe zaslona{2}, da vidite, kako ga uporablja 6529.io. Nato poiščite isti ID sporočila v datotekah za jezike, ki jih podpirate.",
   "df71b5a60c2dfb02": "Prispevanje",
@@ -1317,5 +1316,8 @@
   "611be517bfb87dd2": "Pilot in pregled",
   "0eadc751f2eebf6b": "Katere vnose boste najprej preizkusili? Kdo bo preveril rezultate? Kako boste razrešili nesoglasja?",
   "706b10a4206af243": "Napredek",
-  "6c690652fc998c70": "[ ] Obseg, sodelujoči, pregledovalec, preverjeni in spremenjeni vnosi, odprta vprašanja in povezava do rezultatov ali pull requesta"
+  "6c690652fc998c70": "[ ] Obseg, sodelujoči, pregledovalec, preverjeni in spremenjeni vnosi, odprta vprašanja in povezava do rezultatov ali pull requesta",
+  "27cf8098c8edfebb": "{1}Jezikovni imenik{2} povezuje vse štiri kataloge v 78 jezikih in regionalnih različicah. Slovar zajema 75 od njih.",
+  "0f4ba41658bf6240": "Samo katalogi aplikacij",
+  "1c4ab93d4e9fc2a7": "Ti trije osnutki zajemajo vse štiri kataloge aplikacij. Slovar teh jezikov še ne vključuje."
 }
