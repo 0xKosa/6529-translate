@@ -1,6 +1,12 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { manifest, search, validate, validateEntry } from "../tools/reference.mjs";
+import { lookup, manifest, search, validate, validateEntry } from "../tools/reference.mjs";
+
+test("the 6529 Brain feed retains the product name in every dictionary language", () => {
+  for (const locale of manifest().locales) {
+    assert.match(lookup(locale, "g15498").term, /\bBrain\b/u, locale);
+  }
+});
 
 test("the reference covers every declared concept in every declared locale", () => {
   const { count, locales } = manifest();

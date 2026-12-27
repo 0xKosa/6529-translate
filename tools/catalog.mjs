@@ -23,7 +23,7 @@ export function tokens(value) {
   return [...parameterText(value).matchAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g)].map(([v]) => v).sort();
 }
 
-export const productNames = /(?<![A-Za-z])(?:Wave|Drop|TDH|NFT|NIC|REP|ETH|WETH|The Memes|Meme Lab|NextGen|ReMemes|6529 Stream|6529 AI|6529 Gradient|Network Nerd)(?=s?(?:[^A-Za-z]|$))/gu;
+export const productNames = /(?<![A-Za-z])(?:Wave|Brain|Drop|TDH|NFT|NIC|REP|ETH|WETH|The Memes|Meme Lab|NextGen|ReMemes|6529 Stream|6529 AI|6529 Gradient|Network Nerd)(?=s?(?:[^A-Za-z]|$))/gu;
 
 // A translation may reorder payments or put the symbol before the amount.
 // Compare complete pairs, including duplicates and named amounts.
@@ -118,6 +118,7 @@ function checkSitewide(source, value, where, locale) {
     const expected = assetAmounts(source);
     if (expected.length) assert.deepEqual(assetAmounts(value), expected, "Amount and asset mismatch " + where);
   }
+  if (source === "Brain") assert.equal(value, "Brain", "Changed Brain label in " + where);
   // In file pickers "Drop" is a verb, not the name of a post.
   const text = source.replace(/^Drop (?=files here$|a CSV file here, or choose a file$)/u, "");
   for (const term of new Set(text.match(productNames))) {

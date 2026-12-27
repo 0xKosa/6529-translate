@@ -280,6 +280,17 @@ test("Slovenian declines Wave without its silent e", () => {
   assert.throws(() => check("sr-Latn-RS", { "wave.title": "Pregled Wava" }), /Missing Wave/);
 });
 
+test("Brain stays a product name in labels and can take grammatical endings in sentences", () => {
+  const check = (source, value) => checkStrings({ "menu.label": source }, "hr-HR", { "menu.label": value }, false, "sitewide");
+  check("Brain", "Brain");
+  for (const value of ["Mozak", "brain", "Brain (Mozak)"]) {
+    assert.throws(() => check("Brain", value), /Changed Brain label/);
+  }
+  check("Brain waves", "Waveovi u Brainu");
+  assert.throws(() => check("Brain waves", "Moždani valovi"), /Missing Brain/);
+  check("Brainstorm", "Razmjena ideja");
+});
+
 test("Brazilian Portuguese names a Drop post as a postagem", () => {
   const source = { "drop.title": "View Drop", "drops.title": "Drops", "drop.pair": "Drop or Drop" };
   const check = (locale, entries) => checkStrings(source, locale, entries, false, "sitewide");
