@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, symlinkSync, unlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -93,6 +93,15 @@ test("a dry run predicts a cross-part append and a second batch fills the last p
   assert.equal(json(ref + "manifest.json").count, 252);
 });
 
+test("a protocol concept can also have an NFT topic without a product label", (t) => {
+  const { json, run } = fixture(t);
+  const products = json("site/product-terms.json");
+  run([{ ...entry("Protocol term"), protocol: "other", nft: "nft-assets" }], { write: true });
+  assert.deepEqual(json("site/product-terms.json"), products);
+  assert.deepEqual(json("site/protocol-links.json").other, ["g00001", "g00002"]);
+  assert.equal(json("site/nft-topics.json")["nft-assets"].ids.at(-1), "g00002");
+});
+
 test("product synonyms reuse one concept and one protocol link", (t) => {
   const { root, json, run } = fixture(t);
   const file = "site/product-terms.json";
@@ -117,6 +126,10 @@ test("reject a bad final entry without changing the first entry or any links", (
     [(x) => { x.locales["en-US"].term = "old G00001"; }, /duplicate English/],
     [(x) => { x.id = "g00001"; }, /unexpected id/],
     [(x) => { x.topic = "constructor"; }, /unknown topic/],
+    [(x) => { x.protocol = "unknown"; }, /unknown protocol/],
+    [(x) => { x.protocol = "__proto__"; }, /unknown protocol/],
+    [(x) => { x.protocol = ["other"]; }, /unknown protocol/],
+    [(x) => { x.protocol = "other"; x.product = "New"; }, /product already links/],
     [(x) => { x.product = "new"; }, /unknown product/],
     [(x) => { x.product = "New"; }, /already linked/],
     [(x) => { x.product = "Old"; }, /already linked/],
@@ -149,4 +162,30 @@ test("batch parsing rejects duplicate fields while preserving punctuation", () =
   const batch = { base: 15000, entries: [entry('He said: "look: here"')] };
   assert.deepEqual(parseBatch(JSON.stringify(batch)), batch);
   assert.throws(() => parseBatch('{"entries":[],"\\u0065ntries":[]}'), /Duplicate JSON key/);
+});
+
+test("a rejected cross-part append leaves no new shard and can be retried", (t) => {
+  const { root, read, json, run, folder } = fixture(t, 249);
+  const file = folder + "es-ES.json";
+  const path = join(root, file);
+  const original = read(file);
+  const backup = join(root, "original-es-ES.json");
+  renameSync(path, backup);
+  try {
+    symlinkSync(backup, path, "file");
+  } catch (error) {
+    if (error.code === "EPERM" || error.code === "ENOSYS") {
+      t.skip("File symlinks unavailable");
+      return;
+    }
+    throw error;
+  }
+  const entries = [entry("New first"), entry("New second")];
+  assert.throws(() => run(entries, { write: true }), /Destination changed during import/);
+  assert.deepEqual(readdirSync(join(root, ref + "entries")), ["g00001"]);
+  assert.equal(json(ref + "manifest.json").count, 249);
+  assert.equal(read(file), original);
+  unlinkSync(path);
+  renameSync(backup, path);
+  assert.equal(run(entries, { write: true }).count, 251);
 });

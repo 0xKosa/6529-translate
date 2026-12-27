@@ -62,6 +62,15 @@ function ordered(value, english, at) {
 // manifest last so an interrupted import cannot advertise missing entries.
 function save(changes, directories) {
   const staged = new Map();
+  const checkDestinations = () => {
+    for (const [path, { before }] of changes) {
+      const stat = lstatSync(path, { throwIfNoEntry: false });
+      assert(before === undefined ? !stat : stat?.isFile() && readFileSync(path, "utf8") === before,
+        "Destination changed during import: " + path);
+    }
+  };
+  // Reject an invalid destination before creating any fresh shard directory.
+  checkDestinations();
   try {
     for (const folder of directories) mkdirSync(folder);
     for (const [path, { after }] of changes) {
@@ -69,11 +78,7 @@ function save(changes, directories) {
       writeFileSync(temp, after, { flag: "wx" });
       staged.set(path, temp);
     }
-    for (const [path, { before }] of changes) {
-      const stat = lstatSync(path, { throwIfNoEntry: false });
-      assert(before === undefined ? !stat : stat?.isFile() && readFileSync(path, "utf8") === before,
-        "Destination changed during import: " + path);
-    }
+    checkDestinations();
     for (const [path, temp] of staged) {
       renameSync(temp, path);
       staged.delete(path);
@@ -126,7 +131,7 @@ export function extendReference(batch, { root = repo, write = false } = {}) {
   for (const [offset, item] of entries.entries()) {
     const n = batch.base + offset + 1;
     const id = concept(n);
-    fields(item, ["topic", "source", "locales"], id, ["product", "productAliases", "nft"]);
+    fields(item, ["topic", "source", "locales"], id, ["product", "productAliases", "protocol", "nft"]);
     assert(typeof item.topic === "string" && Object.hasOwn(topics, item.topic), id + " unknown topic");
     fields(item.locales, locales, id + " locales");
     const english = ordered(item.locales[source], null, id + " " + source);
@@ -139,6 +144,8 @@ export function extendReference(batch, { root = repo, write = false } = {}) {
       assert(Object.hasOwn(item, "product") && Array.isArray(item.productAliases),
         id + " expected product and alias list");
     }
+    assert(!(Object.hasOwn(item, "product") && Object.hasOwn(item, "protocol")),
+      id + " product already links a protocol");
     if (Object.hasOwn(item, "product")) {
       for (const name of [item.product, ...(item.productAliases ?? [])]) {
         const index = products.findIndex(({ term }) => term === name);
@@ -148,6 +155,11 @@ export function extendReference(batch, { root = repo, write = false } = {}) {
         products[index] = { term, id, ...rest };
       }
       (protocols["6529"] ??= []).push(id);
+    }
+    if (Object.hasOwn(item, "protocol")) {
+      assert(typeof item.protocol === "string" && Object.hasOwn(protocols, item.protocol),
+        id + " unknown protocol");
+      protocols[item.protocol].push(id);
     }
     if (Object.hasOwn(item, "nft")) {
       assert(typeof item.nft === "string" && Object.hasOwn(nftTopics, item.nft), id + " unknown NFT topic");
