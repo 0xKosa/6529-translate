@@ -135,3 +135,13 @@ translation replaces it.
 | Vietnamese | Tiếng Việt | `vi-VN` | [Sample](glossary/reference/entries/g00001/vi-VN.json) | [Sitewide](catalogs/sitewide/vi-VN.json) | [Search](catalogs/header-search/vi-VN.json) | [Artwork](catalogs/artwork-share/vi-VN.json) | [Page](catalogs/page-share/vi-VN.json) |
 | Welsh | Cymraeg | `cy-GB` | [Sample](glossary/reference/entries/g00001/cy-GB.json) | [Sitewide](catalogs/sitewide/cy-GB.json) | [Search](catalogs/header-search/cy-GB.json) | [Artwork](catalogs/artwork-share/cy-GB.json) | [Page](catalogs/page-share/cy-GB.json) |
 | Zulu | isiZulu | `zu-ZA` | [Sample](glossary/reference/entries/g00001/zu-ZA.json) | [Sitewide](catalogs/sitewide/zu-ZA.json) | [Search](catalogs/header-search/zu-ZA.json) | [Artwork](catalogs/artwork-share/zu-ZA.json) | [Page](catalogs/page-share/zu-ZA.json) |
+
+## Application catalogs only
+
+These three drafts cover all four application catalogs. The dictionary does not yet include these languages.
+
+| Language | Native name | Locale | Sitewide | Header search | Artwork sharing | Page sharing |
+| --- | --- | --- | --- | --- | --- | --- |
+| Basque | Euskara | `eu-ES` | [Sitewide](catalogs/sitewide/eu-ES.json) | [Search](catalogs/header-search/eu-ES.json) | [Artwork](catalogs/artwork-share/eu-ES.json) | [Page](catalogs/page-share/eu-ES.json) |
+| Portuguese (Portugal) | Português (Portugal) | `pt-PT` | [Sitewide](catalogs/sitewide/pt-PT.json) | [Search](catalogs/header-search/pt-PT.json) | [Artwork](catalogs/artwork-share/pt-PT.json) | [Page](catalogs/page-share/pt-PT.json) |
+| Spanish (Latin America) | Español (Latinoamérica) | `es-419` | [Sitewide](catalogs/sitewide/es-419.json) | [Search](catalogs/header-search/es-419.json) | [Artwork](catalogs/artwork-share/es-419.json) | [Page](catalogs/page-share/es-419.json) |

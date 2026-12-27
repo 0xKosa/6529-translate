@@ -78,7 +78,7 @@ hear on 6529.io. They include menu items, button labels, instructions,
 warnings and screen reader announcements.
 
 The [language directory](LANGUAGES.md) links to all four catalogs in
-75 languages and regional variants.
+78 languages and regional variants. The dictionary covers 75 of them.
 
 [See how many people speak each language and which languages we could add next.](LANGUAGES.md#how-many-people-speak-these-languages)
 
