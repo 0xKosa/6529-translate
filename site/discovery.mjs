@@ -1,17 +1,25 @@
 import { contributionLinks } from "./contribute.mjs";
 const repo = "https://github.com/6529-Collections/6529-translate";
 
+// Sample builds intentionally publish two noncontiguous batches.
+export function publishedBatches(folders, sample = false) {
+  return folders.filter((f) => !sample || ["g00001", "g13751"].includes(f));
+}
+
+export function batchForId(id, partSize) {
+  const offset = Number(id.slice(1)) - 1;
+  return "g" + String(offset - (offset % partSize) + 1).padStart(5, "0");
+}
+
 export function discovery(m, host, asset, folders, sample = false) {
   const { commit, count, partSize, languages, topics, protocols, queue } = m;
   const base = host + asset;
   const guide = repo + "/blob/" + commit + "/";
-  const batches = folders.filter(
-    (f) => !sample || ["g00001", "g13751"].includes(f),
-  );
+  const batches = publishedBatches(folders, sample);
   const tasks = Object.entries(queue).flatMap(([locale, ids]) =>
     ids.flatMap((id) => {
       const offset = +id.slice(1) - 1;
-      const part = folders[Math.floor(offset / partSize)];
+      const part = batchForId(id, partSize);
       if (!batches.includes(part)) return [];
       const links = contributionLinks({ id, locale, commit, partSize });
       return [
@@ -121,7 +129,7 @@ Read the instructions before starting. Use public data only. Confirm authorizati
 ## Read a concept
 
 Match the release in agents.json and tasks.json. Keep that asset prefix throughout the review.
-Names in each names file are ordered by ID, starting with g00001. For a one-based ID n, use batches[floor((n - 1) / partSize)].
+Names in each names file are ordered by ID, starting with g00001. For a one-based ID n, compute the batch start as 1 + floor((n - 1) / partSize) * partSize, then prefix its five-digit form with g. Check that this batch is listed in agents.json before fetching it (sample batches are not contiguous).
 For example, read g00124 from ${base}/data/g00001/en-US.json and compare it with ${base}/data/g00001/ja-JP.json.
 Use the ID as an object key. Read ${base}/sources/g00001.json for English evidence.
 Missing evidence means unchecked. A support record describes an automated source check. It does not establish human review.
