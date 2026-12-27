@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Gardar a finalización para Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Comproba a asignación para Network Museum nesta tarxeta da época 1 antes de cargar os airdrops do equipo ou de publicar.",
-  "emma.review.publishNeedsNetworkMuseum": "A asignación para Network Museum debe conter unha copia antes de publicar."
+  "emma.review.publishNeedsNetworkMuseum": "A asignación para Network Museum debe conter unha copia antes de publicar.",
+  "desktop.update.checkFailedRetry": "Seleccione «{action}» para tentalo de novo.",
+  "desktop.update.checking": "Comprobando",
+  "desktop.update.lastAttempt": "Último intento: {time}.",
+  "desktop.update.updating": "Actualizando"
 }

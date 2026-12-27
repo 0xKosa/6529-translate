@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Spremi status završetka za Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Provjeri dodjelu za Network Museum na ovoj kartici iz Epohe 1 prije učitavanja timskih airdropova ili objavljivanja.",
-  "emma.review.publishNeedsNetworkMuseum": "Prije objave mora biti dodijeljena jedna kopija za Network Museum."
+  "emma.review.publishNeedsNetworkMuseum": "Prije objave mora biti dodijeljena jedna kopija za Network Museum.",
+  "desktop.update.checkFailedRetry": "Odaberite „{action}“ da pokušate ponovo.",
+  "desktop.update.checking": "Provjera je u toku",
+  "desktop.update.lastAttempt": "Posljednji pokušaj: {time}.",
+  "desktop.update.updating": "Ažuriranje je u toku"
 }

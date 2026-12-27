@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Lagre fullføring av Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Sjekk tildelingen til Network Museum for dette kortet fra Epoke 1 før du laster opp airdropene til teamet eller publiserer.",
-  "emma.review.publishNeedsNetworkMuseum": "Nøyaktig ett eksemplar må være tildelt Network Museum før publisering."
+  "emma.review.publishNeedsNetworkMuseum": "Nøyaktig ett eksemplar må være tildelt Network Museum før publisering.",
+  "desktop.update.checkFailedRetry": "Velg «{action}» for å prøve på nytt.",
+  "desktop.update.checking": "Sjekker",
+  "desktop.update.lastAttempt": "Siste forsøk {time}.",
+  "desktop.update.updating": "Oppdaterer"
 }

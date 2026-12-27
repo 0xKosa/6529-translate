@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Պահպանել Network Museum-ի ավարտի կարգավիճակը",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Թիմի էյրդրոփները վերբեռնելուց կամ հրապարակելուց առաջ ստուգեք այս՝ դարաշրջան 1-ի քարտում Network Museum-ի հատկացումը։",
-  "emma.review.publishNeedsNetworkMuseum": "Հրապարակելուց առաջ Network Museum-ին պետք է հատկացվի մեկ օրինակ։"
+  "emma.review.publishNeedsNetworkMuseum": "Հրապարակելուց առաջ Network Museum-ին պետք է հատկացվի մեկ օրինակ։",
+  "desktop.update.checkFailedRetry": "Ընտրեք “{action}”՝ կրկին փորձելու համար։",
+  "desktop.update.checking": "Ստուգում",
+  "desktop.update.lastAttempt": "Վերջին փորձը՝ {time}։",
+  "desktop.update.updating": "Թարմացում"
 }

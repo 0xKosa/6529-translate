@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Αποθήκευση ολοκλήρωσης για το Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Ελέγξτε την κατανομή για το Network Museum σε αυτήν την κάρτα της Εποχής 1 πριν ανεβάσετε τα airdrop της ομάδας ή τη δημοσιεύσετε.",
-  "emma.review.publishNeedsNetworkMuseum": "Για τη δημοσίευση απαιτείται να έχει κατανεμηθεί ένα αντίτυπο στο Network Museum."
+  "emma.review.publishNeedsNetworkMuseum": "Για τη δημοσίευση απαιτείται να έχει κατανεμηθεί ένα αντίτυπο στο Network Museum.",
+  "desktop.update.checkFailedRetry": "Επιλέξτε «{action}» για να δοκιμάσετε ξανά.",
+  "desktop.update.checking": "Γίνεται έλεγχος",
+  "desktop.update.lastAttempt": "Τελευταία προσπάθεια: {time}.",
+  "desktop.update.updating": "Γίνεται ενημέρωση"
 }

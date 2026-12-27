@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum үшін аяқталу күйін сақтау",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Команда аирдроптарын жүктемес немесе жарияламас бұрын осы 1-дәуір картасындағы Network Museum үлесін тексеріңіз.",
-  "emma.review.publishNeedsNetworkMuseum": "Жарияламас бұрын Network Museum үшін бір дана бөлінуі керек."
+  "emma.review.publishNeedsNetworkMuseum": "Жарияламас бұрын Network Museum үшін бір дана бөлінуі керек.",
+  "desktop.update.checkFailedRetry": "Қайталап көру үшін «{action}» тармағын таңдаңыз.",
+  "desktop.update.checking": "Тексеріліп жатыр",
+  "desktop.update.lastAttempt": "Соңғы әрекет: {time}.",
+  "desktop.update.updating": "Жаңартылып жатыр"
 }

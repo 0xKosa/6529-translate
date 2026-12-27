@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "حفظ إكمال متحف الشبكة",
   "emma.review.assetNetworkMuseum": "متحف الشبكة",
   "emma.review.epochOneMuseumConflict": "تحقق من تخصيص متحف الشبكة على بطاقة الحقبة 1 هذه قبل تحميل إسقاطات الفريق الجوية أو النشر.",
-  "emma.review.publishNeedsNetworkMuseum": "يجب أن يحتوي تخصيص متحف الشبكة على نسخة واحدة قبل النشر."
+  "emma.review.publishNeedsNetworkMuseum": "يجب أن يحتوي تخصيص متحف الشبكة على نسخة واحدة قبل النشر.",
+  "desktop.update.checkFailedRetry": "حدد \"{action}\" لإعادة المحاولة.",
+  "desktop.update.checking": "جارٍ التحقق",
+  "desktop.update.lastAttempt": "آخر محاولة {time}.",
+  "desktop.update.updating": "جارٍ التحديث"
 }

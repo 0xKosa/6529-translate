@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Hifadhi hali ya kukamilika kwa Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Kagua mgao wa Network Museum kwenye kadi hii ya enzi ya 1 kabla ya kupakia airdrop za timu au kuchapisha.",
-  "emma.review.publishNeedsNetworkMuseum": "Nakala moja lazima itengewe Network Museum kabla ya kuchapisha."
+  "emma.review.publishNeedsNetworkMuseum": "Nakala moja lazima itengewe Network Museum kabla ya kuchapisha.",
+  "desktop.update.checkFailedRetry": "Chagua “{action}” ili ujaribu tena.",
+  "desktop.update.checking": "Inakagua",
+  "desktop.update.lastAttempt": "Jaribio la mwisho {time}.",
+  "desktop.update.updating": "Inasasisha"
 }

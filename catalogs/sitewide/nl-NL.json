@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Voltooiing voor Network Museum opslaan",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Controleer de toewijzing aan Network Museum op deze kaart uit epoch 1 voordat je teamairdrops uploadt of publiceert.",
-  "emma.review.publishNeedsNetworkMuseum": "Vóór publicatie moet één exemplaar aan Network Museum zijn toegewezen."
+  "emma.review.publishNeedsNetworkMuseum": "Vóór publicatie moet één exemplaar aan Network Museum zijn toegewezen.",
+  "desktop.update.checkFailedRetry": "Selecteer “{action}” om opnieuw te proberen.",
+  "desktop.update.checking": "Controleren",
+  "desktop.update.lastAttempt": "Laatste poging {time}.",
+  "desktop.update.updating": "Bijwerken"
 }

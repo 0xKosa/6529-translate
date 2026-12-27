@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Salvează starea de finalizare pentru Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Verifică alocarea pentru Network Museum pe această carte din Epoca 1 înainte de a încărca airdropurile echipei sau de a publica.",
-  "emma.review.publishNeedsNetworkMuseum": "Trebuie să aloci un exemplar pentru Network Museum înainte de publicare."
+  "emma.review.publishNeedsNetworkMuseum": "Trebuie să aloci un exemplar pentru Network Museum înainte de publicare.",
+  "desktop.update.checkFailedRetry": "Selectați „{action}” pentru a încerca din nou.",
+  "desktop.update.checking": "Se verifică",
+  "desktop.update.lastAttempt": "Ultima încercare: {time}.",
+  "desktop.update.updating": "Se actualizează"
 }

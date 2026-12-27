@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum 전송 완료 기록",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "팀 에어드롭을 업로드하거나 게시하기 전에 이 Epoch 1 카드의 Network Museum 배정 수량을 확인해 주세요.",
-  "emma.review.publishNeedsNetworkMuseum": "게시하려면 Network Museum 배정 수량이 정확히 한 장이어야 해요."
+  "emma.review.publishNeedsNetworkMuseum": "게시하려면 Network Museum 배정 수량이 정확히 한 장이어야 해요.",
+  "desktop.update.checkFailedRetry": "다시 시도하려면 ‘{action}’을 선택하세요.",
+  "desktop.update.checking": "확인 중",
+  "desktop.update.lastAttempt": "마지막 시도: {time}.",
+  "desktop.update.updating": "업데이트 중"
 }

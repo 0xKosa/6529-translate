@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "ثبت تکمیل Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "پیش از بارگذاری ایردراپ‌های تیم یا انتشار، سهم Network Museum را در این کارت دوره 1 بررسی کنید.",
-  "emma.review.publishNeedsNetworkMuseum": "پیش از انتشار باید دقیقاً یک نسخه به Network Museum اختصاص یافته باشد."
+  "emma.review.publishNeedsNetworkMuseum": "پیش از انتشار باید دقیقاً یک نسخه به Network Museum اختصاص یافته باشد.",
+  "desktop.update.checkFailedRetry": "برای تلاش مجدد، «{action}» را انتخاب کنید.",
+  "desktop.update.checking": "در حال بررسی",
+  "desktop.update.lastAttempt": "آخرین تلاش {time}.",
+  "desktop.update.updating": "در حال به‌روزرسانی"
 }

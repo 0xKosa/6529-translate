@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum işleminin tamamlandığını kaydet",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Ekip airdrop listesini yüklemeden veya dağıtımı yayımlamadan önce bu Epoch 1 kartının Network Museum payını kontrol et.",
-  "emma.review.publishNeedsNetworkMuseum": "Yayımlamak için Network Museum’a tam olarak bir kopya ayrılmış olmalı."
+  "emma.review.publishNeedsNetworkMuseum": "Yayımlamak için Network Museum’a tam olarak bir kopya ayrılmış olmalı.",
+  "desktop.update.checkFailedRetry": "Yeniden denemek için “{action}” seçeneğini seç.",
+  "desktop.update.checking": "Denetleniyor",
+  "desktop.update.lastAttempt": "Son deneme {time}.",
+  "desktop.update.updating": "Güncelleniyor"
 }

@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Issejvja t-tlestija tan-Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Iċċekkja l-allokazzjoni lil Network Museum għal din il-karta tal-Epoka 1 qabel ittella’ l-airdrops tat-tim jew tippubblika.",
-  "emma.review.publishNeedsNetworkMuseum": "Qabel il-pubblikazzjoni trid tiġi allokata kopja waħda eżatt lil Network Museum."
+  "emma.review.publishNeedsNetworkMuseum": "Qabel il-pubblikazzjoni trid tiġi allokata kopja waħda eżatt lil Network Museum.",
+  "desktop.update.checkFailedRetry": "Agħżel “{action}” biex terġa’ tipprova.",
+  "desktop.update.checking": "Qed tiċċekkja",
+  "desktop.update.lastAttempt": "L-aħħar tentattiv {time}.",
+  "desktop.update.updating": "Qed taġġorna"
 }

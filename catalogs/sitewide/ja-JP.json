@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum への送信完了を記録",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "チームのエアドロップをアップロードする前、または公開する前に、この Epoch 1 カードの Network Museum への割り当てを確認してください。",
-  "emma.review.publishNeedsNetworkMuseum": "公開するには、Network Museum への割り当てがちょうど一枚である必要があります。"
+  "emma.review.publishNeedsNetworkMuseum": "公開するには、Network Museum への割り当てがちょうど一枚である必要があります。",
+  "desktop.update.checkFailedRetry": "「{action}」を選択して再試行してください。",
+  "desktop.update.checking": "確認中",
+  "desktop.update.lastAttempt": "前回の試行：{time}。",
+  "desktop.update.updating": "更新中"
 }

@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "ບັນທຶກການສຳເລັດຂອງ Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "ກວດສອບສ່ວນຂອງ Network Museum ສຳລັບບັດຍຸກ 1 ນີ້ ກ່ອນອັບໂຫຼດການແຈກຂອງທີມ ຫຼື ເຜີຍແຜ່.",
-  "emma.review.publishNeedsNetworkMuseum": "ກ່ອນເຜີຍແຜ່ ຕ້ອງຈັດສັນໃຫ້ Network Museum ໜຶ່ງສະບັບພໍດີ."
+  "emma.review.publishNeedsNetworkMuseum": "ກ່ອນເຜີຍແຜ່ ຕ້ອງຈັດສັນໃຫ້ Network Museum ໜຶ່ງສະບັບພໍດີ.",
+  "desktop.update.checkFailedRetry": "ເລືອກ “{action}” ເພື່ອລອງໃໝ່.",
+  "desktop.update.checking": "ກຳລັງກວດສອບ",
+  "desktop.update.lastAttempt": "ຄວາມພະຍາຍາມຄັ້ງສຸດທ້າຍ {time}.",
+  "desktop.update.updating": "ກຳລັງອັບເດດ"
 }

@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum को एयरड्रप पूरा भएको दर्ता गर्नुहोस्",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "टोलीका एयरड्रप अपलोड वा कार्ड प्रकाशित गर्नुअघि युग 1 को यो कार्डमा Network Museum को बाँडफाँट जाँच गर्नुहोस्।",
-  "emma.review.publishNeedsNetworkMuseum": "प्रकाशनअघि Network Museum लाई ठ्याक्कै एक प्रति छुट्याइएको हुनुपर्छ।"
+  "emma.review.publishNeedsNetworkMuseum": "प्रकाशनअघि Network Museum लाई ठ्याक्कै एक प्रति छुट्याइएको हुनुपर्छ।",
+  "desktop.update.checkFailedRetry": "पुनः प्रयास गर्न “{action}” चयन गर्नुहोस्।",
+  "desktop.update.checking": "जाँच गर्दै",
+  "desktop.update.lastAttempt": "अन्तिम प्रयास {time}।",
+  "desktop.update.updating": "अद्यावधिक गर्दै"
 }

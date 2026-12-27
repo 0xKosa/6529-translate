@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Skrá að loftdropi til Network Museum sé lokið",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Athugaðu úthlutun til Network Museum fyrir þetta kort úr tímabili 1 áður en þú hleður upp loftdropum fyrir teymið eða birtir kortið.",
-  "emma.review.publishNeedsNetworkMuseum": "Úthluta þarf nákvæmlega einu eintaki til Network Museum fyrir birtingu."
+  "emma.review.publishNeedsNetworkMuseum": "Úthluta þarf nákvæmlega einu eintaki til Network Museum fyrir birtingu.",
+  "desktop.update.checkFailedRetry": "Veldu „{action}“ til að reyna aftur.",
+  "desktop.update.checking": "Athugar",
+  "desktop.update.lastAttempt": "Síðasta tilraun {time}.",
+  "desktop.update.updating": "Uppfærir"
 }

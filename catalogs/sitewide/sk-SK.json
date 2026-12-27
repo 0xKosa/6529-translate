@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Uložiť dokončenie pre Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Pred nahraním tímových airdropov alebo zverejnením skontrolujte pridelenie pre Network Museum na tejto karte z Epochy 1.",
-  "emma.review.publishNeedsNetworkMuseum": "Pred zverejnením musí byť pre Network Museum pridelená jedna kópia."
+  "emma.review.publishNeedsNetworkMuseum": "Pred zverejnením musí byť pre Network Museum pridelená jedna kópia.",
+  "desktop.update.checkFailedRetry": "Vyberte „{action}“ a skúste to znova.",
+  "desktop.update.checking": "Prebieha kontrola",
+  "desktop.update.lastAttempt": "Posledný pokus: {time}.",
+  "desktop.update.updating": "Prebieha aktualizácia"
 }

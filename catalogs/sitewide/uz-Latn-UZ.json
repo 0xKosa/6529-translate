@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum uchun bajarilganlik holatini saqlash",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Jamoa airdroplarini yuklash yoki e’lon qilishdan oldin 1-davrga oid ushbu kartada Network Museum uchun ajratilgan ulushni tekshiring.",
-  "emma.review.publishNeedsNetworkMuseum": "E’lon qilishdan oldin Network Museum uchun bir nusxa ajratilgan bo‘lishi kerak."
+  "emma.review.publishNeedsNetworkMuseum": "E’lon qilishdan oldin Network Museum uchun bir nusxa ajratilgan bo‘lishi kerak.",
+  "desktop.update.checkFailedRetry": "Qayta urinish uchun “{action}”ni tanlang.",
+  "desktop.update.checking": "Tekshirilmoqda",
+  "desktop.update.lastAttempt": "Oxirgi urinish: {time}.",
+  "desktop.update.updating": "Yangilanmoqda"
 }

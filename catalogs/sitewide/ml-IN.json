@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum-ന്റെ പൂർത്തീകരണ നില സൂക്ഷിക്കുക",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "ടീം എയർഡ്രോപ്പുകൾ അപ്‌ലോഡ് ചെയ്യുന്നതിനോ പ്രസിദ്ധീകരിക്കുന്നതിനോ മുമ്പ് എപ്പോക്ക് 1-ലെ ഈ കാർഡിൽ Network Museum-നുള്ള വിഹിതം പരിശോധിക്കുക.",
-  "emma.review.publishNeedsNetworkMuseum": "പ്രസിദ്ധീകരിക്കുന്നതിന് മുമ്പ് Network Museum-ന് ഒരു പകർപ്പ് അനുവദിച്ചിരിക്കണം."
+  "emma.review.publishNeedsNetworkMuseum": "പ്രസിദ്ധീകരിക്കുന്നതിന് മുമ്പ് Network Museum-ന് ഒരു പകർപ്പ് അനുവദിച്ചിരിക്കണം.",
+  "desktop.update.checkFailedRetry": "വീണ്ടും ശ്രമിക്കാൻ “{action}” തിരഞ്ഞെടുക്കുക.",
+  "desktop.update.checking": "പരിശോധിക്കുന്നു",
+  "desktop.update.lastAttempt": "അവസാന ശ്രമം: {time}.",
+  "desktop.update.updating": "അപ്‌ഡേറ്റ് ചെയ്യുന്നു"
 }

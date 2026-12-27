@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Save Network Museum completion",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Check the Network Museum allocation on this Epoch 1 card before uploading Team airdrops or publishing.",
-  "emma.review.publishNeedsNetworkMuseum": "The Network Museum allocation must contain one copy before publishing."
+  "emma.review.publishNeedsNetworkMuseum": "The Network Museum allocation must contain one copy before publishing.",
+  "desktop.update.checkFailedRetry": "Select “{action}” to retry.",
+  "desktop.update.checking": "Checking",
+  "desktop.update.lastAttempt": "Last attempt {time}.",
+  "desktop.update.updating": "Updating"
 }

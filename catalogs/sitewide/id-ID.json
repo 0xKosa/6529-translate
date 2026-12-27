@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Simpan status penyelesaian Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Periksa alokasi Network Museum pada kartu Epok 1 ini sebelum mengunggah airdrop tim atau menerbitkannya.",
-  "emma.review.publishNeedsNetworkMuseum": "Satu salinan harus dialokasikan untuk Network Museum sebelum penerbitan."
+  "emma.review.publishNeedsNetworkMuseum": "Satu salinan harus dialokasikan untuk Network Museum sebelum penerbitan.",
+  "desktop.update.checkFailedRetry": "Pilih “{action}” untuk mencoba lagi.",
+  "desktop.update.checking": "Memeriksa",
+  "desktop.update.lastAttempt": "Percobaan terakhir {time}.",
+  "desktop.update.updating": "Memperbarui"
 }

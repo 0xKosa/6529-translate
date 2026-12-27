@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum-ის დასრულების სტატუსის შენახვა",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "გუნდის აირდროპების ატვირთვამდე ან გამოქვეყნებამდე შეამოწმეთ Network Museum-ისთვის გამოყოფილი წილი ამ ეპოქა 1-ის ბარათზე.",
-  "emma.review.publishNeedsNetworkMuseum": "გამოქვეყნებამდე Network Museum-ისთვის ერთი ასლი უნდა იყოს გამოყოფილი."
+  "emma.review.publishNeedsNetworkMuseum": "გამოქვეყნებამდე Network Museum-ისთვის ერთი ასლი უნდა იყოს გამოყოფილი.",
+  "desktop.update.checkFailedRetry": "ხელახლა საცდელად აირჩიეთ „{action}“.",
+  "desktop.update.checking": "მოწმდება",
+  "desktop.update.lastAttempt": "ბოლო მცდელობა: {time}.",
+  "desktop.update.updating": "ახლდება"
 }

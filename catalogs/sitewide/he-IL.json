@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "שמור השלמה של מוזיאון הרשת",
   "emma.review.assetNetworkMuseum": "מוזיאון הרשת",
   "emma.review.epochOneMuseumConflict": "בדוק את הקצאת מוזיאון הרשת בכרטיס תקופה 1 זה לפני העלאת הפצות אוויריות של הצוות או פרסום.",
-  "emma.review.publishNeedsNetworkMuseum": "הקצאת מוזיאון הרשת חייבת להכיל עותק אחד לפני הפרסום."
+  "emma.review.publishNeedsNetworkMuseum": "הקצאת מוזיאון הרשת חייבת להכיל עותק אחד לפני הפרסום.",
+  "desktop.update.checkFailedRetry": "בחר \"{action}\" כדי לנסות שוב.",
+  "desktop.update.checking": "בודק",
+  "desktop.update.lastAttempt": "ניסיון אחרון {time}.",
+  "desktop.update.updating": "מעדכן"
 }

@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum teljesítési állapotának mentése",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "A csapat airdropjainak feltöltése vagy a közzététel előtt ellenőrizd a Network Museum számára elkülönített példányszámot ezen az 1. korszakbeli kártyán.",
-  "emma.review.publishNeedsNetworkMuseum": "Közzététel előtt egy példányt kell elkülöníteni a Network Museum számára."
+  "emma.review.publishNeedsNetworkMuseum": "Közzététel előtt egy példányt kell elkülöníteni a Network Museum számára.",
+  "desktop.update.checkFailedRetry": "Válaszd a(z) „{action}” lehetőséget az újrapróbálkozáshoz.",
+  "desktop.update.checking": "Ellenőrzés",
+  "desktop.update.lastAttempt": "Utolsó próbálkozás: {time}.",
+  "desktop.update.updating": "Frissítés"
 }

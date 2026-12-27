@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Lưu trạng thái hoàn tất cho Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Kiểm tra phần phân bổ cho Network Museum trên thẻ Kỷ nguyên 1 này trước khi tải lên airdrop của đội ngũ hoặc công bố.",
-  "emma.review.publishNeedsNetworkMuseum": "Phải phân bổ một bản cho Network Museum trước khi công bố."
+  "emma.review.publishNeedsNetworkMuseum": "Phải phân bổ một bản cho Network Museum trước khi công bố.",
+  "desktop.update.checkFailedRetry": "Chọn “{action}” để thử lại.",
+  "desktop.update.checking": "Đang kiểm tra",
+  "desktop.update.lastAttempt": "Lần thử cuối {time}.",
+  "desktop.update.updating": "Đang cập nhật"
 }

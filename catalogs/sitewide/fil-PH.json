@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "I-save ang katayuan ng pagkakumpleto para sa Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Suriin ang alokasyon sa Network Museum sa card na ito ng Epoch 1 bago i-upload ang mga airdrop ng team o mag-publish.",
-  "emma.review.publishNeedsNetworkMuseum": "Dapat may isang kopyang nakalaan sa Network Museum bago mag-publish."
+  "emma.review.publishNeedsNetworkMuseum": "Dapat may isang kopyang nakalaan sa Network Museum bago mag-publish.",
+  "desktop.update.checkFailedRetry": "Piliin ang “{action}” para subukan muli.",
+  "desktop.update.checking": "Sinusuri",
+  "desktop.update.lastAttempt": "Huling pagsubok {time}.",
+  "desktop.update.updating": "Ina-update"
 }

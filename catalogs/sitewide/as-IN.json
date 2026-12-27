@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum-ৰ সম্পূৰ্ণতাৰ অৱস্থা সংৰক্ষণ কৰক",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "দলৰ এয়াৰড্ৰপ আপলোড বা প্ৰকাশ কৰাৰ আগতে এপক 1-ৰ এই কাৰ্ডত Network Museum-ৰ আৱণ্টন পৰীক্ষা কৰক।",
-  "emma.review.publishNeedsNetworkMuseum": "প্ৰকাশৰ আগতে Network Museum-ৰ বাবে এখন প্ৰতিলিপি আৱণ্টিত হ’ব লাগিব।"
+  "emma.review.publishNeedsNetworkMuseum": "প্ৰকাশৰ আগতে Network Museum-ৰ বাবে এখন প্ৰতিলিপি আৱণ্টিত হ’ব লাগিব।",
+  "desktop.update.checkFailedRetry": "পুনৰ চেষ্টা কৰিবলৈ “{action}” বাছনি কৰক।",
+  "desktop.update.checking": "পৰীক্ষা কৰি আছে",
+  "desktop.update.lastAttempt": "শেষ চেষ্টা {time}।",
+  "desktop.update.updating": "আপডে’ট কৰি আছে"
 }

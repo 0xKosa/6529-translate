@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Saglabāt Network Museum pabeigšanas statusu",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Pirms komandas airdrop augšupielādes vai publicēšanas pārbaudiet Network Museum piešķīrumu šajā 1. laikmeta kartītē.",
-  "emma.review.publishNeedsNetworkMuseum": "Pirms publicēšanas Network Museum ir jāpiešķir viens eksemplārs."
+  "emma.review.publishNeedsNetworkMuseum": "Pirms publicēšanas Network Museum ir jāpiešķir viens eksemplārs.",
+  "desktop.update.checkFailedRetry": "Atlasiet “{action}”, lai mēģinātu vēlreiz.",
+  "desktop.update.checking": "Notiek pārbaude",
+  "desktop.update.lastAttempt": "Pēdējais mēģinājums: {time}.",
+  "desktop.update.updating": "Notiek atjaunināšana"
 }

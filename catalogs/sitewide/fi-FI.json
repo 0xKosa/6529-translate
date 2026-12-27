@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Tallenna Network Museumin valmistumistieto",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Tarkista tämän jakson 1 kortin Network Museum -osuus ennen tiimin airdropien lataamista tai julkaisemista.",
-  "emma.review.publishNeedsNetworkMuseum": "Network Museumille on varattava yksi kappale ennen julkaisua."
+  "emma.review.publishNeedsNetworkMuseum": "Network Museumille on varattava yksi kappale ennen julkaisua.",
+  "desktop.update.checkFailedRetry": "Valitse “{action}” yrittääksesi uudelleen.",
+  "desktop.update.checking": "Tarkistetaan",
+  "desktop.update.lastAttempt": "Viimeisin yritys {time}.",
+  "desktop.update.updating": "Päivitetään"
 }

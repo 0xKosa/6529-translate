@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum аякташын сактоо",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Команданын аирдропторун жүктөөдөн же жарыялоодон мурун бул 1-доордун картасындагы Network Museum үлүшүн текшериңиз.",
-  "emma.review.publishNeedsNetworkMuseum": "Жарыялоодон мурун Network Museum үчүн так бир нуска бөлүнүшү керек."
+  "emma.review.publishNeedsNetworkMuseum": "Жарыялоодон мурун Network Museum үчүн так бир нуска бөлүнүшү керек.",
+  "desktop.update.checkFailedRetry": "Кайра аракет кылуу үчүн “{action}” тандаңыз.",
+  "desktop.update.checking": "Текшерилүүдө",
+  "desktop.update.lastAttempt": "Акыркы аракет {time}.",
+  "desktop.update.updating": "Жаңыртылууда"
 }

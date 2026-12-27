@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Cadw statws cwblhau Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Gwiriwch ddyraniad Network Museum ar y cerdyn hwn o Gyfnod 1 cyn uwchlwytho airdrops y tîm neu gyhoeddi.",
-  "emma.review.publishNeedsNetworkMuseum": "Rhaid dyrannu un copi i Network Museum cyn cyhoeddi."
+  "emma.review.publishNeedsNetworkMuseum": "Rhaid dyrannu un copi i Network Museum cyn cyhoeddi.",
+  "desktop.update.checkFailedRetry": "Dewiswch “{action}” i roi cynnig arall.",
+  "desktop.update.checking": "Yn gwirio",
+  "desktop.update.lastAttempt": "Ymdrech ddiwethaf {time}.",
+  "desktop.update.updating": "Yn diweddaru"
 }

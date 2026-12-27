@@ -25160,5 +25160,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum ပြီးစီးမှုကို သိမ်းဆည်းရန်",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "အဖွဲ့အတွက် ဖြန့်ဝေမှုများ မတင်မီ သို့မဟုတ် မထုတ်ပြန်မီ ကာလ 1 ကတ်အတွက် Network Museum ခွဲတမ်းကို စစ်ဆေးပါ။",
-  "emma.review.publishNeedsNetworkMuseum": "မထုတ်ပြန်မီ Network Museum အတွက် မိတ္တူ တစ်ခုတိတိ ခွဲဝေထားရပါမည်။"
+  "emma.review.publishNeedsNetworkMuseum": "မထုတ်ပြန်မီ Network Museum အတွက် မိတ္တူ တစ်ခုတိတိ ခွဲဝေထားရပါမည်။",
+  "desktop.update.checkFailedRetry": "ထပ်ကြိုးစားရန် “{action}” ကို ရွေးပါ။",
+  "desktop.update.checking": "စစ်ဆေးနေသည်",
+  "desktop.update.lastAttempt": "နောက်ဆုံးကြိုးစားမှု {time}။",
+  "desktop.update.updating": "အပ်ဒိတ်လုပ်နေသည်"
 }
