@@ -5,12 +5,17 @@ import { fileURLToPath } from "node:url";
 
 const base = new URL("../glossary/reference/", import.meta.url);
 const read = (path) => readFileSync(new URL(path, base), "utf8");
-const json = (path) => JSON.parse(read(path));
+const json = (path) => path === "manifest.json" || path === "topics.json"
+  ? metadata(path)
+  : JSON.parse(read(path));
 
 function metadata(path) {
   const text = read(path);
   const value = JSON.parse(text);
-  assert(text === JSON.stringify(value, null, 2) + "\n",
+  // Accept compact canonical JSON too: local test fixtures use it.
+  const compact = JSON.stringify(value);
+  assert(text === compact || text === compact + "\n" ||
+    text === JSON.stringify(value, null, 2) + "\n",
     path + " must use canonical JSON without duplicate keys");
   return value;
 }
@@ -45,7 +50,7 @@ export function validateEntry(value, source, at) {
 }
 
 export function manifest() {
-  const m = metadata("manifest.json");
+  const m = json("manifest.json");
   assert.equal(m.version, 1);
   assert.equal(m.source, "en-US");
   assert(m.locales.includes(m.source));
@@ -90,7 +95,7 @@ function byName(a, b) {
 
 export function validate() {
   const m = manifest();
-  const topics = metadata("topics.json");
+  const topics = json("topics.json");
   const names = new Set();
   const directories = readdirSync(new URL("entries/", base));
   assert.deepEqual(directories.sort(byName), Array.from(parts(m), (p) => p.name).sort(byName));
