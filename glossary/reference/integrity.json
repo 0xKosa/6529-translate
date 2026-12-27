@@ -455,6 +455,22 @@
     },
     "g00150": {
       "distinction": "f4daeabcff710c644d6ae1fb1b5770eb40fde32fb765fb8db7523ada6ec4e6c7"
+    },
+    "g04172": {
+      "definition": "3fbf6434bc78fdfa42d4e76e04fe757262cb0ec96b8cf3da7fa9199a1021a3e1",
+      "distinction": "0d58cfcb52e0dd47f84b24498844bb2049ff67638c38af9b8fd97cbee4a1358c"
+    },
+    "g04281": {
+      "definition": "e71b157db9ce0334d5795ea82db09d34c304e1a81764195728df2d49c166c405",
+      "distinction": "933c64789574e701671ac834e23793f727d3e0874b92547c87654b0ab61a3c40"
+    },
+    "g04327": {
+      "definition": "8b64d2ea908247fd54038d4ed9582c80ccb10ceb6873781f8ff63d5f51934b29",
+      "example": "c2516d38e80c375790b74a6787c83046457e44df7a1e53618f00ff337190700d",
+      "distinction": "5c331be5e1d4c8ea1251d6791fb11d10b49f2eecb0d6fc9adfffacbb29f45b1a"
+    },
+    "g10565": {
+      "definition": "a39921ad8cb290703cfe006776871cf4b4301ba4a429966fef3cdf1bd38db6b3"
     }
   },
   "checks": [
