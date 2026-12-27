@@ -25138,7 +25138,7 @@
   "dropForge.airdrop.cancelled": "Lompakko peruutti tai korvasi airdropin. Tarkista tapahtuma ennen uutta yritystä.",
   "dropForge.airdrop.confirmDismiss": "Vapauta varaus vain, jos suljit lompakon pyynnön allekirjoittamatta sitä. Jos et ole varma, säilytä varaus ja tarkista lompakon tapahtumahistoria.",
   "dropForge.airdrop.dismiss": "En lähettänyt tapahtumaa",
-  "dropForge.airdrop.hash": "Tapahtuman hash",
+  "dropForge.airdrop.hash": "Tapahtuman tunniste",
   "dropForge.airdrop.keep": "Säilytä varaus",
   "dropForge.airdrop.recover": "Kirjaa tapahtuma",
   "dropForge.airdrop.refresh": "Airdropin varaaminen epäonnistui. Päivitä lunastus ja yritä uudelleen.",
