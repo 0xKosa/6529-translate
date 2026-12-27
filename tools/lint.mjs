@@ -356,7 +356,7 @@ function oneWordChanged(left, right) {
   return /ing$/u.test(first) === /ing$/u.test(second) && first + "s" !== second && second + "s" !== first;
 }
 
-function wrongLabel({ messages, locales, simplified }, missing, add) {
+function wrongLabel({ messages, locales, simplified, translated }, missing, add) {
   const english = messages.map(({ en }) => simplify(en));
   const merges = new Map();
   const found = [];
@@ -366,7 +366,8 @@ function wrongLabel({ messages, locales, simplified }, missing, add) {
       return result?.words.length === messages[at].words.length ? result.score : 0;
     };
     const local = simplified(locale);
-    for (const [text, list] of group(messages.keys(), (at) => local[at])) {
+    const own = translated.get(locale);
+    for (const [text, list] of group([...messages.keys()].filter((at) => own[at]), (at) => local[at])) {
       for (const at of list) {
         if (text === english[at] || lacks(at) < 3) continue;
         const other = list.find((item) => messages[item].words.length && !lacks(item) &&
