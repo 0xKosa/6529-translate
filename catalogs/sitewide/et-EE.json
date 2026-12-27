@@ -25161,7 +25161,7 @@
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Enne meeskonna airdropide üleslaadimist või avaldamist kontrolli selle epohh 1 kaardi Network Museumi eraldist.",
   "emma.review.publishNeedsNetworkMuseum": "Enne avaldamist peab Network Museumile olema eraldatud üks eksemplar.",
-  "desktop.update.checkFailedRetry": "Valige „{action}”, et uuesti proovida.",
+  "desktop.update.checkFailedRetry": "Vali „{action}”, et uuesti proovida.",
   "desktop.update.checking": "Kontrollimine",
   "desktop.update.lastAttempt": "Viimane katse {time}.",
   "desktop.update.updating": "Uuendamine"

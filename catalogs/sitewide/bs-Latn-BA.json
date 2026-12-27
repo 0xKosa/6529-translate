@@ -25151,7 +25151,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop za Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop timu ×{count}",
   "dropForge.artistAndNetworkMuseum": "Umjetnik i Network Museum",
-  "dropForge.feedback.selectAirdropPhase": "Prije slanja odaberite fazu airdropa.",
+  "dropForge.feedback.selectAirdropPhase": "Prije slanja odaberi fazu airdropa.",
   "dropForge.inline.reserved": "Čeka se novčanik",
   "dropForge.manualCategory.networkMuseum": "Network Museum",
   "dropForge.museumCompletionSaveFailed": "Spremanje statusa završetka za Network Museum nije uspjelo. {message}",
@@ -25161,7 +25161,7 @@
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Provjeri dodjelu za Network Museum na ovoj kartici iz Epohe 1 prije učitavanja timskih airdropova ili objavljivanja.",
   "emma.review.publishNeedsNetworkMuseum": "Prije objave mora biti dodijeljena jedna kopija za Network Museum.",
-  "desktop.update.checkFailedRetry": "Odaberite „{action}“ da pokušate ponovo.",
+  "desktop.update.checkFailedRetry": "Odaberi „{action}“ da pokušaš ponovo.",
   "desktop.update.checking": "Provjera je u toku",
   "desktop.update.lastAttempt": "Posljednji pokušaj: {time}.",
   "desktop.update.updating": "Ažuriranje je u toku"
