@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { readData, text, json, base, concept, root } from "../site/data.mjs";
 import { render, esc, direction, catalogTotals } from "../site/views.mjs";
 
-import { discovery } from "../site/discovery.mjs";
+import { batchForId, discovery, publishedBatches } from "../site/discovery.mjs";
 const host = process.env.DICTIONARY_ORIGIN || "https://translate.6529.io";
 assert(
   new URL(host).origin === host && host.startsWith("https://"),
@@ -41,6 +41,8 @@ export function build({ sample = false } = {}) {
     m.repository = "https://github.com/6529-Collections/6529-translate";
   }
   const { partSize, count, languages, protocols, topics, pending } = m;
+  const batches = publishedBatches(folders, sample);
+  const available = (id) => batches.includes(batchForId(id, partSize));
   const output = new URL("dist/" + (sample ? "sample/" : commit + "/"), root);
   if (!sample) {
     assert(!git("status", "--porcelain"), "Build a committed tree");
@@ -82,7 +84,7 @@ export function build({ sample = false } = {}) {
     (e) => e.status === "support",
   ).length;
   const queue = ids
-    .filter((i) => m.evidence[i]?.status !== "hold")
+    .filter((i) => available(i) && m.evidence[i]?.status !== "hold")
     .sort((a, b) => Number(!!m.evidence[b]) - Number(!!m.evidence[a]));
   for (const name of [
     "style.css",
@@ -143,8 +145,7 @@ export function build({ sample = false } = {}) {
       .filter((id) => !done.has(id) && !stale.has(id))
       .slice(0, 10);
     const names = [];
-    for (const part of folders) {
-      if (sample && !["g00001", "g13751"].includes(part)) continue;
+    for (const part of batches) {
       const data = json(base + "entries/" + part + "/" + locale + ".json");
       for (const [id, record] of Object.entries(data)) {
         const offset = +id.slice(1) - 1;
@@ -271,7 +272,7 @@ export function build({ sample = false } = {}) {
   for (const [k, { native }] of Object.entries(languages))
     pathPage("/language/" + k, native, undefined, k);
   for (const id of ids)
-    if (!sample || +id.slice(1) <= 250 || id === "g13903")
+    if (available(id))
       pathPage("/term/" + id, terms[id].term, id);
   put(
     "sitemap.xml",

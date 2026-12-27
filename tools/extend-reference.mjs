@@ -62,6 +62,15 @@ function ordered(value, english, at) {
 // manifest last so an interrupted import cannot advertise missing entries.
 function save(changes, directories) {
   const staged = new Map();
+  const checkDestinations = () => {
+    for (const [path, { before }] of changes) {
+      const stat = lstatSync(path, { throwIfNoEntry: false });
+      assert(before === undefined ? !stat : stat?.isFile() && readFileSync(path, "utf8") === before,
+        "Destination changed during import: " + path);
+    }
+  };
+  // Reject an invalid destination before creating any fresh shard directory.
+  checkDestinations();
   try {
     for (const folder of directories) mkdirSync(folder);
     for (const [path, { after }] of changes) {
@@ -69,11 +78,7 @@ function save(changes, directories) {
       writeFileSync(temp, after, { flag: "wx" });
       staged.set(path, temp);
     }
-    for (const [path, { before }] of changes) {
-      const stat = lstatSync(path, { throwIfNoEntry: false });
-      assert(before === undefined ? !stat : stat?.isFile() && readFileSync(path, "utf8") === before,
-        "Destination changed during import: " + path);
-    }
+    checkDestinations();
     for (const [path, temp] of staged) {
       renameSync(temp, path);
       staged.delete(path);
