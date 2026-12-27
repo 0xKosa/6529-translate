@@ -25,7 +25,7 @@
   "headerSearch.idleWithCountdown.other": "Hasi idazten 6529.io webgunean bilatzeko ({count} karaktere gehiago)",
   "headerSearch.inputDescription.site": "Idatzi gutxienez {minLength} karaktere 6529.io webgunean bilatzeko.",
   "headerSearch.inputDescription.wave": "Idatzi gutxienez {minLength} karaktere Wave honetako mezuetan bilatzeko.",
-  "headerSearch.inputLabel": "Bilatu 6529",
+  "headerSearch.inputLabel": "Bilatu 6529 plataforman",
   "headerSearch.loading": "Bilatzen...",
   "headerSearch.loadingFor": "\"{query}\" bilatzen",
   "headerSearch.mode.site": "Webgune osoan",
