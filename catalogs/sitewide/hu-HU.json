@@ -23325,7 +23325,7 @@
   "waves.create.outcomes.empty.description": "Folytasd nyeremény nélkül, vagy adj hozzá egy jutalmat vagy műveletet, amelyet a szervező teljesít.",
   "waves.create.outcomes.empty.title": "Nincs hozzáadott nyeremény",
   "waves.create.outcomes.nicPositiveError": "A NIC-nek pozitív számnak kell lennie",
-  "waves.create.outcomes.optionalDescription": "Opcionálisan írd le, mit kapnak a győztesek, vagy mi történik a jóváhagyás után. Ezekről a nyereményekről a szervező manuálisan gondoskodik. Nyeremény nélkül egy ütemezett, Rangsorolás típusú döntés egy győztest választ.",
+  "waves.create.outcomes.optionalDescription": "Opcionálisan írd le, mit kapnak a győztesek, vagy mi történik a jóváhagyás után. Ezekről a nyereményekről vagy műveletekről a szervező manuálisan gondoskodik. Nyeremény vagy művelet megadása nélkül egy ütemezett, Rangsorolás típusú döntés egy győztest választ.",
   "waves.create.outcomes.perpetual.description": "Ez a Wave folyamatosan rangsorol — nem hirdetnek győztest, és a Wave soha nem ér véget, ezért nincs beállítandó vagy megjelenítendő nyeremény. Az eredmény maga az élő ranglista.",
   "waves.create.outcomes.perpetual.title": "Az eredmény a ranglistán elért helyezés",
   "waves.create.outcomes.rankAdvancedSummary": "Nyeremények láthatósága",

@@ -4416,7 +4416,7 @@
   "collect.offerPlan.pricing": "Үнийн арга",
   "collect.offerPlan.proposed": "Санал болгож буй саналууд ({count})",
   "collect.offerPlan.published": "Санал нийтлэгдсэн",
-  "collect.offerPlan.publishedUnknown": "Энэ төсвөөс нэмж хуваарилахын өмнө аль хэдийн гаргасан саналуудын бодит дүнг шалгана уу.",
+  "collect.offerPlan.publishedUnknown": "Энэ төсвөөс нэмж хуваарилахын өмнө саналуудаар хүлээсэн төлбөрийн үүргийн бодит дүнг шалгана уу.",
   "collect.offerPlan.quantityFor": "{title}-ийн саналын тоо",
   "collect.offerPlan.reason.amount": "Дүнг аюулгүйгээр илэрхийлэх боломжгүй. Бага үнэ оруулна уу.",
   "collect.offerPlan.reason.budget": "Энэ санал боломжит төлөвлөгөөний төсвөөс хэтэрч байна.",
