@@ -94,8 +94,12 @@ function byName(a, b) {
   return a.localeCompare(b, "en");
 }
 
-export function validate() {
+export function validate(requestedLocale) {
   const m = manifest();
+  if (requestedLocale !== undefined && !m.locales.includes(requestedLocale)) {
+    throw new Error("Unknown locale");
+  }
+  const targetLocales = requestedLocale === undefined ? m.locales : [requestedLocale];
   const topics = json("topics.json");
   const names = new Set();
   const directories = readdirSync(new URL("entries/", base));
@@ -117,7 +121,7 @@ export function validate() {
       names.add(normalized);
       assert(Object.hasOwn(topics, index[id].topic), id + " unknown topic");
     }
-    for (const locale of m.locales) {
+    for (const locale of targetLocales) {
       if (locale === m.source) continue;
       const rows = records(folder + locale + ".json", keys);
       for (const id of keys) {
@@ -128,6 +132,10 @@ export function validate() {
         }
       }
     }
+  }
+  if (requestedLocale !== undefined) {
+    return { scope: "locale", locale: requestedLocale, source: m.source,
+      checkedEntries: m.count, checkedSourceEntries: m.count };
   }
   return { concepts: m.count, locales: m.locales.length, entries: m.count * m.locales.length };
 }
@@ -180,8 +188,11 @@ export function* search(locale, query) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [locale, ...words] = process.argv.slice(2);
-  const usage = "Usage: node tools/reference.mjs <locale> <term, ID or topic> | --id <locale> <id> | --locales | --check";
-  if (locale === "--check") console.log(JSON.stringify(validate()));
+  const usage = "Usage: node tools/reference.mjs <locale> <term, ID or topic> | --id <locale> <id> | --locales | --check [locale]";
+  if (locale === "--check") {
+    if (words.length > 1) throw new Error("Usage: --check [locale]");
+    console.log(JSON.stringify(validate(words[0])));
+  }
   else if (locale === "--locales") console.log(manifest().locales.join("\n"));
   else if (locale === "--id") {
     if (words.length !== 2) {
