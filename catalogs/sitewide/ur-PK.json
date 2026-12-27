@@ -25146,7 +25146,7 @@
   "dropForge.airdrop.replacement": "متبادل لین دین رجسٹر کریں",
   "dropForge.airdrop.reserved": "والٹ لین دین کے لیے محفوظ ہے۔ اگر پہلے ہی بھیج دیا گیا ہے، تو تصدیق کے لیے ہیش رجسٹر کریں۔",
   "dropForge.airdrop.retry": "لین دین کی رجسٹریشن ناکام ہوگئی۔ ہیش چیک کریں اور دوبارہ کوشش کریں۔",
-  "dropForge.airdrop.unsaved": "لین دین بھیج دیا گیا ہے۔ جب ڈراپ فورج رجسٹریشن کی دوبارہ کوشش کر رہا ہو، یہ ہیش محفوظ رکھیں۔ {hash}",
+  "dropForge.airdrop.unsaved": "لین دین بھیج دیا گیا ہے۔ جب Drop Forge رجسٹریشن کی دوبارہ کوشش کر رہا ہو، یہ ہیش محفوظ رکھیں۔ {hash}",
   "dropForge.airdropArtistCount": "فنکار کو ایئر ڈراپ ×{count}",
   "dropForge.airdropNetworkMuseum": "نیٹ ورک میوزیم کو ایئر ڈراپ ×{count}",
   "dropForge.airdropTeamCount": "ٹیم کو ایئر ڈراپ ×{count}",
