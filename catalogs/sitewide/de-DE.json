@@ -13838,7 +13838,7 @@
   "pageMetadata.networkTdhHistoricBoosts.description": "Archiv früherer TDH-Versionen mit ihren Gültigkeitszeiträumen, Booster-Kategorien und Regeldetails.",
   "pageMetadata.networkTdhStats.description": "Diagramme des gesamten Netzwerk-TDH sowie seiner täglichen Erzeugung und Zerstörung, mit geboosteten, ungeboosteten und ungewichteten Ansichten.",
   "pageMetadata.openData6529bot.description": "Öffentliche Nutzungsdaten für 6529bot, den KI-Pull-Request-Reviewer: Review-Läufe, Tokens und geschätzte Ausgaben nach Tag, Repository und Modell.",
-  "pageMetadata.openDataMemeSubscriptions.description": "Datiert datierte Abonnement-Exportdateien für The Memes-Karten herunter.",
+  "pageMetadata.openDataMemeSubscriptions.description": "Lade datierte Abonnement-Exportdateien für The Memes-Karten herunter.",
   "pageMetadata.openDataNetworkMetrics.description": "Lade datierte Exporte konsolidierter Netzwerkmetriken herunter, einschließlich TDH.",
   "pageMetadata.openDataRememes.description": "Lade datierte Exporte des ReMemes-Datensatzes herunter.",
   "pageMetadata.openDataRoyalties.description": "Lade datierte Exporte der Lizenzgebührendaten herunter.",
