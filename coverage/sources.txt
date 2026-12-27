@@ -36,7 +36,7 @@ The percentages sum estimates. They cannot count unique people precisely.
 The Translate options column gives the menu codes we matched. None means
 there is no direct match in our mapping. Both English options count once.
 We matched both written Chinese options to Mandarin. The source groups
-Malay and Indonesian together. Our 75 options therefore match 72 rows.
+Malay and Indonesian together. Our 76 options therefore match 73 rows.
 These matches are approximate. A translation in one script or regional
 variety may serve only some of the speakers of a language.
 

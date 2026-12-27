@@ -165,14 +165,14 @@ test("Dictionary content renders as plain text with separate language direction 
     ),
   );
   assert(!html.includes("/security/advisories/new"));
-  assert(html.includes("Available in 75 languages and regional variants"));
+  assert(html.includes("Available in 76 languages and regional variants"));
   assert(
     html.includes("/edit/main/glossary/reference/entries/g00001/ar.json#L125"),
   );
   assert(html.indexOf(strings.edit) < html.indexOf('class="brief feedback"'));
   page.meta = { ...meta, pending: [{ id: "g00124", locales: ["lt-LT"] }] };
   assert(
-    render(page).includes("Available in 74 languages and regional variants"),
+    render(page).includes("Available in 75 languages and regional variants"),
   );
 });
 test("Unavailable translations and held definitions are never presented as reviewed", () => {
@@ -257,7 +257,7 @@ test("Home presents the invitation and actual counts. Entries have no email acti
     assert(home.includes(esc(strings[k])));
   assert(
     home.includes(format(meta.count)) &&
-      home.includes("75") &&
+      home.includes("76") &&
       !home.includes("{concepts}"),
   );
   const term = render(page);
@@ -311,7 +311,7 @@ test("Language rows count all keys while definition details exclude unavailable 
     ],
   };
   const html = render(page);
-  assert.equal(html.split("Keys · " + format(meta.count)).length - 1, 75);
+  assert.equal(html.split("Keys · " + format(meta.count)).length - 1, 76);
   assert(!html.includes("Available definitions"));
   for (const [tag, total] of [
     ["en-GB", format(meta.count - 2)],
@@ -346,7 +346,7 @@ test("Counts include both apps exactly once and exclude unavailable versions", (
     path: "/languages",
     meta: { ...meta, messages: m.messages, totals: { ...totals, keys } },
   });
-  assert.equal(html.split("Keys · " + format(keys)).length - 1, 75);
+  assert.equal(html.split("Keys · " + format(keys)).length - 1, 76);
   assert(!html.includes(strings.entriesShown));
   assert(html.includes("<dd>60</dd>"));
   const detail = render({
@@ -426,7 +426,7 @@ test("The home screen puts search before counts and keeps the risk warning visib
     path: "/",
     meta: {
       ...meta,
-      totals: { keys: 40000, languages: 75, translations: 2900000 },
+      totals: { keys: 40000, languages: 76, translations: 2900000 },
     },
   });
   assert(homepage.indexOf('name="q"') < homepage.indexOf('class="stats"'));

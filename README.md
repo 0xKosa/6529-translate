@@ -9,7 +9,7 @@ application across the 6529 ecosystem.
 
 If you’re adding a language to your app or writing a guide for your
 community, you can start with work we’ve already done. The reference
-covers 16,111 concepts in 75 languages and regional variants. You can
+covers 16,111 concepts in 76 languages and regional variants. You can
 reuse a single explanation, compare terminology across languages or
 adapt the interface translations for your own app.
 
@@ -58,7 +58,7 @@ and copy a suggested correction from the same page. You can also
 [choose a review task for an agent](AGENT-GUIDE.md#find-a-dictionary-task).
 
 The [glossary](glossary/reference/README.md) covers 16,111 concepts in
-75 languages and regional variants. Each entry defines a term, gives an
+76 languages and regional variants. Each entry defines a term, gives an
 example of its use and explains how it differs from a related concept.
 
 You can browse the glossary by [topic](glossary/reference/TOPICS.md) or
@@ -78,7 +78,7 @@ hear on 6529.io. They include menu items, button labels, instructions,
 warnings and screen reader announcements.
 
 The [language directory](LANGUAGES.md) links to all four catalogs in
-78 languages and regional variants. The dictionary covers 75 of them.
+78 languages and regional variants. The dictionary covers 76 of them.
 
 [See how many people speak each language and which languages we could add next.](LANGUAGES.md#how-many-people-speak-these-languages)
 
