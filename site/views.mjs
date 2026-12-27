@@ -145,16 +145,42 @@ export function findMessages(items, query) {
     g.sort((a, b) => a.value.length - b.value.length),
   );
 }
+// Locate the folded search text without replacing the original spelling.
+function foldedExcerptMatch(text, query) {
+  const wanted = fold(query.replace(/\s+/gu, " "));
+  const normalized = fold(text);
+  const start = wanted ? normalized.indexOf(wanted) : -1;
+  if (start < 0 || typeof Intl.Segmenter !== "function") return null;
+  const end = start + wanted.length;
+  let offset = 0, left, right;
+  for (const { segment, index } of new Intl.Segmenter(undefined, {
+    granularity: "grapheme",
+  }).segment(text)) {
+    const next = offset + (segment === " " ? " " : fold(segment)).length;
+    if (left === undefined && next > start) left = index;
+    if (offset < end && next >= end) right = index + segment.length;
+    offset = next;
+  }
+  // Contextual case/normalization can differ across grapheme boundaries.
+  if (offset !== normalized.length || left === undefined || right === undefined)
+    return null;
+  return { index: left, value: text.slice(left, right) };
+}
+
 // Keep the original string intact on the detail screen. Only shorten the list.
 export function messageExcerpt(value, query) {
   const text = value.replace(/\s+/gu, " ").trim();
-  const match =
+  const direct =
     query &&
     text.match(new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "iu"));
+  const match = direct && !/\p{M}/u.test(text[direct.index + direct[0].length] ?? "")
+    ? { index: direct.index, value: direct[0] }
+    : (query && foldedExcerptMatch(text, query)) ||
+      (direct && { index: direct.index, value: direct[0] });
   const start = match ? Math.max(0, match.index - 42) : 0;
   const end = Math.max(
     start + 132,
-    match ? match.index + match[0].length + 24 : 0,
+    match ? match.index + match.value.length + 24 : 0,
   );
   const left = start && /[\uDC00-\uDFFF]/.test(text[start]) ? start - 1 : start;
   const right = /[\uDC00-\uDFFF]/.test(text[end]) ? end + 1 : end;
@@ -163,9 +189,9 @@ export function messageExcerpt(value, query) {
     (match
       ? esc(text.slice(left, match.index)) +
         "<mark>" +
-        esc(match[0]) +
+        esc(match.value) +
         "</mark>" +
-        esc(text.slice(match.index + match[0].length, right))
+        esc(text.slice(match.index + match.value.length, right))
       : esc(text.slice(left, right))) +
     (text.length > right ? "…" : "")
   );

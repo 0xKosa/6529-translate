@@ -46,6 +46,8 @@ You can use it offline without installing packages or setting up an account.
 
 ```sh
 node tools/reference.mjs --locales
+# A known stable ID: read one part without a text search.
+node tools/reference.mjs --id ja-JP g00124
 node tools/reference.mjs de-DE wallet
 node tools/reference.mjs ja-JP g00124
 node tools/reference.mjs pt-BR wallets
@@ -59,10 +61,17 @@ The tool prints one JSON object per line. It matches a complete ID,
 a topic code or part of a term in English or the chosen language.
 An unsupported language code returns an error.
 
-For a complete topic review, keep the results whose `topic` field
-matches the code exactly. A search for `art` can also return words
-that contain those letters. Check your total against the
-[topic directory](TOPICS.md).
+For a complete topic review, use the exact-topic selector rather than
+generic search, which can also find matching words from other topics.
+
+```sh
+node tools/reference-topic.mjs pt-BR wallets
+node tools/reference-topic.mjs pt-BR wallets --count
+```
+
+The first command prints only records assigned to that topic. The second
+prints the selected locale, topic and count as JSON; compare the count
+with the [topic directory](TOPICS.md).
 
 ## Read the files in an application
 
@@ -101,6 +110,9 @@ Preserve the digit groups in each field, including repeated numbers.
 You can use the decimal digits customary in the target language.
 
 ```sh
+# Quick check: selected locale and full English source only.
+node tools/reference.mjs --check es-ES
+# Full release check before proposing a change.
 node tools/reference.mjs --check
 node --test test/reference.test.mjs
 ```

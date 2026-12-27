@@ -38,13 +38,26 @@ function checkList(value, where, allowEmpty = false) {
 
 // Find a message in a locale, or in the locale its manifest entry inherits from.
 // These are the two ways a manifest declares UK fallback. Every other locale must
-// contain the message itself. inheritedFrom is null for the locale's own text.
+// contain the message itself. Matching full-copy inherited entries are US text,
+// while explicit sparse overrides remain the locale's own text.
 export function resolveMessage(ref, locale, manifest, entriesFor) {
-  const id = ref.slice(ref.indexOf("/") + 1);
+  const slash = ref.indexOf("/");
+  const catalog = ref.slice(0, slash);
+  const id = ref.slice(slash + 1);
   const own = entriesFor(locale);
-  if (Object.hasOwn(own, id)) return { text: own[id], inheritedFrom: null };
   const { inherits, status } = manifest.locales[locale] ?? {};
   const parent = inherits ?? (status === "inherited" ? manifest.source : null);
+  if (Object.hasOwn(own, id)) {
+    // Header search uses sparse overrides even with an inherited status.
+    // Other inherited files are full US copies. Do not hide mismatched text.
+    if (parent && status === "inherited" && catalog !== "header-search") {
+      const inherited = entriesFor(parent);
+      if (Object.hasOwn(inherited, id) && inherited[id] === own[id]) {
+        return { text: own[id], inheritedFrom: parent };
+      }
+    }
+    return { text: own[id], inheritedFrom: null };
+  }
   assert.ok(parent, `${ref} is missing from ${locale}`);
   const inherited = entriesFor(parent);
   assert.ok(Object.hasOwn(inherited, id), `${ref} is missing from ${locale} and ${parent}`);
@@ -145,18 +158,27 @@ export function loadSenses(locale = "pt-BR") {
   return checkSenses(data);
 }
 
+// Normalize spelling representations, not accents or meaning.
+function lookupForm(value, locale) {
+  return value.trim().normalize("NFC").toLocaleLowerCase(locale).normalize("NFC").replace(/\s+/gu, " ");
+}
+
 // Match a sense ID, a listed message ID, or whole words in an English or target form.
 // Returns every match in file order. A message listed under two senses returns both.
 export function findSenses(data, query) {
   const wanted = query.trim().toLowerCase();
   assert.ok(wanted, "Enter a word, sense ID or message ID");
+  const sourceWord = lookupForm(query, data.sourceLocale);
+  const targetWord = lookupForm(query, data.locale);
+  const matchesForm = (form, word, locale) =>
+    ` ${lookupForm(form, locale)} `.includes(` ${word} `);
   return data.senses.filter((sense) => {
     const refs = [...sense.catalogIds, ...sense.exceptions.flatMap((exception) => exception.catalogIds)]
       .map((ref) => ref.toLowerCase());
     return sense.id === wanted ||
       refs.some((ref) => ref === wanted || ref.slice(ref.indexOf("/") + 1) === wanted) ||
-      [...sense.sourceForms, ...sense.targetForms]
-        .some((form) => ` ${form.toLowerCase()} `.includes(` ${wanted} `));
+      sense.sourceForms.some((form) => matchesForm(form, sourceWord, data.sourceLocale)) ||
+      sense.targetForms.some((form) => matchesForm(form, targetWord, data.locale));
   });
 }
 
