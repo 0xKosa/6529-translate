@@ -4823,7 +4823,7 @@
   "collect.tdhTarget.noPurchaseDescription": "Din befintliga samling beräknas nå det här målet vid den valda tidpunkten.",
   "collect.tdhTarget.offer": "Planera bud på dessa konstverk",
   "collect.tdhTarget.offerTiming": "Bud ger TDH endast om de går till avslut. Ju senare ett bud går till avslut, desto mindre tid finns det att tjäna TDH; den här inköpsprognosen förutser inte vilka bud som går till avslut.",
-  "collect.tdhTarget.offerWallet": "NFT:er från accepterade bud levereras till den betalande plånboken. Välj den plånboken ovan och kontrollera målet igen för att planera bud med denna prognos.",
+  "collect.tdhTarget.offerWallet": "NFT:er från bud som gått till avslut levereras till den betalande plånboken. Välj den plånboken ovan och kontrollera målet igen för att planera bud med denna prognos.",
   "collect.tdhTarget.oneDay": "1 dag",
   "collect.tdhTarget.oneEdition": "1 utgåva",
   "collect.tdhTarget.optionalBudget": "Valfritt",

@@ -4823,7 +4823,7 @@
   "collect.tdhTarget.noPurchaseDescription": "Mavjud kolleksiyangiz tanlangan muddatda bu maqsadga yetishi prognoz qilinmoqda.",
   "collect.tdhTarget.offer": "Ushbu asarlar uchun takliflarni rejalashtirish",
   "collect.tdhTarget.offerTiming": "Takliflar faqat bajarilsa TDH qo‘shadi. Keyinroq bajarilsa, TDH ishlash uchun kamroq vaqt qoladi; bu xarid prognozi takliflarning bajarilishini oldindan bashorat qilmaydi.",
-  "collect.tdhTarget.offerWallet": "Taklif qabul qilinsa, NFT to‘lovchi hamyonga yetkaziladi. Yuqoridan ushbu hamyonni tanlang va ushbu prognoz bilan takliflarni rejalashtirish uchun maqsadni qayta tekshiring.",
+  "collect.tdhTarget.offerWallet": "Taklif bajarilsa, NFT to‘lovchi hamyonga yetkaziladi. Yuqoridan ushbu hamyonni tanlang va ushbu prognoz bilan takliflarni rejalashtirish uchun maqsadni qayta tekshiring.",
   "collect.tdhTarget.oneDay": "1 kun",
   "collect.tdhTarget.oneEdition": "1 nashr",
   "collect.tdhTarget.optionalBudget": "Ixtiyoriy",
