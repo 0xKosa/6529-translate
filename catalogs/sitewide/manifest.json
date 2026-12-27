@@ -234,6 +234,9 @@
     },
     "es-419": {
       "status": "draft"
+    },
+    "pt-PT": {
+      "status": "draft"
     }
   },
   "license": "Apache-2.0"
