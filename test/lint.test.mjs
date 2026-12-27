@@ -332,3 +332,40 @@ test("filters, prints JSON and fails only when asked", (t) => {
     assert.match(result.stderr, message);
   }
 });
+
+test("same-text does not treat inherited English as a supplied translation", () => {
+  const catalog = {
+    name: "panel",
+    source: { "panel.approve": "Approve request", "panel.cancel": "Cancel request" },
+    locales: {
+      "es-ES": { "panel.approve": "Cancel request" },
+      "fr-FR": { "panel.approve": "Approuver", "panel.cancel": "Annuler" },
+    },
+  };
+  assert.deepEqual(lint([catalog], { rules: ["same-text", "shared-text"] }), []);
+});
+
+test("inherited labels do not suppress a real duplicate in a complete locale", () => {
+  const catalog = {
+    name: "panel",
+    source: { "panel.approve": "Approve request", "panel.cancel": "Cancel request" },
+    locales: {
+      "es-ES": { "panel.approve": "Cancelar", "panel.cancel": "Cancelar" },
+      ...Object.fromEntries(["de-DE", "fr-FR", "it-IT", "pt-BR"].map((locale) =>
+        [locale, { "panel.approve": "Cancel request" }])),
+    },
+  };
+  const hits = lint([catalog], { rules: ["same-text", "shared-text"] });
+  assert.deepEqual(hits.map(({ rule, locale, id, other }) => [rule, locale, id, other]),
+    [["same-text", "es-ES", "panel.approve", "panel.cancel"]]);
+});
+
+test("wrong-label does not treat an inherited peer as its locale's usual text", () => {
+  const shed = { "shed.basket": "Baskets", "attic.lantern": "Lanterns" };
+  const catalogs = fixture();
+  catalogs.push({ name: "labels", source: shed, locales: Object.fromEntries(locales.map((locale) =>
+    [locale, Object.fromEntries(Object.entries(shed).map(([id, en]) => [id, swap(locale, en)]))])) });
+  catalogs[1].locales["es-ES"]["shed.basket"] = "Lanterns";
+  delete catalogs[1].locales["es-ES"]["attic.lantern"];
+  assert.deepEqual(lint(catalogs, { rules: ["wrong-label"] }), []);
+});
