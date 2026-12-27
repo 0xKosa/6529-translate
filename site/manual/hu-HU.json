@@ -1319,5 +1319,17 @@
   "6c690652fc998c70": "[ ] Hatókör, közreműködő, átvizsgáló, ellenőrzött és módosított bejegyzések, nyitott kérdések és hivatkozás az eredményekre vagy a pull requestre",
   "27cf8098c8edfebb": "A {1}nyelvi könyvtár{2} mind a négy katalógusra mutat hivatkozásokat 78 nyelven és regionális változatban. A szótár ezek közül 75-öt fed le.",
   "0f4ba41658bf6240": "Csak alkalmazáskatalógusok",
-  "1c4ab93d4e9fc2a7": "Ez a három vázlat mind a négy alkalmazáskatalógust lefedi. A szótár ezeket a nyelveket még nem tartalmazza."
+  "1c4ab93d4e9fc2a7": "Ez a három vázlat mind a négy alkalmazáskatalógust lefedi. A szótár ezeket a nyelveket még nem tartalmazza.",
+  "4253656746a5cd9a": "{1}Webhelyszintű{2}",
+  "74396bdd42fec3e3": "{1}Keresés{2}",
+  "c0da1cf9b5a096a9": "{1}Grafika{2}",
+  "1ececf6a10d94a67": "{1}Oldal{2}",
+  "a10382de3a902cdc": "{1}Webhelyszintű{2}",
+  "30828e289c3c1cf0": "{1}Keresés{2}",
+  "cb84adb0af5b913d": "{1}Grafika{2}",
+  "0c6f01f6b2755c7b": "{1}Oldal{2}",
+  "817011fc33efd03b": "{1}Webhelyszintű{2}",
+  "922128be0eec87f1": "{1}Keresés{2}",
+  "bd23520ab21d57d4": "{1}Grafika{2}",
+  "2f21ccf5670712bc": "{1}Oldal{2}"
 }
