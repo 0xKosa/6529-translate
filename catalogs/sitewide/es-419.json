@@ -8803,7 +8803,7 @@
   "identityPage.needs.readError": "No se pudo leer lo que necesita tu atención en la 6529 Network.",
   "identityPage.networkClassification": "Clasificación",
   "identityPage.networkDetails": "Datos firmados en la red",
-  "identityPage.networkNotice": "La firma no verifica la propiedad de una cuenta vinculada.",
+  "identityPage.networkNotice": "Quien es titular de esta identidad firmó estos datos. La firma no verifica la propiedad de una cuenta vinculada.",
   "identityPage.own.changeHandle": "Cambiar tu nombre de usuario",
   "identityPage.own.claimHandle": "Reclamar un nombre de usuario",
   "identityPage.own.connectForKey": "Para dar una clave a este navegador, conecta una de las billeteras de {name} en la 6529 Network: {wallets}.",
