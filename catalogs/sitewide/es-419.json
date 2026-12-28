@@ -7036,6 +7036,7 @@
   "dropForge.feedback.researchPhase": "Airdrop a Research",
   "dropForge.feedback.resolveENS": "No se pudo encontrar la dirección de billetera de este nombre ENS",
   "dropForge.feedback.resolvePayment": "No se pudo encontrar la dirección de billetera del nombre ENS ingresado como dirección de cobro.",
+  "dropForge.feedback.scheduleUnavailable": "El calendario de acuñación no está disponible",
   "dropForge.feedback.scheduled": "Programada para el {date}",
   "dropForge.feedback.statusAirdropResearch": "Airdrop a Research",
   "dropForge.feedback.statusAirdropResearchHint": "Las fases de acuñación están completas. Lo siguiente es el airdrop a Research",
