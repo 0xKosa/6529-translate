@@ -539,6 +539,26 @@
     "g14700": {
       "definition": "4fa5ff13b542ebb6f3e4bf0a68d22b76a956f2f6c3ba6d08b709b8b32f72fa94",
       "example": "586795de4e88790b5f32d8cd8b6666ed54ea888090084e42f26ff4d8ad43842f"
+    },
+    "g01417": {
+      "distinction": "701413e7294114a4cfbc612ffdd79929fa5d673f098ba714c4084a13df960e06"
+    },
+    "g03159": {
+      "example": "9b7d435641057b4311dff03e24ecb71c23d98d9b37f944b3f06c26a0e9c4bb7a"
+    },
+    "g03231": {
+      "definition": "fa0fbb74c2554b000e3fd8435b1e995ba54928f10167ca1f1cddbc5c436f48ef",
+      "example": "4ec3f2b4c873b9ee40684977ca853028c60838f6cbf9a1c884fdf6a84bb63549",
+      "distinction": "38f83e629b55f7bbf5304874a3d646851261df8b77a400ee88142333a6b15005"
+    },
+    "g03583": {
+      "definition": "86105e865423a3ad7dbf117e125b58bec1bf3d89834d0cd4ae1b75ae10af5ddb",
+      "distinction": "9ab6aaff3e7c1135104b97cb37ae263b6ce41973ff036da053e6eb44f95af2de"
+    },
+    "g06343": {
+      "definition": "79702b6e6fef58d83ae523367736ae3ba78e174dd97dfc46932081cf0860830b",
+      "example": "5226974c2b6d86597c1e928aaf4920dcd18fa77650b9d48d8d810810f7967360",
+      "distinction": "e97b2769772a2313674b1998ad43da34287220e8e37056314127b0d56143a145"
     }
   },
   "checks": [
