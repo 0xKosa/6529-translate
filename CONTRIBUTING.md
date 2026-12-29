@@ -139,7 +139,7 @@ If you have access to an AI model, you can put it to work checking a protocol, r
 
 ### Choose a project
 
-Browse the [community project index](https://github.com/6529-Collections/6529-translate/issues/111). For a short review, try [search announcements](https://github.com/6529-Collections/6529-translate/issues/88). For a larger project, [adopt a language](https://github.com/6529-Collections/6529-translate/issues/93) or propose a review tool in the project index.
+[Projects](https://github.com/6529-Collections/6529-translate/issues/111) · [Search announcements](https://github.com/6529-Collections/6529-translate/issues/88) · [Adopt a language](https://github.com/6529-Collections/6529-translate/issues/93)
 
 - **Review a subject.** Compare a topic with current specifications. Look for missing concepts, misleading distinctions and examples that no longer work.
 - **Review a language.** Follow a task from the first instruction through buttons, errors and confirmations. Check where the same word has different meanings.
@@ -148,9 +148,11 @@ Browse the [community project index](https://github.com/6529-Collections/6529-tr
 ### Coordinate a larger effort
 
 1. Search [issues](https://github.com/6529-Collections/6529-translate/issues) and [pull requests](https://github.com/6529-Collections/6529-translate/pulls) for the topic, language and IDs. Join the existing effort or [open a project issue](https://github.com/6529-Collections/6529-translate/issues/new?template=translation-project.md). A small correction can go straight to a pull request.
-2. Record the source commit, scope and reviewer. Assign each language and ID pair once. Check each entry’s topic code, since one file may cover several topics. For example, “I’ll check Polish search announcements for 0, 1, 2, 5, 12 and 22 results and share message IDs and examples here.” If you stop partway through, list the IDs another contributor can take.
+2. Record the source commit, scope and reviewer. Assign each language and ID pair once. Check each entry’s topic code, since one file may cover several topics.
 3. Start with a few entries. Ask a second reader to explain the meaning independently. Share only public material with a model, set a budget you control and check its suggestions yourself.
 4. Recheck the latest source and combine duplicate findings. Open focused pull requests. Record the scope of any review that found no errors on the issue so others can pick up where you finished.
+
+> “I’ll test Polish search results (`0, 1, 2, 5, 12, 22`) and list the remaining IDs for the next person.”
 
 ## Work locally
 
