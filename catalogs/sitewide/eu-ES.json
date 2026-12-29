@@ -8291,7 +8291,7 @@
   "emma.review.loadingAirdrops": "Airdropak kargatzen…",
   "emma.review.loadingFinalCounts": "Behin betiko kopuruak kargatzen…",
   "emma.review.loadingPhotos": "Banaketaren argazkiak kargatzen…",
-  "emma.review.manualHelp": "Fase bakoitzeko harpidetzen deskargak irekitzen ditu. Zerrendak deskargatu ondoren, erabili Amaitu banaketa. Atzeko planoko prestaketa aukera dezakezu, eskuzko ekintza batek harpidedunen lana gorde arte.",
+  "emma.review.manualHelp": "Fase bakoitzeko harpidetzen deskargak irekitzen ditu. Zerrendak deskargatu ondoren, erabili Amaitu banaketa. Atzeko planoko prestaketa aukera dezakezu, eskuzko ekintza batek harpidedunen datuak gorde arte.",
   "emma.review.manualLocked": "Eskuzko lana gordeta dago. Erabili Berrezarri harpidetzak atzeko planoko prestaketara aldatzeko.",
   "emma.review.manualOpen": "Eskuzko kontrolak irekita daude. \"Prozesatu eta amaitu\" erabil dezakezu oraindik, eskuzko ekintza batek harpidedunen datuak gorde arte.",
   "emma.review.modalContext": "The Memes · {contract} · Token IDa {tokenId}",

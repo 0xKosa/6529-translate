@@ -316,7 +316,7 @@
   "emma.review.finalizedCounts": "Finalised distribution counts",
   "emma.review.finalizing": "Finalising…",
   "emma.review.loadingFinalCounts": "Loading finalised counts…",
-  "emma.review.manualHelp": "Opens the subscription downloads for each phase. After downloading the lists, use Finalise Distribution. You can choose background preparation until a manual action saves subscriber work.",
+  "emma.review.manualHelp": "Opens the subscription downloads for each phase. After downloading the lists, use Finalise Distribution. You can choose background preparation until a manual action saves subscriber data.",
   "emma.review.manualOpen": "Manual controls are open. You can still use “Process and Finalise” until a manual action saves subscriber data.",
   "emma.review.notFinalized": "Not finalised",
   "home.hero.description": "Decentralised, permissionless, and global. Anyone can fund, build, and coordinate network-scaled organisations or public goods.",

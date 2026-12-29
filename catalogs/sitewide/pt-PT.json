@@ -8291,7 +8291,7 @@
   "emma.review.loadingAirdrops": "A carregar os airdrops…",
   "emma.review.loadingFinalCounts": "A carregar as contagens finais…",
   "emma.review.loadingPhotos": "A carregar as fotografias da distribuição…",
-  "emma.review.manualHelp": "Abre as transferências de subscrições de cada fase. Depois de transferir as listas, use Finalizar distribuição. Pode escolher a preparação em segundo plano até uma ação manual guardar trabalho relativo aos subscritores.",
+  "emma.review.manualHelp": "Abre as transferências de subscrições de cada fase. Depois de transferir as listas, use Finalizar distribuição. Pode escolher a preparação em segundo plano até uma ação manual guardar os dados de subscritores.",
   "emma.review.manualLocked": "O trabalho manual está guardado. Use Repor subscrições para mudar para a preparação em segundo plano.",
   "emma.review.manualOpen": "Os controlos manuais estão abertos. Ainda pode usar “Processar e Finalizar” até uma ação manual guardar os dados de subscritores.",
   "emma.review.modalContext": "The Memes · {contract} · ID do token {tokenId}",
