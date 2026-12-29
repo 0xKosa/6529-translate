@@ -31,7 +31,7 @@
   "headerSearch.mode.site": "Celý web",
   "headerSearch.mode.wave": "V tomto Wave",
   "headerSearch.noResults": "Nenašli sa žiadne výsledky",
-  "headerSearch.noResultsFor": "Žiadne zhody pre „{query}“ ({category})",
+  "headerSearch.noResultsFor": "Žiadne zhody v kategórii {category} pre „{query}“",
   "headerSearch.noResultsHint": "Skontrolujte pravopis, skúste menej slov alebo vyberte iný typ výsledku.",
   "headerSearch.placeholder.site": "Hľadať na 6529.io",
   "headerSearch.placeholder.wave": "Hľadať správy",
@@ -46,7 +46,7 @@
   "headerSearch.recent.title": "Nedávne vyhľadávania",
   "headerSearch.scopeLabel": "Typ výsledku",
   "headerSearch.scope.allResults": "všetky výsledky",
-  "headerSearch.viewAllCategory": "Zobraziť všetky {category}",
+  "headerSearch.viewAllCategory": "Zobraziť všetko v kategórii {category}",
   "headerSearch.profile.stats": "TDH: {tdh} - Úroveň: {level}",
   "headerSearch.viewAllResults": "Zobraziť všetky výsledky"
 }
