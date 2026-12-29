@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "घं",
   "waves.resultsPanel.countdown.minute": "मि",
   "waves.resultsPanel.countdown.second": "से",
-  "waves.resultsPanel.dropArtwork.closeModal": "आर्टवर्क Drop करने का मोडल बंद करें",
+  "waves.resultsPanel.dropArtwork.closeModal": "“आर्टवर्क सबमिट करें” संवाद बंद करें",
   "waves.resultsPanel.dropArtwork.dialogHeading": "आर्टवर्क सबमिट करें",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "लीडरबोर्ड में नई कृति जमा करने के लिए समर्थित क्यूरेशन URL दर्ज करें।",
   "waves.resultsPanel.empty.dropsHeading": "अभी तक कोई क्यूरेटेड Drop नहीं",

@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "sa",
   "waves.resultsPanel.countdown.minute": "dk",
   "waves.resultsPanel.countdown.second": "sn",
-  "waves.resultsPanel.dropArtwork.closeModal": "Eser gönderme penceresini kapat",
+  "waves.resultsPanel.dropArtwork.closeModal": "\"Eseri Gönder\" penceresini kapatın",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Eseri Gönder",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Yeni bir eseri liderlik tablosuna göndermek için desteklenen bir küratörlük URL'si gir.",
   "waves.resultsPanel.empty.dropsHeading": "Henüz küratörlü Drop yok",

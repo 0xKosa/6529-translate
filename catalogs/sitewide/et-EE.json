@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "t",
   "waves.resultsPanel.countdown.minute": "m",
   "waves.resultsPanel.countdown.second": "s",
-  "waves.resultsPanel.dropArtwork.closeModal": "Sulge kunstiteose esitamise dialoog",
+  "waves.resultsPanel.dropArtwork.closeModal": "Sulge dialoog „Esita kunstiteos”",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Esita kunstiteos",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Sisesta toetatud kureerimis-URL, et esitada uus teos paremusjärjestusse.",
   "waves.resultsPanel.empty.dropsHeading": "Kureeritud droppe veel ei ole",

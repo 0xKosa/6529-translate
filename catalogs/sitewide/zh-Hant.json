@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "時",
   "waves.resultsPanel.countdown.minute": "分",
   "waves.resultsPanel.countdown.second": "秒",
-  "waves.resultsPanel.dropArtwork.closeModal": "關閉「提交 Drop 作品」視窗",
+  "waves.resultsPanel.dropArtwork.closeModal": "關閉「提交藝術作品」視窗",
   "waves.resultsPanel.dropArtwork.dialogHeading": "提交藝術作品",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "輸入支援的策展連結，向排行榜提交新作品。",
   "waves.resultsPanel.empty.dropsHeading": "尚無策展的 Drops",

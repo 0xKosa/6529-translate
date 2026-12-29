@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "g",
   "waves.resultsPanel.countdown.minute": "p",
   "waves.resultsPanel.countdown.second": "s",
-  "waves.resultsPanel.dropArtwork.closeModal": "Đóng hộp thoại tác phẩm Drop",
+  "waves.resultsPanel.dropArtwork.closeModal": "Đóng hộp thoại “Gửi tác phẩm”",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Gửi tác phẩm",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Nhập URL tuyển chọn được hỗ trợ để gửi tác phẩm mới lên bảng xếp hạng.",
   "waves.resultsPanel.empty.dropsHeading": "Chưa có Drop được tuyển chọn",

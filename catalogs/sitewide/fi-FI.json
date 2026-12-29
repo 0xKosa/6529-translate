@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "t",
   "waves.resultsPanel.countdown.minute": "min",
   "waves.resultsPanel.countdown.second": "s",
-  "waves.resultsPanel.dropArtwork.closeModal": "Sulje dropin kuvataideikkuna",
+  "waves.resultsPanel.dropArtwork.closeModal": "Sulje \"Lähetä teos\" -valintaikkuna",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Lähetä teos",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Anna tuettu kuratointi-URL, jotta voit lähettää uuden teoksen tulostaululle.",
   "waves.resultsPanel.empty.dropsHeading": "Ei vielä kuratoituja droppeja",

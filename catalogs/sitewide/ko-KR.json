@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "시간",
   "waves.resultsPanel.countdown.minute": "분",
   "waves.resultsPanel.countdown.second": "초",
-  "waves.resultsPanel.dropArtwork.closeModal": "Drop 아트워크 창 닫기",
+  "waves.resultsPanel.dropArtwork.closeModal": "“아트워크 제출” 창 닫기",
   "waves.resultsPanel.dropArtwork.dialogHeading": "아트워크 제출",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "지원되는 큐레이션 URL을 입력해 리더보드에 새 작품을 제출해 보세요.",
   "waves.resultsPanel.empty.dropsHeading": "아직 큐레이션된 Drop이 없어요",

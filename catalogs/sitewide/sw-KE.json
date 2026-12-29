@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "sa",
   "waves.resultsPanel.countdown.minute": "dk",
   "waves.resultsPanel.countdown.second": "s",
-  "waves.resultsPanel.dropArtwork.closeModal": "Funga kidirisha cha kuwasilisha drop ya sanaa",
+  "waves.resultsPanel.dropArtwork.closeModal": "Funga kidirisha cha \"Wasilisha Kazi ya Sanaa\"",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Wasilisha Kazi ya Sanaa",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Weka URL ya uteuzi inayotumika ili kuwasilisha kipande kipya kwenye orodha ya viwango.",
   "waves.resultsPanel.empty.dropsHeading": "Bado hakuna drop za uteuzi",

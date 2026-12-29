@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "h",
   "waves.resultsPanel.countdown.minute": "min",
   "waves.resultsPanel.countdown.second": "s",
-  "waves.resultsPanel.dropArtwork.closeModal": "Zavrieť okno na odoslanie diela",
+  "waves.resultsPanel.dropArtwork.closeModal": "Zavrieť okno „Odoslať dielo“",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Odoslať dielo",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Zadajte podporovanú URL adresu na kurátorskú činnosť, aby ste odoslali nové dielo do rebríčka.",
   "waves.resultsPanel.empty.dropsHeading": "Zatiaľ žiadne kurátorované Dropy",

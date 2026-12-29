@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "j",
   "waves.resultsPanel.countdown.minute": "m",
   "waves.resultsPanel.countdown.second": "s",
-  "waves.resultsPanel.dropArtwork.closeModal": "Tutup tetingkap penghantaran Drop karya seni",
+  "waves.resultsPanel.dropArtwork.closeModal": "Tutup tetingkap \"Hantar Karya Seni\"",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Hantar Karya Seni",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Masukkan URL kurasi yang disokong untuk menghantar karya baharu ke papan kedudukan.",
   "waves.resultsPanel.empty.dropsHeading": "Belum ada drop terkurasi",

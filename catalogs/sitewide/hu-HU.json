@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "ó",
   "waves.resultsPanel.countdown.minute": "p",
   "waves.resultsPanel.countdown.second": "mp",
-  "waves.resultsPanel.dropArtwork.closeModal": "„Műalkotás beküldése Dropként” párbeszédablak bezárása",
+  "waves.resultsPanel.dropArtwork.closeModal": "Zárja be a „Műalkotás beküldése” párbeszédablakot",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Műalkotás beküldése",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Adj meg egy támogatott kurátori URL-t, hogy új alkotást küldj a ranglistára.",
   "waves.resultsPanel.empty.dropsHeading": "Még nincsenek kurált dropok",

@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "時間",
   "waves.resultsPanel.countdown.minute": "分",
   "waves.resultsPanel.countdown.second": "秒",
-  "waves.resultsPanel.dropArtwork.closeModal": "アートワークをDropするモーダルを閉じる",
+  "waves.resultsPanel.dropArtwork.closeModal": "「アートワークを提出」ダイアログを閉じる",
   "waves.resultsPanel.dropArtwork.dialogHeading": "アートワークを提出",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "対応しているキュレーションURLを入力して、新しい作品をリーダーボードに登録してください。",
   "waves.resultsPanel.empty.dropsHeading": "キュレーションされたDropはまだありません",

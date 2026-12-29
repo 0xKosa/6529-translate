@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "h",
   "waves.resultsPanel.countdown.minute": "min",
   "waves.resultsPanel.countdown.second": "s",
-  "waves.resultsPanel.dropArtwork.closeModal": "Fermer la fenêtre de soumission d’une œuvre",
+  "waves.resultsPanel.dropArtwork.closeModal": "Fermer la fenêtre « Soumettre une œuvre »",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Soumettre une œuvre",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Saisissez une URL de curation prise en charge pour soumettre une nouvelle œuvre au classement.",
   "waves.resultsPanel.empty.dropsHeading": "Aucun Drop de curation pour le moment",

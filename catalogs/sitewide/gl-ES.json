@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "h",
   "waves.resultsPanel.countdown.minute": "m",
   "waves.resultsPanel.countdown.second": "s",
-  "waves.resultsPanel.dropArtwork.closeModal": "Pechar a xanela de envío da obra",
+  "waves.resultsPanel.dropArtwork.closeModal": "Pechar o diálogo «Enviar obra»",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Enviar obra",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Introduce un URL de curadoría compatible para enviar unha nova peza á clasificación.",
   "waves.resultsPanel.empty.dropsHeading": "Aínda non hai drops de curadoría",

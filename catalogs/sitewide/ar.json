@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "س",
   "waves.resultsPanel.countdown.minute": "د",
   "waves.resultsPanel.countdown.second": "ث",
-  "waves.resultsPanel.dropArtwork.closeModal": "إغلاق نافذة إنشاء Drop لعمل فني",
+  "waves.resultsPanel.dropArtwork.closeModal": "إغلاق نافذة \"إرسال العمل الفني\"",
   "waves.resultsPanel.dropArtwork.dialogHeading": "إرسال العمل الفني",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "أدخل رابطًا مدعومًا للمختارات لتقديم عمل جديد إلى لوحة الصدارة.",
   "waves.resultsPanel.empty.dropsHeading": "لا توجد Drops مختارة بعد",

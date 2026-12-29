@@ -24512,7 +24512,7 @@
   "waves.resultsPanel.countdown.hour": "ч",
   "waves.resultsPanel.countdown.minute": "м",
   "waves.resultsPanel.countdown.second": "с",
-  "waves.resultsPanel.dropArtwork.closeModal": "Затвори прозор за слање уметничког дела",
+  "waves.resultsPanel.dropArtwork.closeModal": "Затворите прозор „Пошаљи уметничко дело“",
   "waves.resultsPanel.dropArtwork.dialogHeading": "Пошаљи уметничко дело",
   "waves.resultsPanel.dropArtwork.submissionInstruction": "Унесите подржани URL за курацију да бисте послали ново дело на ранг-листу.",
   "waves.resultsPanel.empty.dropsHeading": "Још нема курираних Drop-ова",
