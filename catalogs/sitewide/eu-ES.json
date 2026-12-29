@@ -4382,7 +4382,7 @@
   "collect.offerPlan.help.match_bid": "Erabili NFT bakoitzerako ikusitako indizean aplikagarria den WETH eskaintzarik handiena. Falta diren erreferentziek zure prezioa behar dute.",
   "collect.offerPlan.howItWorks": "Nola funtzionatzen duten eskaintza hauek",
   "collect.offerPlan.improvement": "Eskaintzaren gainetik (%)",
-  "collect.offerPlan.independent": "Eskaintza bakoitza bereiz berrikusten eta sinatzen da. Saltzaileek bakoitzak bere aldetik onar dezakete; beraz, NFT batzuk eskuratu ditzakezu eta beste batzuk ez. Ez dago sinadura edo prezio-aldaketa automatikorik.",
+  "collect.offerPlan.independent": "Eskaintza bakoitza bereiz berrikusten eta sinatzen da. Saltzaileek bakoitzak bere aldetik onar dezakete; beraz, NFT batzuk eskura ditzakezu eta beste batzuk ez. Ez dago sinadura edo prezio-aldaketa automatikorik.",
   "collect.offerPlan.intro": "Ezarri prezio bat NFT bakoitzerako, eta berrikusi eta sinatu gero aukeratzen dituzun eskaintzak. Onartutako eskaintzak ordaintzen duen zure zorroan entregatzen dira.",
   "collect.offerPlan.introCalculated": "Prezioak NFT bakoitzerako kalkulatzen dira aukeratutako zure metodoarekin. Berrikusi proposamenak, editatu edozein prezio, eta aukeratu gero Berrikusi eskaintza. Onartutako eskaintzak ordaintzen duen zure zorroan entregatzen dira.",
   "collect.offerPlan.invalid.budget": "Idatzi WETH aurrekontu positibo bat, gehienez 18 hamartarrekin.",
