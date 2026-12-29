@@ -3,7 +3,7 @@
   "artworkShare.close": "Teilen des Kunstwerks schließen",
   "artworkShare.captionWithArtist": "{title}\nvon {artist} · {collection}\n{url}",
   "artworkShare.captionWithoutArtist": "{title}\n{collection}\n{url}",
-  "artworkShare.previewAlt": "Bild zum Teilen von {title}",
+  "artworkShare.previewAlt": "Bild zum Teilen des Kunstwerks „{title}“",
   "artworkShare.imageDetails": "PNG · {width} × {height}",
   "artworkShare.preparing": "Dein Bild wird vorbereitet…",
   "artworkShare.exportError": "Das Bild konnte nicht vorbereitet werden. Du kannst weiterhin den Link teilen oder die Bildunterschrift kopieren.",
@@ -12,7 +12,7 @@
   "artworkShare.downloadError": "Das Bild konnte nicht heruntergeladen werden. Bitte versuche es erneut.",
   "artworkShare.saveOrShare": "Bild speichern oder teilen",
   "artworkShare.shareImage": "Bild teilen",
-  "artworkShare.shareError": "Das Bild kann nicht geteilt werden. Lade es herunter und füge es in deiner App hinzu.",
+  "artworkShare.shareError": "Das Bild kann nicht geteilt werden. Lade es herunter und lade es anschließend in deiner App hoch.",
   "artworkShare.nativeShareError": "Das Bild konnte nicht geteilt werden. Bitte versuche es erneut.",
   "artworkShare.copyCaption": "Bildunterschrift kopieren",
   "artworkShare.copyLink": "Link kopieren",
@@ -33,9 +33,9 @@
   "artworkShare.format.square": "Quadrat · 1:1",
   "artworkShare.format.story": "Story · 9:16",
   "artworkShare.format.landscape": "Querformat · 1,91:1",
-  "artworkShare.ready": "Bild ist bereit zum Teilen.",
+  "artworkShare.ready": "Das Bild kann jetzt geteilt werden.",
   "saveToDevice.savedToGallery": "In deiner Galerie gespeichert.",
   "saveToDevice.savedToDownloads": "In Downloads gespeichert.",
-  "saveToDevice.failed": "Speichern auf deinem Telefon fehlgeschlagen. Versuche es erneut oder nutze Teilen.",
-  "saveToDevice.denied": "Ohne Speicherzugriff kann nichts gespeichert werden. Erlaube ihn in den Einstellungen deines Telefons und versuche es erneut."
+  "saveToDevice.failed": "Speichern auf deinem Handy fehlgeschlagen. Versuche es erneut oder nutze „Teilen“.",
+  "saveToDevice.denied": "Zum Speichern ist der Zugriff auf den Gerätespeicher erforderlich. Erlaube den Zugriff in den Einstellungen deines Handys und versuche es erneut."
 }
