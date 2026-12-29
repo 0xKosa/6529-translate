@@ -39,14 +39,14 @@
   "headerSearch.results.count.one": "Tokeo {count}",
   "headerSearch.results.count.other": "Matokeo {count}",
   "headerSearch.results.queryPrefix": "kwa",
-  "headerSearch.results.panelLabel": "Matokeo: {category}",
+  "headerSearch.results.panelLabel": "Matokeo ya {category}",
   "headerSearch.results.status.one": "Tokeo {count} kwa \"{query}\"",
   "headerSearch.results.status.other": "Matokeo {count} kwa \"{query}\"",
   "headerSearch.recent.description": "Endelea kutoka ulipoishia.",
   "headerSearch.recent.title": "Utafutaji wa hivi karibuni",
   "headerSearch.scopeLabel": "Aina ya matokeo",
   "headerSearch.scope.allResults": "matokeo yote",
-  "headerSearch.viewAllCategory": "Tazama zote: {category}",
+  "headerSearch.viewAllCategory": "Tazama matokeo yote katika kategoria ya {category}",
   "headerSearch.profile.stats": "TDH: {tdh} - Kiwango: {level}",
   "headerSearch.viewAllResults": "Tazama matokeo yote"
 }
