@@ -9,15 +9,15 @@
   },
   "Drop": {
     "meaning": "A post shared in a Wave.",
-    "guidance": "Keep Drop as the product noun. Translate the action of posting in context. In Brazilian Portuguese (pt-BR), a post in a Wave is a postagem and to drop is postar; keep Drop for the release of a Meme Card or another NFT collection, and in the name Drop Forge."
+    "guidance": "Keep Drop as the product noun. Translate the action of posting in context. In Brazilian Portuguese (pt-BR), a post in a Wave is a postagem and to drop is postar; keep Drop for the release of a Meme Card or another NFT collection, and in the name Drop Forge. In Croatian, use istaknuti or isticanje for boosting a Drop in a Wave, as in Istakni Drop and Istaknuti Dropovi."
   },
   "TDH": {
     "meaning": "A measure of collecting over time on 6529.",
-    "guidance": "Keep the acronym unchanged. Explain it where the interface introduces the concept."
+    "guidance": "Keep the acronym unchanged. Explain it where the interface introduces the concept. In Croatian, use boost for a TDH boost, with forms such as boosta and boostovi. Use TDH s boostom and TDH bez boosta. Use raniji boostovi for Historic Boosts and množitelj for multiplier."
   },
   "NFT": {
     "meaning": "A non-fungible token.",
-    "guidance": "Keep the acronym. Use the target language's conventions for plurals."
+    "guidance": "Keep the acronym. Use the target language's conventions for plurals. In Croatian, use skupljati for collecting NFTs. Use prikupljati for collecting data."
   },
   "Mint": {
     "meaning": "To create an NFT or token on-chain, or the event in which a collection's editions are created and sold.",
@@ -34,5 +34,21 @@
   "Allowlist": {
     "meaning": "A list of wallets that may mint during an earlier phase.",
     "guidance": "Translate it consistently as one term. In Brazilian Portuguese, use lista de acesso. In Croatian, use allowlista."
+  },
+  "Safe Collecting": {
+    "meaning": "The 6529 section about collecting safely and managing wallet delegation.",
+    "guidance": "In Croatian, use Sigurno kolekcionarstvo for the section name."
+  },
+  "Coin": {
+    "meaning": "The native currency of a blockchain network.",
+    "guidance": "In Croatian, use kriptovaluta for the network currency. Reserve kovanica for a physical coin."
+  },
+  "Current Vote": {
+    "meaning": "The current vote total on the leaderboard.",
+    "guidance": "In Croatian, use Trenutni glasovi for the leaderboard label."
+  },
+  "Projected Vote": {
+    "meaning": "The predicted vote total at decision time.",
+    "guidance": "In Croatian, use Predviđeni glasovi for the leaderboard label."
   }
 }

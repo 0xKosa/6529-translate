@@ -1347,5 +1347,7 @@
   "611be517bfb87dd2": "Pilotua eta berrikuspena",
   "0eadc751f2eebf6b": "Zein sarrera probatuko dituzu lehenik? Nork egiaztatuko ditu emaitzak? Nola argituko dituzue desadostasunak?",
   "706b10a4206af243": "Aurrerapena",
-  "6c690652fc998c70": "[ ] Esparrua, laguntzailea, berrikuslea, egiaztatutako eta aldatutako sarrerak, galdera irekiak eta emaitzetarako edo pull requesterako esteka"
+  "6c690652fc998c70": "[ ] Esparrua, laguntzailea, berrikuslea, egiaztatutako eta aldatutako sarrerak, galdera irekiak eta emaitzetarako edo pull requesterako esteka",
+  "d2c85c9e08d55328": "{1}Proiektuak{2} · {3}Bilaketa-iragarpenak{4} · {5}Hartu hizkuntza baten ardura{6}",
+  "85dc7aedbcf73f46": "“Bilaketa-emaitzak polonieraz probatuko ditut ({1}) eta falta diren IDak zerrendatuko ditut hurrengoarentzat.”"
 }
