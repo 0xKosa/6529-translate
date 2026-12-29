@@ -1347,5 +1347,7 @@
   "817011fc33efd03b": "{1}Celý web{2}",
   "922128be0eec87f1": "{1}Hľadať{2}",
   "bd23520ab21d57d4": "{1}Obrázok{2}",
-  "2f21ccf5670712bc": "{1}Stránka{2}"
+  "2f21ccf5670712bc": "{1}Stránka{2}",
+  "d2c85c9e08d55328": "{1}Projekty{2} · {3}Hlásenia výsledkov vyhľadávania{4} · {5}Ujmite sa jazyka{6}",
+  "85dc7aedbcf73f46": "“Overím výsledky vyhľadávania v poľštine ({1}) a vypíšem zostávajúce ID pre ďalšieho prispievateľa.”"
 }
