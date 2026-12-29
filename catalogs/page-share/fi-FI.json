@@ -18,7 +18,7 @@
   "headerShare.connectModal.back": "Takaisin",
   "headerShare.connectModal.oneTime": "Käytä vain omistamassasi laitteessa. Tämä koodi toimii vain kerran.",
   "headerShare.connectModal.closeAriaLabel": "Sulje laitteen yhdistämisen ikkuna",
-  "headerShare.connectModal.backdropAriaLabel": "Hylkää laitteen yhdistämisen ikkuna",
+  "headerShare.connectModal.backdropAriaLabel": "Sulje laitteen yhdistämisen ikkuna painamalla taustaa",
   "headerShare.connectModal.downloadApps": "Lataa sovellukset",
   "headerShare.connectModal.downloadAppsAriaLabel": "Avaa 6529-sovellusten lataussivu",
   "headerShare.menu.deviceType": "Laitetyyppi",
