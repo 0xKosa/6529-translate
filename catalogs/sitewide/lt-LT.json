@@ -8291,7 +8291,7 @@
   "emma.review.loadingAirdrops": "Įkeliamos airdrop siuntos…",
   "emma.review.loadingFinalCounts": "Įkeliami užbaigto paskirstymo kiekiai…",
   "emma.review.loadingPhotos": "Įkeliamos paskirstymo nuotraukos…",
-  "emma.review.manualHelp": "Atidaro kiekvieno etapo prenumeratų sąrašų atsisiuntimo valdiklius. Atsisiuntę sąrašus pasirinkite „Užbaigti paskirstymą“. Paruošimą fone galite pasirinkti, kol rankiniu veiksmu neišsaugomas prenumeratorių sąrašų paruošimas.",
+  "emma.review.manualHelp": "Atidaro kiekvieno etapo prenumeratų sąrašų atsisiuntimo valdiklius. Atsisiuntę sąrašus pasirinkite „Užbaigti paskirstymą“. Paruošimą fone galite pasirinkti, kol rankiniu veiksmu neišsaugomi prenumeratorių duomenys.",
   "emma.review.manualLocked": "Rankiniu būdu atliktas darbas išsaugotas. Norėdami pereiti prie paruošimo fone, pasirinkite „Nustatyti prenumeratas iš naujo“.",
   "emma.review.manualOpen": "Rankinio paruošimo valdikliai atidaryti. Parinktimi „Apdoroti ir užbaigti“ dar galite naudotis, kol rankiniu veiksmu neišsaugomas prenumeratorių sąrašų paruošimas.",
   "emma.review.modalContext": "The Memes · {contract} · Žetono ID {tokenId}",

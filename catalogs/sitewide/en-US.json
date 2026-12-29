@@ -8291,7 +8291,7 @@
   "emma.review.loadingAirdrops": "Loading airdrops…",
   "emma.review.loadingFinalCounts": "Loading finalized counts…",
   "emma.review.loadingPhotos": "Loading distribution photos…",
-  "emma.review.manualHelp": "Opens the subscription downloads for each phase. After downloading the lists, use Finalize Distribution. You can choose background preparation until a manual action saves subscriber work.",
+  "emma.review.manualHelp": "Opens the subscription downloads for each phase. After downloading the lists, use Finalize Distribution. You can choose background preparation until a manual action saves subscriber data.",
   "emma.review.manualLocked": "Manual work is saved. Use Reset Subscriptions to switch to background preparation.",
   "emma.review.manualOpen": "Manual controls are open. You can still use “Process and Finalize” until a manual action saves subscriber data.",
   "emma.review.modalContext": "The Memes · {contract} · Token ID {tokenId}",
