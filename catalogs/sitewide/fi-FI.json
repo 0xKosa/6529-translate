@@ -22170,7 +22170,7 @@
   "waveComposition.curation.urlPlaceholder": "Anna tuettu kuratointi-URL",
   "waveComposition.selectedIdentityForDrop": "Valittu identiteetti tälle dropille.",
   "waveComposition.submissionIdentityUndetermined": "Emme voineet määrittää identiteettiäsi tälle osallistumiselle.",
-  "waveComposition.submissionPreviewLabel": "Lähetetään osoitteena:",
+  "waveComposition.submissionPreviewLabel": "Lähettäjä:",
   "waveCreationSettings.approvalThresholdExplanation": "Drop hyväksytään, kun sen äänipisteet saavuttavat tämän luvun. Esimerkki: 50 tarkoittaa, että drop tarvitsee 50 pistettä voittaakseen.",
   "waveCreationSettings.approvalThresholdMinError": "Anna hyväksyntäkynnys, joka on suurempi kuin 0.",
   "waveCreationSettings.cancelAction": "peruuta",

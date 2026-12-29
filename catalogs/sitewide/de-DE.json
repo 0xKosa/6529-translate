@@ -19348,7 +19348,7 @@
   "transactions.fields.perBeneficiaryDayFailCap": "Meiste fehlgeschlagen pro Identität und Tag",
   "transactions.fields.perMintMax": "Meiste pro Mint",
   "transactions.fields.pollId": "Umfrage",
-  "transactions.fields.postBefore": "Vorher einreichen",
+  "transactions.fields.postBefore": "Einreichen bis",
   "transactions.fields.powers": "Berechtigungen",
   "transactions.fields.predicateMode": "Mitglieder nach",
   "transactions.fields.price": "Preis",

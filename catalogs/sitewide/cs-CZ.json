@@ -19348,7 +19348,7 @@
   "transactions.fields.perBeneficiaryDayFailCap": "Nejvyšší povolený počet neúspěšných pokusů na identitu za den",
   "transactions.fields.perMintMax": "Nejvíce na jeden mint",
   "transactions.fields.pollId": "Anketa",
-  "transactions.fields.postBefore": "Odeslat před",
+  "transactions.fields.postBefore": "Odeslat do",
   "transactions.fields.powers": "Pravomoci",
   "transactions.fields.predicateMode": "Členové podle",
   "transactions.fields.price": "Cena",
