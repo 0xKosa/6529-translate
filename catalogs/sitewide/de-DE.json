@@ -683,7 +683,7 @@
   "about.subscriptions.reference.funding.title": "Guthaben auffüllen",
   "about.subscriptions.reference.funding.useOnly": "Das Guthaben bezahlt nur Abo-Airdrops und wird automatisch in der Phase verwendet, für die du berechtigt bist. Es kann keine Karte bezahlen, die du selbst auf der Minting-Seite mintest.",
   "about.subscriptions.reference.gas.absorbed": "The Memes übernimmt die Gaskosten des Airdrops intern, sodass sie dem Collector nicht in Rechnung gestellt werden",
-  "about.subscriptions.reference.gas.context": "Meme Cards sind relativ günstig ({cardPrice} ETH), daher können die Mint-Kosten in Zeiten hoher Ethereum-Gas-Gebühren einen erheblichen Anteil am Kartenpreis ausmachen",
+  "about.subscriptions.reference.gas.context": "Meme Cards sind relativ günstig ({cardPrice} ETH), daher können die Mint-Kosten in Zeiten hoher Ethereum-Gas-Gebühren gemessen am Kartenpreis (in %) erheblich sein",
   "about.subscriptions.reference.gas.gwei20": "Bei {gwei} gwei machen sie {percent} der Kartenkosten aus",
   "about.subscriptions.reference.gas.gwei200": "Bei {gwei} gwei machen sie {percent} der Kartenkosten aus",
   "about.subscriptions.reference.gas.oneCard": "Wer 1 Karte pro Abo-Mint mintet, spart ungefähr {percent} an Gaskosten",
